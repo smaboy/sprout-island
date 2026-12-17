@@ -1,6 +1,32 @@
 # 萌芽奇趣岛
 
-供 3～6 岁儿童和家长共同使用的离线启蒙应用。Android 版本为 1.5，支持手机和平板横竖屏。学习记录和星星保存在设备本地。
+面向 3～6 岁孩子的离线启蒙应用。选一个年龄段，从「今日学习」开始，或在小岛上自由探索。学习记录和星星保存在当前设备，平台之间不自动同步。
+
+**[下载 V1.5](https://github.com/smaboy/sprout-island/releases/tag/v1.5.0)** · **[观看或下载带配音演示 · 32 秒](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
+
+[![点击下载演示，从小岛首页进入看图识字与古诗跟读](docs/screenshots/island.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-demo.mp4)
+
+## 选择平台
+
+登录有仓库访问权限的 GitHub 账号后，按设备选择一个文件即可。
+
+| 平台 | V1.5 成品 | 运行方式 |
+| --- | --- | --- |
+| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
+| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
+| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
+
+## 界面与演示
+
+以下截图来自 V1.5 的 H5 平板布局。点击上方封面获取 MP4，视频从选择年龄开始，带孩子认识「山」，再听《咏鹅》逐句朗读。
+
+| 今日学习 · 三个小任务 | 看图识字 · 大自然 |
+| --- | --- |
+| ![4～5 岁今日任务](docs/screenshots/today.jpg) | ![大自然主题图卡](docs/screenshots/words.jpg) |
+| **听读字词和例句** | **古诗与蒙学目录** |
+| ![山、大山和例句](docs/screenshots/card.jpg) | ![唐诗宋词与蒙学分类](docs/screenshots/poems.jpg) |
+
+![咏鹅逐句高亮和亲子互动](docs/screenshots/poem.jpg)
 
 ## 功能
 
@@ -9,9 +35,37 @@
 - 故事森林提供绘本、排图复述和称象游戏。礼仪小镇提供情景选择和情绪表达练习。
 - 古诗国学提供诗词和《三字经》《百家姓》《千字文》《声律启蒙》全本目录、跟读和续读。
 
-## 构建 Android APK
+## 从源码构建和运行
 
-在项目根目录使用 Bash。开发环境使用 Node.js 22、Android Studio 自带的 JDK、Android SDK Platform 35 和 Build Tools 35.0.0。还需要 zip 命令。macOS 默认使用 Android Studio 的 JDK 和用户目录下的 Android SDK，其他环境可设置 JAVA_HOME 和 ANDROID_HOME。
+先下载并解压 [V1.5 源码](https://github.com/smaboy/sprout-island/archive/refs/tags/v1.5.0.zip)，或用已获私有仓库访问权限的 Git 账号克隆。以下命令以 macOS 为例，在包含 `build.mjs` 的项目根目录执行。三个平台共用 Node.js 22 和本地课程资源，无需安装 npm 依赖。
+
+```bash
+git clone --branch v1.5.0 --depth 1 https://github.com/smaboy/sprout-island.git
+cd sprout-island
+node --version
+```
+
+### H5 浏览器
+
+```bash
+node build.mjs
+open dist/index.html
+(cd dist && zip -q Sprout-v1.5.0-H5.zip index.html)
+```
+
+Windows 或 Linux 上运行第一条命令后，直接用 Chrome 或 Edge 打开 `dist/index.html`。图片、课程和配音已内嵌，只需分享这个 HTML 文件。源码目录里的 `app/index.html` 是模板。首次打开时需要加载较大的内嵌资源。
+
+也可用本地 HTTP 预览，按 Ctrl+C 停止服务。
+
+```bash
+python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
+```
+
+浏览器访问 [本机预览](http://127.0.0.1:8080/index.html)。坚持用同一个浏览器和打开方式，切换文件路径或网址可能读不到之前的星星。
+
+### Android 手机和平板
+
+使用 Bash、Android Studio 自带的 JDK、Android SDK Platform 35 和 Build Tools 35.0.0。还需要 zip 命令。macOS 默认使用 Android Studio 的 JDK 和用户目录下的 Android SDK，其他环境可设置 JAVA_HOME 和 ANDROID_HOME。
 
 构建脚本使用本机的 ~/.android/debug.keystore 调试签名。若尚未生成，可先用 Android Studio 构建一次调试应用，或执行以下命令。已有签名文件时请勿覆盖。
 
@@ -25,12 +79,39 @@ bash android/build.sh
 
 输出为 dist/Sprout.apk。签名密钥不在仓库内。不同签名无法直接覆盖旧版，卸载会清空本地学习记录。
 
+打开设备的 USB 调试并允许这台电脑连接。将 Android SDK 的 platform-tools 加入 PATH，只连接一台设备，然后执行以下命令。
+
+```bash
+adb devices
+adb install -r dist/Sprout.apk
+adb shell monkey -p com.sproutisland.play 1
+```
+
+### iOS 模拟器
+
+需要 Apple 芯片 Mac、完整 Xcode 和已安装的 iOS 16 或更高版本模拟器运行时。用 Xcode 打开 Simulator，启动一台 iPhone 或 iPad，保持只有这台模拟器处于 Booted 状态。
+
+```bash
+bash ios/simulator.sh
+# V1.5 标签中的 Info.plist 沿用了旧版本号。发布前同步版本并重新签名。
+plutil -replace CFBundleShortVersionString -string 1.5.0 dist/Sprout.app/Info.plist
+plutil -replace CFBundleVersion -string 16 dist/Sprout.app/Info.plist
+codesign --force --sign - dist/Sprout.app
+codesign --verify --strict dist/Sprout.app
+xcrun simctl list devices booted
+xcrun simctl install booted dist/Sprout.app
+xcrun simctl launch booted com.sproutisland.play
+(cd dist && zip -qr Sprout-v1.5.0-iOS-Simulator-arm64.zip Sprout.app)
+```
+
+脚本会先构建 H5，再把页面装入 Swift 的 WKWebView 容器。已下载模拟器压缩包的用户可直接拖入解压后的 `Sprout.app`。实体 iPhone 和 iPad 需要另行构建、配置开发者签名和描述文件，本次未提供真机 IPA。
+
 ## 目录和配音
 
 - app 包含交互逻辑、样式、课程数据、离线 AAC 配音和内容来源说明 credits.txt。
 - design 存放课程插图和图集。build.mjs 校验课程并整理本地资源。
 - android 包含 WebView 容器、启动主题、图标、系统返回逻辑和打包脚本。
-- ios 保留已有模拟器工程，1.5 仅交付 Android，未做 iOS 验证。
+- ios 包含 Swift 容器、应用配置和 arm64 模拟器构建脚本。
 - voice-map.json 用相对 app 的音频路径（省略 .m4a）标识每条配音，数组依次记录微软音色、语速相对变化百分比和合成输入。部分多音字在合成输入中用同音字标音，展示文本以课程文件为准。重新构建直接使用成品配音，无需联网调用语音服务。
 
 在家长中心点「试听配音」可分别试听四位伙伴。未预置语音的汉字依赖设备中文语音。合成语音可能出现多音字或断句偏差。部分传统蒙学内容建议由家长陪读。资料和音频的再分发与商用授权需在公开发布前另行核对。
