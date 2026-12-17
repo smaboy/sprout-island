@@ -1,0 +1,11472 @@
+{
+ "narration/plus": [
+  "Xiaoxiao",
+  -10,
+  "点一点小苹果，把它们放进来，再数数一共有几个。"
+ ],
+ "narration/minus": [
+  "Xiaoxiao",
+  -10,
+  "点一点红苹果，拿走一些，看看还剩几个。"
+ ],
+ "narration/pick": [
+  "Yunxia",
+  -6,
+  "数一数，请选出正确的数字。"
+ ],
+ "narration/again": [
+  "Xiaoyi",
+  -6,
+  "再数一次，慢慢来。"
+ ],
+ "narration/right": [
+  "Xiaoyi",
+  -6,
+  "答对啦！"
+ ],
+ "narration/listen": [
+  "Xiaoyi",
+  -6,
+  "仔细听，再找一找。"
+ ],
+ "narration/math": [
+  "Xiaoxiao",
+  -10,
+  "选一选，今天玩加法还是减法？"
+ ],
+ "narration/en": [
+  "Xiaoxiao",
+  -10,
+  "点一点，听一听。也可以试试生活英语哦。"
+ ],
+ "narration/en-apple": [
+  "Jenny",
+  -14,
+  "apple."
+ ],
+ "narration/en-banana": [
+  "Jenny",
+  -14,
+  "banana."
+ ],
+ "narration/en-grapes": [
+  "Jenny",
+  -14,
+  "grapes."
+ ],
+ "narration/en-watermelon": [
+  "Jenny",
+  -14,
+  "watermelon."
+ ],
+ "narration/en-strawberry": [
+  "Jenny",
+  -14,
+  "strawberry."
+ ],
+ "narration/en-orange": [
+  "Jenny",
+  -14,
+  "orange."
+ ],
+ "narration/en-cat": [
+  "Jenny",
+  -14,
+  "cat."
+ ],
+ "narration/en-dog": [
+  "Jenny",
+  -14,
+  "dog."
+ ],
+ "narration/en-rabbit": [
+  "Jenny",
+  -14,
+  "rabbit."
+ ],
+ "narration/en-fox": [
+  "Jenny",
+  -14,
+  "fox."
+ ],
+ "narration/en-elephant": [
+  "Jenny",
+  -14,
+  "elephant."
+ ],
+ "narration/en-panda": [
+  "Jenny",
+  -14,
+  "panda."
+ ],
+ "narration/en-red": [
+  "Jenny",
+  -14,
+  "red."
+ ],
+ "narration/en-yellow": [
+  "Jenny",
+  -14,
+  "yellow."
+ ],
+ "narration/en-blue": [
+  "Jenny",
+  -14,
+  "blue."
+ ],
+ "narration/en-green": [
+  "Jenny",
+  -14,
+  "green."
+ ],
+ "narration/en-purple": [
+  "Jenny",
+  -14,
+  "purple."
+ ],
+ "narration/en-black": [
+  "Jenny",
+  -14,
+  "black."
+ ],
+ "narration/en-milk": [
+  "Jenny",
+  -14,
+  "milk."
+ ],
+ "narration/en-bread": [
+  "Jenny",
+  -14,
+  "bread."
+ ],
+ "narration/en-egg": [
+  "Jenny",
+  -14,
+  "egg."
+ ],
+ "narration/en-cheese": [
+  "Jenny",
+  -14,
+  "cheese."
+ ],
+ "narration/en-rice": [
+  "Jenny",
+  -14,
+  "rice."
+ ],
+ "narration/en-cake": [
+  "Jenny",
+  -14,
+  "cake."
+ ],
+ "narration/en-eye": [
+  "Jenny",
+  -14,
+  "eye."
+ ],
+ "narration/en-ear": [
+  "Jenny",
+  -14,
+  "ear."
+ ],
+ "narration/en-nose": [
+  "Jenny",
+  -14,
+  "nose."
+ ],
+ "narration/en-mouth": [
+  "Jenny",
+  -14,
+  "mouth."
+ ],
+ "narration/en-hand": [
+  "Jenny",
+  -14,
+  "hand."
+ ],
+ "narration/en-foot": [
+  "Jenny",
+  -14,
+  "foot."
+ ],
+ "narration/en-car": [
+  "Jenny",
+  -14,
+  "car."
+ ],
+ "narration/en-bus": [
+  "Jenny",
+  -14,
+  "bus."
+ ],
+ "narration/en-bike": [
+  "Jenny",
+  -14,
+  "bike."
+ ],
+ "narration/en-train": [
+  "Jenny",
+  -14,
+  "train."
+ ],
+ "narration/en-plane": [
+  "Jenny",
+  -14,
+  "plane."
+ ],
+ "narration/en-ship": [
+  "Jenny",
+  -14,
+  "ship."
+ ],
+ "narration/en-sun": [
+  "Jenny",
+  -14,
+  "sun."
+ ],
+ "narration/en-moon": [
+  "Jenny",
+  -14,
+  "moon."
+ ],
+ "narration/en-star": [
+  "Jenny",
+  -14,
+  "star."
+ ],
+ "narration/en-rain": [
+  "Jenny",
+  -14,
+  "rain."
+ ],
+ "narration/en-rainbow": [
+  "Jenny",
+  -14,
+  "rainbow."
+ ],
+ "narration/en-tree": [
+  "Jenny",
+  -14,
+  "tree."
+ ],
+ "narration/en-teddy": [
+  "Jenny",
+  -14,
+  "teddy."
+ ],
+ "narration/en-ball": [
+  "Jenny",
+  -14,
+  "ball."
+ ],
+ "narration/en-kite": [
+  "Jenny",
+  -14,
+  "kite."
+ ],
+ "narration/en-drum": [
+  "Jenny",
+  -14,
+  "drum."
+ ],
+ "narration/en-yo-yo": [
+  "Jenny",
+  -14,
+  "yo-yo."
+ ],
+ "narration/en-dice": [
+  "Jenny",
+  -14,
+  "dice."
+ ],
+ "narration/en-A": [
+  "Jenny",
+  -14,
+  "A."
+ ],
+ "narration/en-B": [
+  "Jenny",
+  -14,
+  "B."
+ ],
+ "narration/en-C": [
+  "Jenny",
+  -14,
+  "C."
+ ],
+ "narration/en-D": [
+  "Jenny",
+  -14,
+  "D."
+ ],
+ "narration/en-E": [
+  "Jenny",
+  -14,
+  "E."
+ ],
+ "narration/en-F": [
+  "Jenny",
+  -14,
+  "F."
+ ],
+ "narration/en-G": [
+  "Jenny",
+  -14,
+  "G."
+ ],
+ "narration/en-H": [
+  "Jenny",
+  -14,
+  "H."
+ ],
+ "narration/en-I": [
+  "Jenny",
+  -14,
+  "I."
+ ],
+ "narration/en-J": [
+  "Jenny",
+  -14,
+  "J."
+ ],
+ "narration/en-K": [
+  "Jenny",
+  -14,
+  "K."
+ ],
+ "narration/en-L": [
+  "Jenny",
+  -14,
+  "L."
+ ],
+ "narration/en-M": [
+  "Jenny",
+  -14,
+  "M."
+ ],
+ "narration/en-N": [
+  "Jenny",
+  -14,
+  "N."
+ ],
+ "narration/en-O": [
+  "Jenny",
+  -14,
+  "O."
+ ],
+ "narration/en-P": [
+  "Jenny",
+  -14,
+  "P."
+ ],
+ "narration/en-Q": [
+  "Jenny",
+  -14,
+  "Q."
+ ],
+ "narration/en-R": [
+  "Jenny",
+  -14,
+  "R."
+ ],
+ "narration/en-S": [
+  "Jenny",
+  -14,
+  "S."
+ ],
+ "narration/en-T": [
+  "Jenny",
+  -14,
+  "T."
+ ],
+ "narration/en-U": [
+  "Jenny",
+  -14,
+  "U."
+ ],
+ "narration/en-V": [
+  "Jenny",
+  -14,
+  "V."
+ ],
+ "narration/en-W": [
+  "Jenny",
+  -14,
+  "W."
+ ],
+ "narration/en-X": [
+  "Jenny",
+  -14,
+  "X."
+ ],
+ "narration/en-Y": [
+  "Jenny",
+  -14,
+  "Y."
+ ],
+ "narration/en-Z": [
+  "Jenny",
+  -14,
+  "Z."
+ ],
+ "narration/plan": [
+  "Xiaoyi",
+  -6,
+  "嗨，你来啦！今天想先玩哪个呀？"
+ ],
+ "narration/pair": [
+  "Yunxia",
+  -6,
+  "翻一翻，找找好朋友！"
+ ],
+ "narration/pieces": [
+  "Yunxia",
+  -6,
+  "照着小图，把拼图拼好吧！"
+ ],
+ "narration/shade": [
+  "Yunxia",
+  -6,
+  "看看这个影子，它是谁呢？"
+ ],
+ "narration/pattern": [
+  "Yunxia",
+  -6,
+  "仔细看，下一个应该是什么？"
+ ],
+ "narration/sort": [
+  "Yunxia",
+  -6,
+  "找找看，哪一个和上面的是同一类？"
+ ],
+ "narration/more": [
+  "Yunxia",
+  -6,
+  "哪边的水果更多？"
+ ],
+ "narration/less": [
+  "Yunxia",
+  -6,
+  "哪边的水果更少？"
+ ],
+ "narration/shape": [
+  "Yunxia",
+  -6,
+  "哪个物品和上面的形状一样？"
+ ],
+ "narration/split": [
+  "Yunxia",
+  -6,
+  "点点苹果，分给两个好朋友吧！"
+ ],
+ "narration/photo": [
+  "Xiaoyi",
+  -6,
+  "看图片，选出对应的汉字。"
+ ],
+ "narration/try": [
+  "Xiaoyi",
+  -6,
+  "咦，再看看？"
+ ],
+ "narration/playroom": [
+  "Yunxia",
+  -6,
+  "拼一拼，找一找，选个喜欢的游戏吧！"
+ ],
+ "narration/select": [
+  "Xiaoxiao",
+  -10,
+  "请爸爸妈妈选一个适合你的年龄段。"
+ ],
+ "narration/kind": [
+  "Xiaoxiao",
+  -10,
+  "选一个小故事，听听你会怎么做。"
+ ],
+ "narration/pic山": [
+  "Xiaoxiao",
+  -10,
+  "山，大山。"
+ ],
+ "narration/pic水": [
+  "Xiaoxiao",
+  -10,
+  "水，水滴。"
+ ],
+ "narration/pic日": [
+  "Xiaoxiao",
+  -10,
+  "日，日出。"
+ ],
+ "narration/pic月": [
+  "Xiaoxiao",
+  -10,
+  "月，月亮。"
+ ],
+ "narration/pic火": [
+  "Xiaoxiao",
+  -10,
+  "火，火苗。"
+ ],
+ "narration/pic云": [
+  "Xiaoxiao",
+  -10,
+  "云，白云。"
+ ],
+ "narration/pic雨": [
+  "Xiaoxiao",
+  -10,
+  "雨，下雨。"
+ ],
+ "narration/pic雪": [
+  "Xiaoxiao",
+  -10,
+  "雪，雪花。"
+ ],
+ "narration/pic星": [
+  "Xiaoxiao",
+  -10,
+  "星，星星。"
+ ],
+ "narration/pic虹": [
+  "Xiaoxiao",
+  -10,
+  "虹，彩虹。"
+ ],
+ "narration/pic猫": [
+  "Xiaoxiao",
+  -10,
+  "猫，小猫。"
+ ],
+ "narration/pic狗": [
+  "Xiaoxiao",
+  -10,
+  "狗，小狗。"
+ ],
+ "narration/pic兔": [
+  "Xiaoxiao",
+  -10,
+  "兔，兔子。"
+ ],
+ "narration/pic鱼": [
+  "Xiaoxiao",
+  -10,
+  "鱼，小鱼。"
+ ],
+ "narration/pic鸟": [
+  "Xiaoxiao",
+  -10,
+  "鸟，小鸟。"
+ ],
+ "narration/pic牛": [
+  "Xiaoxiao",
+  -10,
+  "牛，黄牛。"
+ ],
+ "narration/pic羊": [
+  "Xiaoxiao",
+  -10,
+  "羊，绵羊。"
+ ],
+ "narration/pic马": [
+  "Xiaoxiao",
+  -10,
+  "马，小马。"
+ ],
+ "narration/pic象": [
+  "Xiaoxiao",
+  -10,
+  "象，大象。"
+ ],
+ "narration/pic龟": [
+  "Xiaoxiao",
+  -10,
+  "龟，乌龟。"
+ ],
+ "narration/pic花": [
+  "Xiaoxiao",
+  -10,
+  "花，花朵。"
+ ],
+ "narration/pic树": [
+  "Xiaoxiao",
+  -10,
+  "树，大树。"
+ ],
+ "narration/pic叶": [
+  "Xiaoxiao",
+  -10,
+  "叶，树叶。"
+ ],
+ "narration/pic芽": [
+  "Xiaoxiao",
+  -10,
+  "芽，嫩芽。"
+ ],
+ "narration/pic竹": [
+  "Xiaoxiao",
+  -10,
+  "竹，竹子。"
+ ],
+ "narration/pic瓜": [
+  "Xiaoxiao",
+  -10,
+  "瓜，西瓜。"
+ ],
+ "narration/pic桃": [
+  "Xiaoxiao",
+  -10,
+  "桃，桃子。"
+ ],
+ "narration/pic梨": [
+  "Xiaoxiao",
+  -10,
+  "梨，梨子。"
+ ],
+ "narration/pic蕉": [
+  "Xiaoxiao",
+  -10,
+  "蕉，香蕉。"
+ ],
+ "narration/pic葡": [
+  "Xiaoxiao",
+  -10,
+  "葡，葡萄。"
+ ],
+ "narration/pic手": [
+  "Xiaoxiao",
+  -10,
+  "手，小手。"
+ ],
+ "narration/pic脚": [
+  "Xiaoxiao",
+  -10,
+  "脚，小脚。"
+ ],
+ "narration/pic口": [
+  "Xiaoxiao",
+  -10,
+  "口，开口。"
+ ],
+ "narration/pic耳": [
+  "Xiaoxiao",
+  -10,
+  "耳，耳朵。"
+ ],
+ "narration/pic鼻": [
+  "Xiaoxiao",
+  -10,
+  "鼻，鼻子。"
+ ],
+ "narration/pic眼": [
+  "Xiaoxiao",
+  -10,
+  "眼，眼睛。"
+ ],
+ "narration/pic牙": [
+  "Xiaoxiao",
+  -10,
+  "牙，牙齿。"
+ ],
+ "narration/pic舌": [
+  "Xiaoxiao",
+  -10,
+  "舌，舌头。"
+ ],
+ "narration/pic脑": [
+  "Xiaoxiao",
+  -10,
+  "脑，大脑。"
+ ],
+ "narration/pic心": [
+  "Xiaoxiao",
+  -10,
+  "心，爱心。"
+ ],
+ "narration/pic门": [
+  "Xiaoxiao",
+  -10,
+  "门，大门。"
+ ],
+ "narration/pic窗": [
+  "Xiaoxiao",
+  -10,
+  "窗，窗户。"
+ ],
+ "narration/pic床": [
+  "Xiaoxiao",
+  -10,
+  "床，小床。"
+ ],
+ "narration/pic椅": [
+  "Xiaoxiao",
+  -10,
+  "椅，椅子。"
+ ],
+ "narration/pic灯": [
+  "Xiaoxiao",
+  -10,
+  "灯，电灯。"
+ ],
+ "narration/pic书": [
+  "Xiaoxiao",
+  -10,
+  "书，书本。"
+ ],
+ "narration/pic笔": [
+  "Xiaoxiao",
+  -10,
+  "笔，铅笔。"
+ ],
+ "narration/pic钟": [
+  "Xiaoxiao",
+  -10,
+  "钟，时钟。"
+ ],
+ "narration/pic奶": [
+  "Xiaoxiao",
+  -10,
+  "奶，牛奶。"
+ ],
+ "narration/pic饭": [
+  "Xiaoxiao",
+  -10,
+  "饭，米饭。"
+ ],
+ "narration/pic车": [
+  "Xiaoxiao",
+  -10,
+  "车，汽车。"
+ ],
+ "narration/pic船": [
+  "Xiaoxiao",
+  -10,
+  "船，轮船。"
+ ],
+ "narration/pic机": [
+  "Xiaoxiao",
+  -10,
+  "机，飞机。"
+ ],
+ "narration/pic桥": [
+  "Xiaoxiao",
+  -10,
+  "桥，大桥。"
+ ],
+ "narration/pic路": [
+  "Xiaoxiao",
+  -10,
+  "路，公路。"
+ ],
+ "narration/pic包": [
+  "Xiaoxiao",
+  -10,
+  "包，书包。"
+ ],
+ "narration/pic帽": [
+  "Xiaoxiao",
+  -10,
+  "帽，帽子。"
+ ],
+ "narration/pic鞋": [
+  "Xiaoxiao",
+  -10,
+  "鞋，鞋子。"
+ ],
+ "narration/pic伞": [
+  "Xiaoxiao",
+  -10,
+  "伞，雨伞。"
+ ],
+ "narration/pic球": [
+  "Xiaoxiao",
+  -10,
+  "球，气球。"
+ ],
+ "narration/ask0": [
+  "Xiaoxiao",
+  -10,
+  "早上见到老师了。你会怎么做？"
+ ],
+ "narration/line0-0": [
+  "Xiaoyi",
+  -6,
+  "老师早上好。"
+ ],
+ "narration/line0-1": [
+  "Xiaoyi",
+  -6,
+  "扭头走开。"
+ ],
+ "narration/line0-2": [
+  "Xiaoxiao",
+  -10,
+  "见面主动问好，真有礼貌。"
+ ],
+ "narration/ask1": [
+  "Xiaoxiao",
+  -10,
+  "朋友送你礼物。你会怎么做？"
+ ],
+ "narration/line1-0": [
+  "Xiaoyi",
+  -6,
+  "快给我！"
+ ],
+ "narration/line1-1": [
+  "Xiaoyi",
+  -6,
+  "谢谢你！"
+ ],
+ "narration/line1-2": [
+  "Xiaoxiao",
+  -10,
+  "收到礼物，记得说谢谢。"
+ ],
+ "narration/ask2": [
+  "Xiaoxiao",
+  -10,
+  "想玩别人的玩具。你会怎么做？"
+ ],
+ "narration/line2-0": [
+  "Xiaoyi",
+  -6,
+  "先问能借我吗。"
+ ],
+ "narration/line2-1": [
+  "Xiaoyi",
+  -6,
+  "直接拿走。"
+ ],
+ "narration/line2-2": [
+  "Xiaoxiao",
+  -10,
+  "先问一问，等对方同意再拿。"
+ ],
+ "narration/ask3": [
+  "Xiaoxiao",
+  -10,
+  "滑梯前有人在等。你会怎么做？"
+ ],
+ "narration/line3-0": [
+  "Xiaoyi",
+  -6,
+  "挤到最前面。"
+ ],
+ "narration/line3-1": [
+  "Xiaoyi",
+  -6,
+  "排在队伍后面。"
+ ],
+ "narration/line3-2": [
+  "Xiaoxiao",
+  -10,
+  "排好队，轮流玩。"
+ ],
+ "narration/ask4": [
+  "Xiaoxiao",
+  -10,
+  "玩完沙子要吃饭了。你会怎么做？"
+ ],
+ "narration/line4-0": [
+  "Xiaoyi",
+  -6,
+  "先洗干净手。"
+ ],
+ "narration/line4-1": [
+  "Xiaoyi",
+  -6,
+  "直接拿饼干。"
+ ],
+ "narration/line4-2": [
+  "Xiaoxiao",
+  -10,
+  "吃东西前先洗手。"
+ ],
+ "narration/ask5": [
+  "Xiaoxiao",
+  -10,
+  "在图书馆想说话。你会怎么做？"
+ ],
+ "narration/line5-0": [
+  "Xiaoyi",
+  -6,
+  "大声喊。"
+ ],
+ "narration/line5-1": [
+  "Xiaoyi",
+  -6,
+  "轻声说。"
+ ],
+ "narration/line5-2": [
+  "Xiaoxiao",
+  -10,
+  "声音轻一点，大家都能安心看书。"
+ ],
+ "narration/ask6": [
+  "Xiaoxiao",
+  -10,
+  "不小心碰倒朋友的积木。你会怎么做？"
+ ],
+ "narration/line6-0": [
+  "Xiaoyi",
+  -6,
+  "道歉并帮忙搭好。"
+ ],
+ "narration/line6-1": [
+  "Xiaoyi",
+  -6,
+  "悄悄走开。"
+ ],
+ "narration/line6-2": [
+  "Xiaoxiao",
+  -10,
+  "说声对不起，再一起想办法补救。"
+ ],
+ "narration/ask7": [
+  "Xiaoxiao",
+  -10,
+  "小伙伴有点难过。你会怎么做？"
+ ],
+ "narration/line7-0": [
+  "Xiaoyi",
+  -6,
+  "笑话他。"
+ ],
+ "narration/line7-1": [
+  "Xiaoyi",
+  -6,
+  "问问怎么了。"
+ ],
+ "narration/line7-2": [
+  "Xiaoxiao",
+  -10,
+  "先听听他的感受，陪陪他。"
+ ],
+ "narration/ask8": [
+  "Xiaoxiao",
+  -10,
+  "想进别人的房间。你会怎么做？"
+ ],
+ "narration/line8-0": [
+  "Xiaoyi",
+  -6,
+  "敲门等回应。"
+ ],
+ "narration/line8-1": [
+  "Xiaoyi",
+  -6,
+  "推门就进。"
+ ],
+ "narration/line8-2": [
+  "Xiaoxiao",
+  -10,
+  "先敲门，得到允许再进去。"
+ ],
+ "narration/ask9": [
+  "Xiaoxiao",
+  -10,
+  "玩完拼图要离开了。你会怎么做？"
+ ],
+ "narration/line9-0": [
+  "Xiaoyi",
+  -6,
+  "留在地上。"
+ ],
+ "narration/line9-1": [
+  "Xiaoyi",
+  -6,
+  "收进盒子。"
+ ],
+ "narration/line9-2": [
+  "Xiaoxiao",
+  -10,
+  "玩具回到家，下次更好找。"
+ ],
+ "narration/sentence山": [
+  "Xiaoxiao",
+  -10,
+  "大山穿上了绿衣裳。"
+ ],
+ "narration/sentence水": [
+  "Xiaoxiao",
+  -10,
+  "水滴在叶子上滚来滚去。"
+ ],
+ "narration/sentence日": [
+  "Xiaoxiao",
+  -10,
+  "我们一起看日出。"
+ ],
+ "narration/sentence月": [
+  "Xiaoxiao",
+  -10,
+  "月亮像一条小船。"
+ ],
+ "narration/sentence火": [
+  "Xiaoxiao",
+  -10,
+  "小火苗跳起了舞。"
+ ],
+ "narration/sentence云": [
+  "Xiaoxiao",
+  -10,
+  "白云像一团棉花。"
+ ],
+ "narration/sentence雨": [
+  "Xiaoxiao",
+  -10,
+  "下雨了，记得带伞。"
+ ],
+ "narration/sentence雪": [
+  "Xiaoxiao",
+  -10,
+  "雪花落在我的手上。"
+ ],
+ "narration/sentence星": [
+  "Xiaoxiao",
+  -10,
+  "星星在天上眨眼睛。"
+ ],
+ "narration/sentence虹": [
+  "Xiaoxiao",
+  -10,
+  "雨后，彩虹出来了。"
+ ],
+ "narration/sentence猫": [
+  "Xiaoxiao",
+  -10,
+  "小猫在窗台上晒太阳。"
+ ],
+ "narration/sentence狗": [
+  "Xiaoxiao",
+  -10,
+  "小狗摇着尾巴跑过来。"
+ ],
+ "narration/sentence兔": [
+  "Xiaoxiao",
+  -10,
+  "兔子爱吃青草。"
+ ],
+ "narration/sentence鱼": [
+  "Xiaoxiao",
+  -10,
+  "小鱼在水里吐泡泡。"
+ ],
+ "narration/sentence鸟": [
+  "Xiaoxiao",
+  -10,
+  "小鸟在树上唱歌。"
+ ],
+ "narration/sentence牛": [
+  "Xiaoxiao",
+  -10,
+  "黄牛慢慢地吃草。"
+ ],
+ "narration/sentence羊": [
+  "Xiaoxiao",
+  -10,
+  "绵羊的毛软绵绵。"
+ ],
+ "narration/sentence马": [
+  "Xiaoxiao",
+  -10,
+  "小马在草地上跑。"
+ ],
+ "narration/sentence象": [
+  "Xiaoxiao",
+  -10,
+  "大象用鼻子喷水。"
+ ],
+ "narration/sentence龟": [
+  "Xiaoxiao",
+  -10,
+  "乌龟背着小房子。"
+ ],
+ "narration/sentence花": [
+  "Xiaoxiao",
+  -10,
+  "花朵引来了小蜜蜂。"
+ ],
+ "narration/sentence树": [
+  "Xiaoxiao",
+  -10,
+  "大树给我们撑起绿伞。"
+ ],
+ "narration/sentence叶": [
+  "Xiaoxiao",
+  -10,
+  "树叶随风飘下来。"
+ ],
+ "narration/sentence芽": [
+  "Xiaoxiao",
+  -10,
+  "嫩芽从泥土里钻出来。"
+ ],
+ "narration/sentence竹": [
+  "Xiaoxiao",
+  -10,
+  "熊猫在吃竹子。"
+ ],
+ "narration/sentence瓜": [
+  "Xiaoxiao",
+  -10,
+  "西瓜里面红红的。"
+ ],
+ "narration/sentence桃": [
+  "Xiaoxiao",
+  -10,
+  "桃子有一层细细的毛。"
+ ],
+ "narration/sentence梨": [
+  "Xiaoxiao",
+  -10,
+  "梨子又脆又甜。"
+ ],
+ "narration/sentence蕉": [
+  "Xiaoxiao",
+  -10,
+  "香蕉弯弯像月亮。"
+ ],
+ "narration/sentence葡": [
+  "Xiaoxiao",
+  -10,
+  "一串葡萄挂在架子上。"
+ ],
+ "narration/sentence手": [
+  "Xiaoxiao",
+  -10,
+  "吃饭前，洗洗小手。"
+ ],
+ "narration/sentence脚": [
+  "Xiaoxiao",
+  -10,
+  "小脚踩在软软的沙子上。"
+ ],
+ "narration/sentence口": [
+  "Xiaoxiao",
+  -10,
+  "我开口唱了一首歌。"
+ ],
+ "narration/sentence耳": [
+  "Xiaoxiao",
+  -10,
+  "耳朵听见了风声。"
+ ],
+ "narration/sentence鼻": [
+  "Xiaoxiao",
+  -10,
+  "鼻子闻到了花香。"
+ ],
+ "narration/sentence眼": [
+  "Xiaoxiao",
+  -10,
+  "眼睛看到了彩虹。"
+ ],
+ "narration/sentence牙": [
+  "Xiaoxiao",
+  -10,
+  "早晚刷牙，保护牙齿。"
+ ],
+ "narration/sentence舌": [
+  "Xiaoxiao",
+  -10,
+  "舌头尝到了甜味。"
+ ],
+ "narration/sentence脑": [
+  "Xiaoxiao",
+  -10,
+  "大脑帮我想办法。"
+ ],
+ "narration/sentence心": [
+  "Xiaoxiao",
+  -10,
+  "我画了一颗红红的爱心。"
+ ],
+ "narration/sentence门": [
+  "Xiaoxiao",
+  -10,
+  "我轻轻推开大门。"
+ ],
+ "narration/sentence窗": [
+  "Xiaoxiao",
+  -10,
+  "阳光从窗户照进来。"
+ ],
+ "narration/sentence床": [
+  "Xiaoxiao",
+  -10,
+  "小床上放着一个枕头。"
+ ],
+ "narration/sentence椅": [
+  "Xiaoxiao",
+  -10,
+  "小猫躲在椅子下。"
+ ],
+ "narration/sentence灯": [
+  "Xiaoxiao",
+  -10,
+  "天黑了，打开电灯。"
+ ],
+ "narration/sentence书": [
+  "Xiaoxiao",
+  -10,
+  "我把书本放回书架。"
+ ],
+ "narration/sentence笔": [
+  "Xiaoxiao",
+  -10,
+  "我用铅笔画了一朵花。"
+ ],
+ "narration/sentence钟": [
+  "Xiaoxiao",
+  -10,
+  "时钟滴答滴答响。"
+ ],
+ "narration/sentence奶": [
+  "Xiaoxiao",
+  -10,
+  "我喝了一杯牛奶。"
+ ],
+ "narration/sentence饭": [
+  "Xiaoxiao",
+  -10,
+  "碗里的米饭香喷喷。"
+ ],
+ "narration/sentence车": [
+  "Xiaoxiao",
+  -10,
+  "汽车在路上跑。"
+ ],
+ "narration/sentence船": [
+  "Xiaoxiao",
+  -10,
+  "轮船在海上航行。"
+ ],
+ "narration/sentence机": [
+  "Xiaoxiao",
+  -10,
+  "飞机飞上了蓝天。"
+ ],
+ "narration/sentence桥": [
+  "Xiaoxiao",
+  -10,
+  "大桥连着河的两岸。"
+ ],
+ "narration/sentence路": [
+  "Xiaoxiao",
+  -10,
+  "公路弯弯通向远方。"
+ ],
+ "narration/sentence包": [
+  "Xiaoxiao",
+  -10,
+  "我自己整理书包。"
+ ],
+ "narration/sentence帽": [
+  "Xiaoxiao",
+  -10,
+  "风吹走了我的帽子。"
+ ],
+ "narration/sentence鞋": [
+  "Xiaoxiao",
+  -10,
+  "我会自己穿鞋子。"
+ ],
+ "narration/sentence伞": [
+  "Xiaoxiao",
+  -10,
+  "下雨了，撑开雨伞。"
+ ],
+ "narration/sentence球": [
+  "Xiaoxiao",
+  -10,
+  "红气球飘起来了。"
+ ],
+ "narration/do0-0": [
+  "Jenny",
+  -14,
+  "Put an apple in the basket."
+ ],
+ "narration/do0-1": [
+  "Jenny",
+  -14,
+  "Add a banana."
+ ],
+ "narration/do0-2": [
+  "Jenny",
+  -14,
+  "Bring some grapes."
+ ],
+ "narration/do1-0": [
+  "Jenny",
+  -14,
+  "Milk, please."
+ ],
+ "narration/do1-1": [
+  "Jenny",
+  -14,
+  "May I have some bread?"
+ ],
+ "narration/do1-2": [
+  "Jenny",
+  -14,
+  "I would like an egg."
+ ],
+ "narration/do2-0": [
+  "Jenny",
+  -14,
+  "Find the teddy bear."
+ ],
+ "narration/do2-1": [
+  "Jenny",
+  -14,
+  "Pick up the ball."
+ ],
+ "narration/do2-2": [
+  "Jenny",
+  -14,
+  "Put the kite away."
+ ],
+ "narration/do3-0": [
+  "Jenny",
+  -14,
+  "Let's take the bus."
+ ],
+ "narration/do3-1": [
+  "Jenny",
+  -14,
+  "Can you see the train?"
+ ],
+ "narration/do3-2": [
+  "Jenny",
+  -14,
+  "Point to the plane."
+ ],
+ "narration/review": [
+  "Xiaoyi",
+  -6,
+  "还记得吗？一起来试试吧。"
+ ],
+ "narration/magic": [
+  "Xiaoyi",
+  -6,
+  "点一点图画，看看它会变成哪个字。"
+ ],
+ "narration/scene": [
+  "Xiaoxiao",
+  -10,
+  "我们一起听英语，动动小手，完成任务吧。"
+ ],
+ "narration/山": [
+  "Xiaoxiao",
+  -14,
+  "山。"
+ ],
+ "narration/水": [
+  "Xiaoxiao",
+  -14,
+  "水。"
+ ],
+ "narration/日": [
+  "Xiaoxiao",
+  -14,
+  "日。"
+ ],
+ "narration/月": [
+  "Xiaoxiao",
+  -14,
+  "月。"
+ ],
+ "narration/火": [
+  "Xiaoxiao",
+  -14,
+  "火。"
+ ],
+ "narration/土": [
+  "Xiaoxiao",
+  -14,
+  "土。"
+ ],
+ "narration/木": [
+  "Xiaoxiao",
+  -14,
+  "木。"
+ ],
+ "narration/石": [
+  "Xiaoxiao",
+  -14,
+  "石。"
+ ],
+ "narration/风": [
+  "Xiaoxiao",
+  -14,
+  "风。"
+ ],
+ "narration/雨": [
+  "Xiaoxiao",
+  -14,
+  "雨。"
+ ],
+ "narration/云": [
+  "Xiaoxiao",
+  -14,
+  "云。"
+ ],
+ "narration/雪": [
+  "Xiaoxiao",
+  -14,
+  "雪。"
+ ],
+ "narration/天": [
+  "Xiaoxiao",
+  -14,
+  "天。"
+ ],
+ "narration/星": [
+  "Xiaoxiao",
+  -14,
+  "星。"
+ ],
+ "narration/光": [
+  "Xiaoxiao",
+  -14,
+  "光。"
+ ],
+ "narration/田": [
+  "Xiaoxiao",
+  -14,
+  "田。"
+ ],
+ "narration/人": [
+  "Xiaoxiao",
+  -14,
+  "人。"
+ ],
+ "narration/口": [
+  "Xiaoxiao",
+  -14,
+  "口。"
+ ],
+ "narration/手": [
+  "Xiaoxiao",
+  -14,
+  "手。"
+ ],
+ "narration/足": [
+  "Xiaoxiao",
+  -14,
+  "足。"
+ ],
+ "narration/目": [
+  "Xiaoxiao",
+  -14,
+  "目。"
+ ],
+ "narration/耳": [
+  "Xiaoxiao",
+  -14,
+  "耳。"
+ ],
+ "narration/头": [
+  "Xiaoxiao",
+  -14,
+  "头。"
+ ],
+ "narration/心": [
+  "Xiaoxiao",
+  -14,
+  "心。"
+ ],
+ "narration/牙": [
+  "Xiaoxiao",
+  -14,
+  "牙。"
+ ],
+ "narration/男": [
+  "Xiaoxiao",
+  -14,
+  "男。"
+ ],
+ "narration/女": [
+  "Xiaoxiao",
+  -14,
+  "女。"
+ ],
+ "narration/爸": [
+  "Xiaoxiao",
+  -14,
+  "爸。"
+ ],
+ "narration/妈": [
+  "Xiaoxiao",
+  -14,
+  "妈。"
+ ],
+ "narration/子": [
+  "Xiaoxiao",
+  -14,
+  "子。"
+ ],
+ "narration/家": [
+  "Xiaoxiao",
+  -14,
+  "家。"
+ ],
+ "narration/我": [
+  "Xiaoxiao",
+  -14,
+  "我。"
+ ],
+ "narration/牛": [
+  "Xiaoxiao",
+  -14,
+  "牛。"
+ ],
+ "narration/羊": [
+  "Xiaoxiao",
+  -14,
+  "羊。"
+ ],
+ "narration/马": [
+  "Xiaoxiao",
+  -14,
+  "马。"
+ ],
+ "narration/鸟": [
+  "Xiaoxiao",
+  -14,
+  "鸟。"
+ ],
+ "narration/鱼": [
+  "Xiaoxiao",
+  -14,
+  "鱼。"
+ ],
+ "narration/虫": [
+  "Xiaoxiao",
+  -14,
+  "虫。"
+ ],
+ "narration/犬": [
+  "Xiaoxiao",
+  -14,
+  "犬。"
+ ],
+ "narration/猫": [
+  "Xiaoxiao",
+  -14,
+  "猫。"
+ ],
+ "narration/狗": [
+  "Xiaoxiao",
+  -14,
+  "狗。"
+ ],
+ "narration/兔": [
+  "Xiaoxiao",
+  -14,
+  "兔。"
+ ],
+ "narration/龙": [
+  "Xiaoxiao",
+  -14,
+  "龙。"
+ ],
+ "narration/虎": [
+  "Xiaoxiao",
+  -14,
+  "虎。"
+ ],
+ "narration/鸡": [
+  "Xiaoxiao",
+  -14,
+  "鸡。"
+ ],
+ "narration/鸭": [
+  "Xiaoxiao",
+  -14,
+  "鸭。"
+ ],
+ "narration/象": [
+  "Xiaoxiao",
+  -14,
+  "象。"
+ ],
+ "narration/猴": [
+  "Xiaoxiao",
+  -14,
+  "猴。"
+ ],
+ "narration/花": [
+  "Xiaoxiao",
+  -14,
+  "花。"
+ ],
+ "narration/草": [
+  "Xiaoxiao",
+  -14,
+  "草。"
+ ],
+ "narration/树": [
+  "Xiaoxiao",
+  -14,
+  "树。"
+ ],
+ "narration/叶": [
+  "Xiaoxiao",
+  -14,
+  "叶。"
+ ],
+ "narration/根": [
+  "Xiaoxiao",
+  -14,
+  "根。"
+ ],
+ "narration/瓜": [
+  "Xiaoxiao",
+  -14,
+  "瓜。"
+ ],
+ "narration/米": [
+  "Xiaoxiao",
+  -14,
+  "米。"
+ ],
+ "narration/竹": [
+  "Xiaoxiao",
+  -14,
+  "竹。"
+ ],
+ "narration/禾": [
+  "Xiaoxiao",
+  -14,
+  "禾。"
+ ],
+ "narration/林": [
+  "Xiaoxiao",
+  -14,
+  "林。"
+ ],
+ "narration/苗": [
+  "Xiaoxiao",
+  -14,
+  "苗。"
+ ],
+ "narration/桃": [
+  "Xiaoxiao",
+  -14,
+  "桃。"
+ ],
+ "narration/豆": [
+  "Xiaoxiao",
+  -14,
+  "豆。"
+ ],
+ "narration/苹": [
+  "Xiaoxiao",
+  -14,
+  "苹。"
+ ],
+ "narration/果": [
+  "Xiaoxiao",
+  -14,
+  "果。"
+ ],
+ "narration/菜": [
+  "Xiaoxiao",
+  -14,
+  "菜。"
+ ],
+ "narration/上": [
+  "Xiaoxiao",
+  -14,
+  "上。"
+ ],
+ "narration/下": [
+  "Xiaoxiao",
+  -14,
+  "下。"
+ ],
+ "narration/左": [
+  "Xiaoxiao",
+  -14,
+  "左。"
+ ],
+ "narration/右": [
+  "Xiaoxiao",
+  -14,
+  "右。"
+ ],
+ "narration/前": [
+  "Xiaoxiao",
+  -14,
+  "前。"
+ ],
+ "narration/后": [
+  "Xiaoxiao",
+  -14,
+  "后。"
+ ],
+ "narration/里": [
+  "Xiaoxiao",
+  -14,
+  "里。"
+ ],
+ "narration/外": [
+  "Xiaoxiao",
+  -14,
+  "外。"
+ ],
+ "narration/中": [
+  "Xiaoxiao",
+  -14,
+  "中。"
+ ],
+ "narration/东": [
+  "Xiaoxiao",
+  -14,
+  "东。"
+ ],
+ "narration/西": [
+  "Xiaoxiao",
+  -14,
+  "西。"
+ ],
+ "narration/南": [
+  "Xiaoxiao",
+  -14,
+  "南。"
+ ],
+ "narration/北": [
+  "Xiaoxiao",
+  -14,
+  "北。"
+ ],
+ "narration/大": [
+  "Xiaoxiao",
+  -14,
+  "大。"
+ ],
+ "narration/小": [
+  "Xiaoxiao",
+  -14,
+  "小。"
+ ],
+ "narration/高": [
+  "Xiaoxiao",
+  -14,
+  "高。"
+ ],
+ "narration/走": [
+  "Xiaoxiao",
+  -14,
+  "走。"
+ ],
+ "narration/跑": [
+  "Xiaoxiao",
+  -14,
+  "跑。"
+ ],
+ "narration/跳": [
+  "Xiaoxiao",
+  -14,
+  "跳。"
+ ],
+ "narration/飞": [
+  "Xiaoxiao",
+  -14,
+  "飞。"
+ ],
+ "narration/看": [
+  "Xiaoxiao",
+  -14,
+  "看。"
+ ],
+ "narration/听": [
+  "Xiaoxiao",
+  -14,
+  "听。"
+ ],
+ "narration/说": [
+  "Xiaoxiao",
+  -14,
+  "说。"
+ ],
+ "narration/笑": [
+  "Xiaoxiao",
+  -14,
+  "笑。"
+ ],
+ "narration/吃": [
+  "Xiaoxiao",
+  -14,
+  "吃。"
+ ],
+ "narration/喝": [
+  "Xiaoxiao",
+  -14,
+  "喝。"
+ ],
+ "narration/读": [
+  "Xiaoxiao",
+  -14,
+  "读。"
+ ],
+ "narration/写": [
+  "Xiaoxiao",
+  -14,
+  "写。"
+ ],
+ "narration/坐": [
+  "Xiaoxiao",
+  -14,
+  "坐。"
+ ],
+ "narration/开": [
+  "Xiaoxiao",
+  -14,
+  "开。"
+ ],
+ "narration/关": [
+  "Xiaoxiao",
+  -14,
+  "关。"
+ ],
+ "narration/玩": [
+  "Xiaoxiao",
+  -14,
+  "玩。"
+ ],
+ "narration/一": [
+  "Xiaoxiao",
+  -14,
+  "一。"
+ ],
+ "narration/二": [
+  "Xiaoxiao",
+  -14,
+  "二。"
+ ],
+ "narration/三": [
+  "Xiaoxiao",
+  -14,
+  "三。"
+ ],
+ "narration/四": [
+  "Xiaoxiao",
+  -14,
+  "四。"
+ ],
+ "narration/五": [
+  "Xiaoxiao",
+  -14,
+  "五。"
+ ],
+ "narration/六": [
+  "Xiaoxiao",
+  -14,
+  "六。"
+ ],
+ "narration/七": [
+  "Xiaoxiao",
+  -14,
+  "七。"
+ ],
+ "narration/八": [
+  "Xiaoxiao",
+  -14,
+  "八。"
+ ],
+ "narration/九": [
+  "Xiaoxiao",
+  -14,
+  "九。"
+ ],
+ "narration/十": [
+  "Xiaoxiao",
+  -14,
+  "十。"
+ ],
+ "narration/百": [
+  "Xiaoxiao",
+  -14,
+  "百。"
+ ],
+ "narration/千": [
+  "Xiaoxiao",
+  -14,
+  "千。"
+ ],
+ "narration/万": [
+  "Xiaoxiao",
+  -14,
+  "万。"
+ ],
+ "narration/多": [
+  "Xiaoxiao",
+  -14,
+  "多。"
+ ],
+ "narration/少": [
+  "Xiaoxiao",
+  -14,
+  "少。"
+ ],
+ "narration/零": [
+  "Xiaoxiao",
+  -14,
+  "零。"
+ ],
+ "narration/早": [
+  "Xiaoxiao",
+  -14,
+  "早。"
+ ],
+ "narration/晚": [
+  "Xiaoxiao",
+  -14,
+  "晚。"
+ ],
+ "narration/书": [
+  "Xiaoxiao",
+  -14,
+  "书。"
+ ],
+ "narration/车": [
+  "Xiaoxiao",
+  -14,
+  "车。"
+ ],
+ "narration/门": [
+  "Xiaoxiao",
+  -14,
+  "门。"
+ ],
+ "narration/衣": [
+  "Xiaoxiao",
+  -14,
+  "衣。"
+ ],
+ "narration/床": [
+  "Xiaoxiao",
+  -14,
+  "床。"
+ ],
+ "narration/灯": [
+  "Xiaoxiao",
+  -14,
+  "灯。"
+ ],
+ "narration/球": [
+  "Xiaoxiao",
+  -14,
+  "球。"
+ ],
+ "narration/船": [
+  "Xiaoxiao",
+  -14,
+  "船。"
+ ],
+ "narration/学": [
+  "Xiaoxiao",
+  -14,
+  "学。"
+ ],
+ "narration/校": [
+  "Xiaoxiao",
+  -14,
+  "校。"
+ ],
+ "narration/好": [
+  "Xiaoxiao",
+  -14,
+  "好。"
+ ],
+ "narration/朋": [
+  "Xiaoxiao",
+  -14,
+  "朋。"
+ ],
+ "narration/友": [
+  "Xiaoxiao",
+  -14,
+  "友。"
+ ],
+ "narration/爱": [
+  "Xiaoxiao",
+  -14,
+  "爱。"
+ ],
+ "narration/0": [
+  "Xiaoxiao",
+  -14,
+  "零。"
+ ],
+ "narration/1": [
+  "Xiaoxiao",
+  -14,
+  "一。"
+ ],
+ "narration/2": [
+  "Xiaoxiao",
+  -14,
+  "二。"
+ ],
+ "narration/3": [
+  "Xiaoxiao",
+  -14,
+  "三。"
+ ],
+ "narration/4": [
+  "Xiaoxiao",
+  -14,
+  "四。"
+ ],
+ "narration/5": [
+  "Xiaoxiao",
+  -14,
+  "五。"
+ ],
+ "narration/6": [
+  "Xiaoxiao",
+  -14,
+  "六。"
+ ],
+ "narration/7": [
+  "Xiaoxiao",
+  -14,
+  "七。"
+ ],
+ "narration/8": [
+  "Xiaoxiao",
+  -14,
+  "八。"
+ ],
+ "narration/9": [
+  "Xiaoxiao",
+  -14,
+  "九。"
+ ],
+ "narration/10": [
+  "Xiaoxiao",
+  -14,
+  "十。"
+ ],
+ "narration/11": [
+  "Xiaoxiao",
+  -14,
+  "十一。"
+ ],
+ "narration/12": [
+  "Xiaoxiao",
+  -14,
+  "十二。"
+ ],
+ "narration/13": [
+  "Xiaoxiao",
+  -14,
+  "十三。"
+ ],
+ "narration/14": [
+  "Xiaoxiao",
+  -14,
+  "十四。"
+ ],
+ "narration/15": [
+  "Xiaoxiao",
+  -14,
+  "十五。"
+ ],
+ "narration/16": [
+  "Xiaoxiao",
+  -14,
+  "十六。"
+ ],
+ "narration/17": [
+  "Xiaoxiao",
+  -14,
+  "十七。"
+ ],
+ "narration/18": [
+  "Xiaoxiao",
+  -14,
+  "十八。"
+ ],
+ "narration/19": [
+  "Xiaoxiao",
+  -14,
+  "十九。"
+ ],
+ "narration/20": [
+  "Xiaoxiao",
+  -14,
+  "二十。"
+ ],
+ "narration/21": [
+  "Xiaoxiao",
+  -14,
+  "二十一。"
+ ],
+ "narration/22": [
+  "Xiaoxiao",
+  -14,
+  "二十二。"
+ ],
+ "narration/23": [
+  "Xiaoxiao",
+  -14,
+  "二十三。"
+ ],
+ "narration/24": [
+  "Xiaoxiao",
+  -14,
+  "二十四。"
+ ],
+ "narration/25": [
+  "Xiaoxiao",
+  -14,
+  "二十五。"
+ ],
+ "narration/26": [
+  "Xiaoxiao",
+  -14,
+  "二十六。"
+ ],
+ "narration/27": [
+  "Xiaoxiao",
+  -14,
+  "二十七。"
+ ],
+ "narration/28": [
+  "Xiaoxiao",
+  -14,
+  "二十八。"
+ ],
+ "narration/29": [
+  "Xiaoxiao",
+  -14,
+  "二十九。"
+ ],
+ "narration/30": [
+  "Xiaoxiao",
+  -14,
+  "三十。"
+ ],
+ "narration/31": [
+  "Xiaoxiao",
+  -14,
+  "三十一。"
+ ],
+ "narration/32": [
+  "Xiaoxiao",
+  -14,
+  "三十二。"
+ ],
+ "narration/33": [
+  "Xiaoxiao",
+  -14,
+  "三十三。"
+ ],
+ "narration/34": [
+  "Xiaoxiao",
+  -14,
+  "三十四。"
+ ],
+ "narration/35": [
+  "Xiaoxiao",
+  -14,
+  "三十五。"
+ ],
+ "narration/36": [
+  "Xiaoxiao",
+  -14,
+  "三十六。"
+ ],
+ "narration/37": [
+  "Xiaoxiao",
+  -14,
+  "三十七。"
+ ],
+ "narration/38": [
+  "Xiaoxiao",
+  -14,
+  "三十八。"
+ ],
+ "narration/39": [
+  "Xiaoxiao",
+  -14,
+  "三十九。"
+ ],
+ "narration/40": [
+  "Xiaoxiao",
+  -14,
+  "四十。"
+ ],
+ "narration/41": [
+  "Xiaoxiao",
+  -14,
+  "四十一。"
+ ],
+ "narration/42": [
+  "Xiaoxiao",
+  -14,
+  "四十二。"
+ ],
+ "narration/43": [
+  "Xiaoxiao",
+  -14,
+  "四十三。"
+ ],
+ "narration/44": [
+  "Xiaoxiao",
+  -14,
+  "四十四。"
+ ],
+ "narration/45": [
+  "Xiaoxiao",
+  -14,
+  "四十五。"
+ ],
+ "narration/46": [
+  "Xiaoxiao",
+  -14,
+  "四十六。"
+ ],
+ "narration/47": [
+  "Xiaoxiao",
+  -14,
+  "四十七。"
+ ],
+ "narration/48": [
+  "Xiaoxiao",
+  -14,
+  "四十八。"
+ ],
+ "narration/49": [
+  "Xiaoxiao",
+  -14,
+  "四十九。"
+ ],
+ "narration/50": [
+  "Xiaoxiao",
+  -14,
+  "五十。"
+ ],
+ "narration/51": [
+  "Xiaoxiao",
+  -14,
+  "五十一。"
+ ],
+ "narration/52": [
+  "Xiaoxiao",
+  -14,
+  "五十二。"
+ ],
+ "narration/53": [
+  "Xiaoxiao",
+  -14,
+  "五十三。"
+ ],
+ "narration/54": [
+  "Xiaoxiao",
+  -14,
+  "五十四。"
+ ],
+ "narration/55": [
+  "Xiaoxiao",
+  -14,
+  "五十五。"
+ ],
+ "narration/56": [
+  "Xiaoxiao",
+  -14,
+  "五十六。"
+ ],
+ "narration/57": [
+  "Xiaoxiao",
+  -14,
+  "五十七。"
+ ],
+ "narration/58": [
+  "Xiaoxiao",
+  -14,
+  "五十八。"
+ ],
+ "narration/59": [
+  "Xiaoxiao",
+  -14,
+  "五十九。"
+ ],
+ "narration/60": [
+  "Xiaoxiao",
+  -14,
+  "六十。"
+ ],
+ "narration/61": [
+  "Xiaoxiao",
+  -14,
+  "六十一。"
+ ],
+ "narration/62": [
+  "Xiaoxiao",
+  -14,
+  "六十二。"
+ ],
+ "narration/63": [
+  "Xiaoxiao",
+  -14,
+  "六十三。"
+ ],
+ "narration/64": [
+  "Xiaoxiao",
+  -14,
+  "六十四。"
+ ],
+ "narration/65": [
+  "Xiaoxiao",
+  -14,
+  "六十五。"
+ ],
+ "narration/66": [
+  "Xiaoxiao",
+  -14,
+  "六十六。"
+ ],
+ "narration/67": [
+  "Xiaoxiao",
+  -14,
+  "六十七。"
+ ],
+ "narration/68": [
+  "Xiaoxiao",
+  -14,
+  "六十八。"
+ ],
+ "narration/69": [
+  "Xiaoxiao",
+  -14,
+  "六十九。"
+ ],
+ "narration/70": [
+  "Xiaoxiao",
+  -14,
+  "七十。"
+ ],
+ "narration/71": [
+  "Xiaoxiao",
+  -14,
+  "七十一。"
+ ],
+ "narration/72": [
+  "Xiaoxiao",
+  -14,
+  "七十二。"
+ ],
+ "narration/73": [
+  "Xiaoxiao",
+  -14,
+  "七十三。"
+ ],
+ "narration/74": [
+  "Xiaoxiao",
+  -14,
+  "七十四。"
+ ],
+ "narration/75": [
+  "Xiaoxiao",
+  -14,
+  "七十五。"
+ ],
+ "narration/76": [
+  "Xiaoxiao",
+  -14,
+  "七十六。"
+ ],
+ "narration/77": [
+  "Xiaoxiao",
+  -14,
+  "七十七。"
+ ],
+ "narration/78": [
+  "Xiaoxiao",
+  -14,
+  "七十八。"
+ ],
+ "narration/79": [
+  "Xiaoxiao",
+  -14,
+  "七十九。"
+ ],
+ "narration/80": [
+  "Xiaoxiao",
+  -14,
+  "八十。"
+ ],
+ "narration/81": [
+  "Xiaoxiao",
+  -14,
+  "八十一。"
+ ],
+ "narration/82": [
+  "Xiaoxiao",
+  -14,
+  "八十二。"
+ ],
+ "narration/83": [
+  "Xiaoxiao",
+  -14,
+  "八十三。"
+ ],
+ "narration/84": [
+  "Xiaoxiao",
+  -14,
+  "八十四。"
+ ],
+ "narration/85": [
+  "Xiaoxiao",
+  -14,
+  "八十五。"
+ ],
+ "narration/86": [
+  "Xiaoxiao",
+  -14,
+  "八十六。"
+ ],
+ "narration/87": [
+  "Xiaoxiao",
+  -14,
+  "八十七。"
+ ],
+ "narration/88": [
+  "Xiaoxiao",
+  -14,
+  "八十八。"
+ ],
+ "narration/89": [
+  "Xiaoxiao",
+  -14,
+  "八十九。"
+ ],
+ "narration/90": [
+  "Xiaoxiao",
+  -14,
+  "九十。"
+ ],
+ "narration/91": [
+  "Xiaoxiao",
+  -14,
+  "九十一。"
+ ],
+ "narration/92": [
+  "Xiaoxiao",
+  -14,
+  "九十二。"
+ ],
+ "narration/93": [
+  "Xiaoxiao",
+  -14,
+  "九十三。"
+ ],
+ "narration/94": [
+  "Xiaoxiao",
+  -14,
+  "九十四。"
+ ],
+ "narration/95": [
+  "Xiaoxiao",
+  -14,
+  "九十五。"
+ ],
+ "narration/96": [
+  "Xiaoxiao",
+  -14,
+  "九十六。"
+ ],
+ "narration/97": [
+  "Xiaoxiao",
+  -14,
+  "九十七。"
+ ],
+ "narration/98": [
+  "Xiaoxiao",
+  -14,
+  "九十八。"
+ ],
+ "narration/99": [
+  "Xiaoxiao",
+  -14,
+  "九十九。"
+ ],
+ "narration/100": [
+  "Xiaoxiao",
+  -14,
+  "一百。"
+ ],
+ "narration/s0-0": [
+  "Xiaoxiao",
+  -10,
+  "小红帽。小红帽给外婆送点心。林子里的狼问她要去哪里，还劝她去摘花。"
+ ],
+ "narration/s0-1": [
+  "Xiaoxiao",
+  -10,
+  "狼抢先到了小木屋，戴上外婆的睡帽。小红帽在门外听见粗粗的声音，停下了脚步。"
+ ],
+ "narration/s0-2": [
+  "Xiaoxiao",
+  -10,
+  "她跑去找守林员。两人一起找到了躲在柜子里的外婆，赶走了狼。三个人坐下来分点心。"
+ ],
+ "narration/s0-3": [
+  "Xiaoxiao",
+  -10,
+  "如果门里传来陌生的声音，你会怎么做？"
+ ],
+ "narration/s1-0": [
+  "Xiaoxiao",
+  -10,
+  "灰姑娘。舞会就要开始了，灰姑娘却要从灰里挑出一盆豆子。她朝窗外轻轻唤了两声。"
+ ],
+ "narration/s1-1": [
+  "Xiaoxiao",
+  -10,
+  "白鸽飞进来，笃笃笃，把好豆子全拣进了碗里。树枝上还挂着小鸟送来的金色舞裙。"
+ ],
+ "narration/s1-2": [
+  "Xiaoxiao",
+  -10,
+  "灰姑娘在舞会上跳得真快，跑回家时掉了一只金鞋。王子拿着鞋找到了她，又请她跳了一支舞。"
+ ],
+ "narration/s1-3": [
+  "Xiaoxiao",
+  -10,
+  "小鸟用什么帮灰姑娘拣豆子？"
+ ],
+ "narration/s2-0": [
+  "Xiaoxiao",
+  -10,
+  "白雪公主。白雪公主走进一间小屋，看见七把小椅子和七只小碗。七个小矮人邀请她住下来。"
+ ],
+ "narration/s2-1": [
+  "Xiaoxiao",
+  -10,
+  "一天，王后装扮成卖水果的人，送来一个红苹果。公主刚咬一口，就沉沉地睡了过去。"
+ ],
+ "narration/s2-2": [
+  "Xiaoxiao",
+  -10,
+  "朋友们赶来帮忙。搬动小床时，苹果块掉了出来，公主睁开眼睛。七顶小帽子一下跳得老高！"
+ ],
+ "narration/s2-3": [
+  "Xiaoxiao",
+  -10,
+  "小屋里为什么有七只碗？"
+ ],
+ "narration/s3-0": [
+  "Xiaoxiao",
+  -10,
+  "青蛙王子。扑通！公主的小金球掉进了深井。一只青蛙答应帮她捞球，公主也答应请它吃晚饭。"
+ ],
+ "narration/s3-1": [
+  "Xiaoxiao",
+  -10,
+  "拿到球，公主却跑回了家。晚饭时，门外响起啪嗒啪嗒的脚步声。是谁来啦？"
+ ],
+ "narration/s3-2": [
+  "Xiaoxiao",
+  -10,
+  "公主想起自己的约定，拉开小椅子，请青蛙坐下。魔法解开了，青蛙变回了王子。"
+ ],
+ "narration/s3-3": [
+  "Xiaoxiao",
+  -10,
+  "公主答应过青蛙什么？"
+ ],
+ "narration/s4-0": [
+  "Xiaoxiao",
+  -10,
+  "睡美人。公主不小心碰到纺锤，打了个哈欠。厨师睡了，猫睡了，连扑向苍蝇的小狗也睡了。"
+ ],
+ "narration/s4-1": [
+  "Xiaoxiao",
+  -10,
+  "城堡外的荆棘越长越高。过了好多年，一个旅人来到墙边，恰好赶上最后一朵玫瑰开放。"
+ ],
+ "narration/s4-2": [
+  "Xiaoxiao",
+  -10,
+  "花墙让开了一条路，钟声叮咚响起。公主伸了个懒腰，厨房里又传出了煎饼的香味。"
+ ],
+ "narration/s4-3": [
+  "Xiaoxiao",
+  -10,
+  "如果城堡醒了，你最先会听见什么？"
+ ],
+ "narration/s5-0": [
+  "Xiaoxiao",
+  -10,
+  "不来梅的音乐家。老驴想去不来梅当音乐家。路上，老狗、花猫和公鸡都加入了乐队。"
+ ],
+ "narration/s5-1": [
+  "Xiaoxiao",
+  -10,
+  "天黑了，屋里的强盗正占着晚餐。驴驮狗，狗驮猫，猫顶着大公鸡，大家一起开唱。"
+ ],
+ "narration/s5-2": [
+  "Xiaoxiao",
+  -10,
+  "汪汪、喵喵、喔喔！强盗以为怪兽来了，拔腿就跑。四个朋友在屋里开了第一场音乐会。"
+ ],
+ "narration/s5-3": [
+  "Xiaoxiao",
+  -10,
+  "你能学一学四位音乐家的声音吗？"
+ ],
+ "narration/s6-0": [
+  "Xiaoxiao",
+  -10,
+  "狼和七只小羊。羊妈妈出门了。狼把爪子弄得雪白，又学着妈妈的声音敲门，小羊们上了当。"
+ ],
+ "narration/s6-1": [
+  "Xiaoxiao",
+  -10,
+  "六只小羊被狼吞进肚里，最小的一只藏在钟柜里。妈妈回来时，它赶快说出了事情的经过。"
+ ],
+ "narration/s6-2": [
+  "Xiaoxiao",
+  -10,
+  "妈妈找到熟睡的狼，把六只小羊都救了出来。以后听见敲门声，小羊们先请大人来确认。"
+ ],
+ "narration/s6-3": [
+  "Xiaoxiao",
+  -10,
+  "最小的羊藏在哪里？"
+ ],
+ "narration/s7-0": [
+  "Xiaoxiao",
+  -10,
+  "莴苣姑娘。高塔没有梯子，莴苣姑娘每天坐在窗前唱歌。她的金辫子长得几乎能碰到地上的花。"
+ ],
+ "narration/s7-1": [
+  "Xiaoxiao",
+  -10,
+  "一位王子听见歌声，常来陪她说话。后来，巫婆剪掉了辫子，把她带到了遥远的地方。"
+ ],
+ "narration/s7-2": [
+  "Xiaoxiao",
+  -10,
+  "王子走过一座座山，忽然听见熟悉的歌。他循着歌声走去，终于和姑娘重逢了。"
+ ],
+ "narration/s7-3": [
+  "Xiaoxiao",
+  -10,
+  "没有了长辫子，王子靠什么找到她？"
+ ],
+ "narration/s8-0": [
+  "Xiaoxiao",
+  -10,
+  "糖果屋。兄妹俩在林中撒下面包屑当路标。等他们回头找路时，小鸟已经把面包屑吃光了。"
+ ],
+ "narration/s8-1": [
+  "Xiaoxiao",
+  -10,
+  "一间饼干做的小屋出现在眼前。屋主请他们进去，却把门锁了起来。妹妹悄悄找到了钥匙。"
+ ],
+ "narration/s8-2": [
+  "Xiaoxiao",
+  -10,
+  "咔嗒！门开了。白鸭子一次驮一个，送兄妹过了河。河那边，爸爸正在到处找他们。"
+ ],
+ "narration/s8-3": [
+  "Xiaoxiao",
+  -10,
+  "为什么面包屑不见了？"
+ ],
+ "narration/s9-0": [
+  "Xiaoxiao",
+  -10,
+  "小精灵和鞋匠。鞋匠只剩下够做一双鞋的皮子。晚上他把皮子裁好，清早起来，桌上竟摆着一双漂亮的鞋。"
+ ],
+ "narration/s9-1": [
+  "Xiaoxiao",
+  -10,
+  "第二晚也是这样。夫妻俩躲在帘子后，看见两个小精灵光着脚丫，正一针一线地缝鞋。"
+ ],
+ "narration/s9-2": [
+  "Xiaoxiao",
+  -10,
+  "他们给小精灵做了小衣服和小皮鞋。小精灵穿上新鞋，踢踏踢踏，跳着舞回家了。"
+ ],
+ "narration/s9-3": [
+  "Xiaoxiao",
+  -10,
+  "如果你是鞋匠，会怎样谢谢小精灵？"
+ ],
+ "narration/s10-0": [
+  "Xiaoxiao",
+  -10,
+  "甜粥锅。小姑娘得到一口小锅。说声“小锅，煮吧”，锅里就咕嘟咕嘟冒出香甜的小米粥。"
+ ],
+ "narration/s10-1": [
+  "Xiaoxiao",
+  -10,
+  "妈妈试了试，却忘了怎么叫它停。粥漫过桌子，流出屋门，眼看就要淹没小街。"
+ ],
+ "narration/s10-2": [
+  "Xiaoxiao",
+  -10,
+  "小姑娘跑回来喊“小锅，停吧！”锅终于安静了。邻居们拿来小碗，一起吃出一条回家的路。"
+ ],
+ "narration/s10-3": [
+  "Xiaoxiao",
+  -10,
+  "让锅停下来的话怎么说？"
+ ],
+ "narration/s11-0": [
+  "Xiaoxiao",
+  -10,
+  "霍勒大妈。小姑娘来到一片草地。面包在炉子里喊“我熟啦”，苹果树也说“快摇摇我吧”。"
+ ],
+ "narration/s11-1": [
+  "Xiaoxiao",
+  -10,
+  "她帮完大家，又去帮霍勒大妈抖被子。羽毛飞呀飞，地面上的孩子们看见了漫天大雪。"
+ ],
+ "narration/s11-2": [
+  "Xiaoxiao",
+  -10,
+  "回家时，金雨落在她身上。妹妹也去试，却只想拿金子，连被子也没抖，天空里一片雪花都没有。"
+ ],
+ "narration/s11-3": [
+  "Xiaoxiao",
+  -10,
+  "故事里的雪花是怎么来的？"
+ ],
+ "narration/s12-0": [
+  "Xiaoxiao",
+  -10,
+  "蜂王。小王子不让哥哥们弄坏蚁窝、惊动鸭子、赶走蜜蜂。后来，他们走进一座沉睡的城堡。"
+ ],
+ "narration/s12-1": [
+  "Xiaoxiao",
+  -10,
+  "要解开魔法，先得找回一千颗珍珠和一把湖底的钥匙。蚂蚁排着队搬来珍珠，鸭子潜下水叼回钥匙。"
+ ],
+ "narration/s12-2": [
+  "Xiaoxiao",
+  -10,
+  "最后要认出吃过蜂蜜的公主。蜂王在她唇边绕了一圈。猜对啦，城堡醒来了！"
+ ],
+ "narration/s12-3": [
+  "Xiaoxiao",
+  -10,
+  "哪位朋友最会找蜂蜜？"
+ ],
+ "narration/s13-0": [
+  "Xiaoxiao",
+  -10,
+  "金鹅。小伙子把午饭分给林中的老人。老人指了指树根，一只金光闪闪的鹅从里面钻了出来。"
+ ],
+ "narration/s13-1": [
+  "Xiaoxiao",
+  -10,
+  "有人想偷偷拔一根羽毛，手却粘住了。后面的人一拉，也粘在一起，排成了一条摇摇摆摆的长队。"
+ ],
+ "narration/s13-2": [
+  "Xiaoxiao",
+  -10,
+  "从来不笑的公主看见这列奇怪的队伍，噗嗤笑出了声。大家也跟着笑，手终于松开了。"
+ ],
+ "narration/s13-3": [
+  "Xiaoxiao",
+  -10,
+  "这条队伍为什么越走越长？"
+ ],
+ "narration/s14-0": [
+  "Xiaoxiao",
+  -10,
+  "三片羽毛。国王吹起三片羽毛，让三个儿子跟着羽毛去找漂亮的地毯。最小的那片直直落在脚边。"
+ ],
+ "narration/s14-1": [
+  "Xiaoxiao",
+  -10,
+  "小王子蹲下来，发现草下藏着一扇小门。门里住着会织地毯的蛤蟆婆婆。"
+ ],
+ "narration/s14-2": [
+  "Xiaoxiao",
+  -10,
+  "婆婆送给他一块织着花朵的地毯。哥哥们走得很远，却没有找到这么细密的花纹。"
+ ],
+ "narration/s14-3": [
+  "Xiaoxiao",
+  -10,
+  "如果羽毛落在脚边，你会怎么找？"
+ ],
+ "narration/s15-0": [
+  "Xiaoxiao",
+  -10,
+  "大拇指。有个孩子只有大拇指那么高。爸爸要把车送到林边，他拍拍胸口说“让我来！”。"
+ ],
+ "narration/s15-1": [
+  "Xiaoxiao",
+  -10,
+  "他坐在马耳朵旁，小声说“向左，再向右”。路人只见马车自己走，好奇地跟在后面。"
+ ],
+ "narration/s15-2": [
+  "Xiaoxiao",
+  -10,
+  "到林边，小家伙从马耳边滑进爸爸的掌心。原来这么小的车夫，也能把路记得清清楚楚。"
+ ],
+ "narration/s15-3": [
+  "Xiaoxiao",
+  -10,
+  "小车夫坐在哪儿指路？"
+ ],
+ "narration/s16-0": [
+  "Xiaoxiao",
+  -10,
+  "幸运的汉斯。汉斯扛着一大块金子回家，肩膀好酸。他用金子换了匹马，又把跑得太快的马换成一头牛。"
+ ],
+ "narration/s16-1": [
+  "Xiaoxiao",
+  -10,
+  "一路换呀换，最后只剩两块磨刀石。汉斯口渴，趴在井边喝水，石头咕咚滚进了井里。"
+ ],
+ "narration/s16-2": [
+  "Xiaoxiao",
+  -10,
+  "他试着伸伸胳膊，轻得像只小鸟。“这下能跑着回家啦！”他一边唱歌，一边奔向妈妈。"
+ ],
+ "narration/s16-3": [
+  "Xiaoxiao",
+  -10,
+  "汉斯最后为什么这么高兴？"
+ ],
+ "narration/s17-0": [
+  "Xiaoxiao",
+  -10,
+  "星星银币。一个小姑娘带着一块面包走在路上。她把面包分给饿肚子的老人，又把帽子送给冻红耳朵的孩子。"
+ ],
+ "narration/s17-1": [
+  "Xiaoxiao",
+  -10,
+  "傍晚，她抬头望着天空。一颗星星闪了两下，忽然从夜空里飘了下来。"
+ ],
+ "narration/s17-2": [
+  "Xiaoxiao",
+  -10,
+  "叮叮当当，星星变成了银币。小姑娘用衣襟接住它们，终于有了暖和的小屋。"
+ ],
+ "narration/s17-3": [
+  "Xiaoxiao",
+  -10,
+  "你愿意把什么分给朋友？"
+ ],
+ "narration/s18-0": [
+  "Xiaoxiao",
+  -10,
+  "大萝卜。一位农夫种出一只特别大的萝卜，得用一辆车才能运走。他把萝卜当礼物送给国王。"
+ ],
+ "narration/s18-1": [
+  "Xiaoxiao",
+  -10,
+  "国王从没见过这么大的萝卜，高兴地回赠许多金子。农夫的哥哥听说了，赶忙送去一匹好马。"
+ ],
+ "narration/s18-2": [
+  "Xiaoxiao",
+  -10,
+  "哥哥等着收更多的金子。国王想了想，说“我也送你一件稀奇的宝贝！”门外推来的，正是大萝卜。"
+ ],
+ "narration/s18-3": [
+  "Xiaoxiao",
+  -10,
+  "哥哥收到的礼物和他想的一样吗？"
+ ],
+ "narration/s19-0": [
+  "Xiaoxiao",
+  -10,
+  "月亮。四个旅人从远方带回一盏名叫月亮的大灯，把它挂在高高的橡树上。夜路一下亮起来了。"
+ ],
+ "narration/s19-1": [
+  "Xiaoxiao",
+  -10,
+  "后来他们把月亮分成四块，各自带走。村里的夜晚又变得黑漆漆的，连猫儿都找不到路。"
+ ],
+ "narration/s19-2": [
+  "Xiaoxiao",
+  -10,
+  "一位老人找齐四块月亮，拼成一个圆盘，挂到天上。这下，远处近处的人都能借到光。"
+ ],
+ "narration/s19-3": [
+  "Xiaoxiao",
+  -10,
+  "月亮挂在哪里能照到更多人？"
+ ],
+ "narration/s20-0": [
+  "Xiaoxiao",
+  -10,
+  "七只乌鸦。七个哥哥变成乌鸦飞走了。妹妹沿路问太阳、月亮和星星，终于知道哥哥们住在玻璃山上。"
+ ],
+ "narration/s20-1": [
+  "Xiaoxiao",
+  -10,
+  "山洞里摆着七只小杯子。妹妹把妈妈的戒指放进最后一只杯里，躲在门边等。"
+ ],
+ "narration/s20-2": [
+  "Xiaoxiao",
+  -10,
+  "乌鸦们回来喝水，叮的一声，戒指掉了出来。“是妹妹来了！”七个哥哥恢复了原样，一起回家。"
+ ],
+ "narration/s20-3": [
+  "Xiaoxiao",
+  -10,
+  "哥哥们怎么认出妹妹来了？"
+ ],
+ "narration/s21-0": [
+  "Xiaoxiao",
+  -10,
+  "六只天鹅。六个哥哥变成了天鹅。妹妹听说，要用星花缝六件小衫，才能把他们变回来。"
+ ],
+ "narration/s21-1": [
+  "Xiaoxiao",
+  -10,
+  "她一朵一朵采，一针一针缝。天鹅飞回来的时候，最后一件小衫还差一只袖子。"
+ ],
+ "narration/s21-2": [
+  "Xiaoxiao",
+  -10,
+  "小衫轻轻落在天鹅背上，哥哥们变回了人。最小的哥哥还留着一只白翅膀，像一把柔软的扇子。"
+ ],
+ "narration/s21-3": [
+  "Xiaoxiao",
+  -10,
+  "那只翅膀为什么留了下来？"
+ ],
+ "narration/s22-0": [
+  "Xiaoxiao",
+  -10,
+  "小弟弟和小姐姐。姐弟俩走进树林。泉水唱着歌，弟弟喝了一口，竟长出了小鹿角。"
+ ],
+ "narration/s22-1": [
+  "Xiaoxiao",
+  -10,
+  "姐姐给小鹿编了花环，在林间找到一间小屋。每天傍晚，小鹿都会敲门叫“姐姐，我回来啦！”。"
+ ],
+ "narration/s22-2": [
+  "Xiaoxiao",
+  -10,
+  "后来魔法解除了，弟弟变回小男孩。他依旧保留着回家时轻轻敲门的习惯。"
+ ],
+ "narration/s22-3": [
+  "Xiaoxiao",
+  -10,
+  "姐姐怎样知道门外是弟弟？"
+ ],
+ "narration/s23-0": [
+  "Xiaoxiao",
+  -10,
+  "白雪和红玫瑰。姐妹俩住在一白一红两棵玫瑰树旁。冬夜里，一只大熊来敲门，想在炉边暖暖脚。"
+ ],
+ "narration/s23-1": [
+  "Xiaoxiao",
+  -10,
+  "春天到了，大熊回森林守护宝藏。姐妹俩几次救下一个被胡子绊住的小矮人，却发现他偷走了熊的宝石。"
+ ],
+ "narration/s23-2": [
+  "Xiaoxiao",
+  -10,
+  "宝石回到大熊手中，熊皮落了下来。原来老朋友是一位被施了魔法的王子！"
+ ],
+ "narration/s23-3": [
+  "Xiaoxiao",
+  -10,
+  "大熊冬天为什么来敲门？"
+ ],
+ "narration/s24-0": [
+  "Xiaoxiao",
+  -10,
+  "跳破的舞鞋。每天夜里，十二双新鞋都会变成破鞋。国王很好奇，明明房门关着，公主们去哪儿了？"
+ ],
+ "narration/s24-1": [
+  "Xiaoxiao",
+  -10,
+  "一位旅人穿着隐身斗篷，跟着公主走下床底的楼梯。他们穿过银树林和金树林，来到湖边的舞厅。"
+ ],
+ "narration/s24-2": [
+  "Xiaoxiao",
+  -10,
+  "音乐一响，公主们跳到天亮。旅人带回一根银树枝，国王这才知道鞋底的小洞是怎么来的。"
+ ],
+ "narration/s24-3": [
+  "Xiaoxiao",
+  -10,
+  "舞厅藏在什么地方？"
+ ],
+ "narration/s25-0": [
+  "Xiaoxiao",
+  -10,
+  "四个能干的兄弟。四兄弟各学一门本领，一个善观察，一个手巧，一个瞄得准，一个会缝补。一天，公主困在海岛上。"
+ ],
+ "narration/s25-1": [
+  "Xiaoxiao",
+  -10,
+  "老二用望远镜找到小岛，老大轻轻抱起公主。巨龙追来时，老三赶走了它，船却裂开了。"
+ ],
+ "narration/s25-2": [
+  "Xiaoxiao",
+  -10,
+  "老四拿出针线，把船板一块块缝好。船又稳稳浮了起来，大家一起回到岸边。"
+ ],
+ "narration/s25-3": [
+  "Xiaoxiao",
+  -10,
+  "哪一步需要用到针线？"
+ ],
+ "narration/s26-0": [
+  "Xiaoxiao",
+  -10,
+  "聪明的牧童。国王问牧童“大海里有多少滴水？”牧童说“请先让河水停一停，不然我数着数着，又有新的水来了。”。"
+ ],
+ "narration/s26-1": [
+  "Xiaoxiao",
+  -10,
+  "国王又问“天上有几颗星？”牧童在纸上点满了密密麻麻的小点。"
+ ],
+ "narration/s26-2": [
+  "Xiaoxiao",
+  -10,
+  "“星星就和点点一样多，您数数看。”国王数得眼睛都花了，笑着请牧童坐到身边。"
+ ],
+ "narration/s26-3": [
+  "Xiaoxiao",
+  -10,
+  "一边加水一边数，为什么很难数清？"
+ ],
+ "narration/s27-0": [
+  "Xiaoxiao",
+  -10,
+  "麻雀和四个孩子。四只小麻雀离开鸟巢学本领。秋天，麻雀爸爸把它们叫回来，想听听外面的新鲜事。"
+ ],
+ "narration/s27-1": [
+  "Xiaoxiao",
+  -10,
+  "一只跟马车去城里，一只去了磨坊，还有一只在花园里找虫。大家叽叽喳喳说个不停。"
+ ],
+ "narration/s27-2": [
+  "Xiaoxiao",
+  -10,
+  "最小的一只说，它住在教堂屋檐下，每天听见钟声。爸爸笑着说“你们各有自己的好地方。”。"
+ ],
+ "narration/s27-3": [
+  "Xiaoxiao",
+  -10,
+  "你想听哪只麻雀再讲一讲？"
+ ],
+ "narration/s28-0": [
+  "Xiaoxiao",
+  -10,
+  "马蹄上的钉子。商人急着回家。马夫提醒他，马掌上少了一枚钉子。商人说“只剩一点路，来得及。”。"
+ ],
+ "narration/s28-1": [
+  "Xiaoxiao",
+  -10,
+  "走了一段，马掌松了。又走了一段，马儿一瘸一拐，再也走不动了。"
+ ],
+ "narration/s28-2": [
+  "Xiaoxiao",
+  -10,
+  "商人只好自己背着行李慢慢走。等他到家，月亮已经升起来了。早一点停下修好，该多省事呀！"
+ ],
+ "narration/s28-3": [
+  "Xiaoxiao",
+  -10,
+  "商人第一次听到提醒时可以怎么做？"
+ ],
+ "narration/s29-0": [
+  "Xiaoxiao",
+  -10,
+  "小小鹪鹩。鸟儿们比谁飞得高。老鹰飞到云上，回头一看，大家都在下面。"
+ ],
+ "narration/s29-1": [
+  "Xiaoxiao",
+  -10,
+  "“我还高一点！”一只小鹪鹩从老鹰的羽毛间钻出来，扑扑翅膀，又往上飞了一小段。"
+ ],
+ "narration/s29-2": [
+  "Xiaoxiao",
+  -10,
+  "鸟儿们发现了它搭便车的秘密。小鹪鹩躲进树篱，从此常在低低的枝头唱歌。"
+ ],
+ "narration/s29-3": [
+  "Xiaoxiao",
+  -10,
+  "你觉得这样比赛公平吗？"
+ ],
+ "narration/s30-0": [
+  "Xiaoxiao",
+  -10,
+  "兔子和刺猬。兔子笑刺猬腿短，刺猬约它在田埂上赛跑。比赛前，刺猬请长得很像自己的伙伴站到终点。"
+ ],
+ "narration/s30-1": [
+  "Xiaoxiao",
+  -10,
+  "兔子飞快地冲过去，终点的刺猬说“我早就到啦！”兔子调头往回跑，起点也有一只刺猬。"
+ ],
+ "narration/s30-2": [
+  "Xiaoxiao",
+  -10,
+  "跑了好几趟，兔子才停下来。两只刺猬一起走出来，兔子终于明白了这个小把戏。"
+ ],
+ "narration/s30-3": [
+  "Xiaoxiao",
+  -10,
+  "如果重新比赛，怎样才公平？"
+ ],
+ "narration/s31-0": [
+  "Xiaoxiao",
+  -10,
+  "金鸟。果园每晚都少一只金苹果。小王子守在树下，捡到了一根闪亮的金羽毛。"
+ ],
+ "narration/s31-1": [
+  "Xiaoxiao",
+  -10,
+  "狐狸告诉他，找到金鸟时要用旧木笼。王子偏想换个漂亮的金笼，鸟儿一叫，守卫全醒了。"
+ ],
+ "narration/s31-2": [
+  "Xiaoxiao",
+  -10,
+  "狐狸又来帮忙。这回王子认真听完每一句话，终于带着金鸟，平平安安回到了家。"
+ ],
+ "narration/s31-3": [
+  "Xiaoxiao",
+  -10,
+  "金鸟为什么会惊醒守卫？"
+ ],
+ "narration/s32-0": [
+  "Xiaoxiao",
+  -10,
+  "生命之水。国王病了，三个儿子出门找生命之水。前两个嫌路边的小矮人问得多，小儿子却停下来仔细回答。"
+ ],
+ "narration/s32-1": [
+  "Xiaoxiao",
+  -10,
+  "小矮人送他一根小杖和两块面包。小杖敲开城门，面包让两头守门的狮子安静下来。"
+ ],
+ "narration/s32-2": [
+  "Xiaoxiao",
+  -10,
+  "钟声敲到十二下之前，小王子捧着一瓶清水跑出了城堡。几经周折，国王喝到水，终于康复了。"
+ ],
+ "narration/s32-3": [
+  "Xiaoxiao",
+  -10,
+  "小王子怎样通过狮子守着的门？"
+ ],
+ "narration/s33-0": [
+  "Xiaoxiao",
+  -10,
+  "老人和孙子。爷爷手抖，吃饭时常把汤洒出来。爸爸妈妈让他一个人坐在角落，用木碗吃饭。"
+ ],
+ "narration/s33-1": [
+  "Xiaoxiao",
+  -10,
+  "一天，小孙子在地上拼木片。“我在做木碗，等你们老了就用它。”他说。"
+ ],
+ "narration/s33-2": [
+  "Xiaoxiao",
+  -10,
+  "爸爸妈妈互相看了一眼，把爷爷的椅子搬回桌边。汤再洒出来，大家就一起擦干净。"
+ ],
+ "narration/s33-3": [
+  "Xiaoxiao",
+  -10,
+  "怎样让爷爷吃饭更舒服？"
+ ],
+ "narration/s34-0": [
+  "Xiaoxiao",
+  -10,
+  "狐狸和猫。狐狸说自己有一百种躲藏的办法。猫低头看看爪子，说“我只会一种。”。"
+ ],
+ "narration/s34-1": [
+  "Xiaoxiao",
+  -10,
+  "汪汪汪！远处跑来一群猎狗。猫立刻爬上大树，低头喊狐狸快想办法。"
+ ],
+ "narration/s34-2": [
+  "Xiaoxiao",
+  -10,
+  "狐狸还在挑选用哪一招，猎狗已经到了跟前。树上的猫紧紧抱住树干，松了一口气。"
+ ],
+ "narration/s34-3": [
+  "Xiaoxiao",
+  -10,
+  "猫最拿手的本领是什么？"
+ ],
+ "narration/s35-0": [
+  "Xiaoxiao",
+  -10,
+  "金钥匙。雪地里，一个男孩忙着拾柴。扒开一层白雪，他看见金灿灿的一小点，原来是一把金钥匙。"
+ ],
+ "narration/s35-1": [
+  "Xiaoxiao",
+  -10,
+  "他想，有钥匙，也许就有锁。他又找了一会儿，果然摸到了一个小铁盒。"
+ ],
+ "narration/s35-2": [
+  "Xiaoxiao",
+  -10,
+  "钥匙孔只有针尖那么大。男孩轻轻一转，咔哒！故事停在了这里，盒子里的秘密等你来讲。"
+ ],
+ "narration/s35-3": [
+  "Xiaoxiao",
+  -10,
+  "你希望铁盒里藏着什么？"
+ ],
+ "narration/s36-0": [
+  "Xiaoxiao",
+  -10,
+  "井底之蛙。青蛙坐在井底，抬头看见一圈蓝天。它对停在井沿的小鸟说：“你飞了那么远？天明明只有井口大呀！”。"
+ ],
+ "narration/s36-1": [
+  "Xiaoxiao",
+  -10,
+  "小鸟说：“我飞过田野、河流和高山，还没有飞到天边呢。”青蛙不信，蹬蹬腿，跳出了井口。"
+ ],
+ "narration/s36-2": [
+  "Xiaoxiao",
+  -10,
+  "白云在头顶飘，远山在天边笑。青蛙张开两条前腿比了又比，怎么也量不出天空有多大。"
+ ],
+ "narration/s36-3": [
+  "Xiaoxiao",
+  -10,
+  "青蛙在井里为什么只能看到一小圈天？"
+ ],
+ "narration/s37-0": [
+  "Xiaoxiao",
+  -10,
+  "拔苗助长。农夫每天都去看禾苗。“昨天这么高，今天怎么还这么高？”他急得在田边转圈圈。"
+ ],
+ "narration/s37-1": [
+  "Xiaoxiao",
+  -10,
+  "他想到了一个办法，把每棵小苗都往上拔了一截。看呀，一下高了这么多！"
+ ],
+ "narration/s37-2": [
+  "Xiaoxiao",
+  -10,
+  "第二天，田里一片黄。原来根离开了泥土，小苗喝不到水了。农夫这才放下手，提起了水壶。"
+ ],
+ "narration/s37-3": [
+  "Xiaoxiao",
+  -10,
+  "怎样才能帮小苗好好长大？"
+ ],
+ "narration/s38-0": [
+  "Xiaoxiao",
+  -10,
+  "守株待兔。田边有个老树桩。一天，一只跑得飞快的兔子撞上树桩，农夫意外捡到了一只兔子。"
+ ],
+ "narration/s38-1": [
+  "Xiaoxiao",
+  -10,
+  "第二天，他把锄头放在一旁，靠着树桩等。草动了，是风。耳朵竖起来的，原来是两片树叶。"
+ ],
+ "narration/s38-2": [
+  "Xiaoxiao",
+  -10,
+  "等了一天又一天，没有第二只兔子。农夫回头一看，地里的野草已经快有他那么高了。"
+ ],
+ "narration/s38-3": [
+  "Xiaoxiao",
+  -10,
+  "如果你是农夫，明天会做什么？"
+ ],
+ "narration/s39-0": [
+  "Xiaoxiao",
+  -10,
+  "亡羊补牢。清早，牧羊人数了数，少了一只羊。羊圈的篱笆破了一个洞。邻居提醒他赶快补好。"
+ ],
+ "narration/s39-1": [
+  "Xiaoxiao",
+  -10,
+  "牧羊人摇摇头：“羊都不见了，补了又有什么用呢？”第二天，又少了一只。"
+ ],
+ "narration/s39-2": [
+  "Xiaoxiao",
+  -10,
+  "他赶紧找来木条，仔细补好篱笆。从那以后，每天清早点名，小羊们一只也没少。"
+ ],
+ "narration/s39-3": [
+  "Xiaoxiao",
+  -10,
+  "发现问题后，什么时候补还来得及？"
+ ],
+ "narration/s40-0": [
+  "Xiaoxiao",
+  -10,
+  "曹冲称象。大象有多重？大人们找来最大的秤，可大象的一只脚都放不上去。曹冲说：“我们去河边吧。”。"
+ ],
+ "narration/s40-1": [
+  "Xiaoxiao",
+  -10,
+  "大象走上船，船身往下沉。曹冲在水面碰到船边的地方画了一条线，再请人把大象牵上岸。"
+ ],
+ "narration/s40-2": [
+  "Xiaoxiao",
+  -10,
+  "大家往船上搬石头。水面碰到那条线时，曹冲说：“停！把石头一块块称好，加起来就知道啦。”。"
+ ],
+ "narration/s40-3": [
+  "Xiaoxiao",
+  -10,
+  "船边画的那条线有什么用？"
+ ],
+ "narration/s41-0": [
+  "Xiaoxiao",
+  -10,
+  "孔融让梨。一家人围着一盘梨。大梨圆鼓鼓，小梨黄澄澄。爸爸请小孔融先挑一个。"
+ ],
+ "narration/s41-1": [
+  "Xiaoxiao",
+  -10,
+  "孔融看了看，选了一只小梨。爸爸问：“大梨就在你手边，你怎么不拿呢？”。"
+ ],
+ "narration/s41-2": [
+  "Xiaoxiao",
+  -10,
+  "孔融说：“我吃小的就够了，大的留给哥哥们。”一家人坐在一起，咔嚓咔嚓，梨子吃得真香。"
+ ],
+ "narration/s41-3": [
+  "Xiaoxiao",
+  -10,
+  "如果大家都想吃同一只梨，可以怎么办？"
+ ],
+ "narration/s42-0": [
+  "Xiaoxiao",
+  -10,
+  "司马光救伙伴。院子里，一位小伙伴不慎掉进装满水的大缸里。孩子们连忙大声呼救，有人飞快地跑去找大人。"
+ ],
+ "narration/s42-1": [
+  "Xiaoxiao",
+  -10,
+  "司马光够不到缸口。他看着水缸想：“人出不来，能不能让水先出来？”。"
+ ],
+ "narration/s42-2": [
+  "Xiaoxiao",
+  -10,
+  "故事里，他用石头砸破水缸，水流了出来，伙伴得救了。遇到危险，要赶紧呼救、找大人，不要模仿砸缸。"
+ ],
+ "narration/s42-3": [
+  "Xiaoxiao",
+  -10,
+  "遇到紧急情况，可以向谁求助？"
+ ],
+ "narration/s43-0": [
+  "Xiaoxiao",
+  -10,
+  "小马过河。小马驮着麦子来到河边。高大的老牛说：“水很浅，只到我的小腿。”松鼠却连连摆手：“水可深啦！”。"
+ ],
+ "narration/s43-1": [
+  "Xiaoxiao",
+  -10,
+  "小马跑回家问妈妈。妈妈说：“看看你和它们的个头，有什么不一样？”。"
+ ],
+ "narration/s43-2": [
+  "Xiaoxiao",
+  -10,
+  "妈妈陪小马来到熟悉的浅滩。原来同一条河，对老牛很浅，对松鼠却很深。小马这回明白了。"
+ ],
+ "narration/s43-3": [
+  "Xiaoxiao",
+  -10,
+  "老牛和松鼠看到的是同一条河吗？"
+ ],
+ "narration/s44-0": [
+  "Xiaoxiao",
+  -10,
+  "精卫填海。传说有一只小鸟叫精卫。它想把大海填平，不让海浪再卷走岸边的人。"
+ ],
+ "narration/s44-1": [
+  "Xiaoxiao",
+  -10,
+  "每天清早，它衔一颗小石子飞向大海。傍晚，又衔来一根小树枝。风问：“你这么小，要飞多少趟呀？”。"
+ ],
+ "narration/s44-2": [
+  "Xiaoxiao",
+  -10,
+  "精卫没有停下。它拍了拍翅膀，又朝山林飞去。远处传来清亮的叫声：“精卫，精卫！”。"
+ ],
+ "narration/s44-3": [
+  "Xiaoxiao",
+  -10,
+  "精卫每天从山里带来什么？"
+ ],
+ "narration/s45-0": [
+  "Xiaoxiao",
+  -10,
+  "女娲补天。很久以前，天空破了一个大洞。雨水不停地往下落，人们躲在高处，盼着太阳出来。"
+ ],
+ "narration/s45-1": [
+  "Xiaoxiao",
+  -10,
+  "女娲走遍山川，找来了红、黄、蓝、白、黑五种石头。她把石头炼成彩色的石浆，一点点补好天空。"
+ ],
+ "narration/s45-2": [
+  "Xiaoxiao",
+  -10,
+  "雨停了，云散了。孩子们又能在草地上奔跑。有人说，天边的彩霞就是女娲补天留下的颜色。"
+ ],
+ "narration/s45-3": [
+  "Xiaoxiao",
+  -10,
+  "你会选哪几种颜色来补天空？"
+ ],
+ "narration/s46-0": [
+  "Xiaoxiao",
+  -10,
+  "嫦娥奔月。传说，后羿得到一包仙药，交给嫦娥保管。一天，有人趁后羿不在家，来抢仙药。"
+ ],
+ "narration/s46-1": [
+  "Xiaoxiao",
+  -10,
+  "为了保护仙药，嫦娥吞下了它。她的身体轻飘飘的，越飞越高，最后住进了月亮里的宫殿。"
+ ],
+ "narration/s46-2": [
+  "Xiaoxiao",
+  -10,
+  "后羿望着圆月，把她爱吃的果子摆在院里。后来，每逢中秋，人们也在月下团聚，想念远方的亲人。"
+ ],
+ "narration/s46-3": [
+  "Xiaoxiao",
+  -10,
+  "中秋节，你想和谁一起看月亮？"
+ ],
+ "narration/s47-0": [
+  "Xiaoxiao",
+  -10,
+  "猴子捞月。小猴子趴在井边一看：“不好啦，月亮掉进井里了！”猴子们跑来一看，水里果然有个月亮。"
+ ],
+ "narration/s47-1": [
+  "Xiaoxiao",
+  -10,
+  "大猴子挂在树枝上，小猴子一个拉着一个。最下面的猴子一碰水，圆月亮就碎成了许多亮点。"
+ ],
+ "narration/s47-2": [
+  "Xiaoxiao",
+  -10,
+  "老猴子抬起头：“快看天上！”大家一看，月亮还好好地挂着呢。井里的是月亮的倒影呀。"
+ ],
+ "narration/s47-3": [
+  "Xiaoxiao",
+  -10,
+  "水面平静后，亮点会变成什么？"
+ ],
+ "narration/s48-0": [
+  "Xiaoxiao",
+  -10,
+  "画龙点睛。画家在墙上画了四条大龙。龙鳞闪亮，龙爪有力，可每条龙都缺了一样东西。"
+ ],
+ "narration/s48-1": [
+  "Xiaoxiao",
+  -10,
+  "“怎么不画眼睛？”大家问。画家说：“点上眼睛，龙就会飞走呀。”大家都想看一看。"
+ ],
+ "narration/s48-2": [
+  "Xiaoxiao",
+  -10,
+  "画家给两条龙点上眼睛。轰隆一声，它们腾空而起，钻进云里。墙上还留下两条没点眼睛的龙。"
+ ],
+ "narration/s48-3": [
+  "Xiaoxiao",
+  -10,
+  "四条龙飞走两条，还剩几条？"
+ ],
+ "narration/s49-0": [
+  "Xiaoxiao",
+  -10,
+  "狐假虎威。老虎遇见狐狸。狐狸眼珠一转，说：“森林里的动物都怕我！你跟在我后面看看。”。"
+ ],
+ "narration/s49-1": [
+  "Xiaoxiao",
+  -10,
+  "狐狸挺起胸膛往前走，老虎半信半疑地跟着。小鹿一转身跑了，兔子嗖的一声钻进草丛。"
+ ],
+ "narration/s49-2": [
+  "Xiaoxiao",
+  -10,
+  "老虎以为大家真的怕狐狸。可躲在树后的兔子说：“我怕的是狐狸身后那只大老虎呀！”。"
+ ],
+ "narration/s49-3": [
+  "Xiaoxiao",
+  -10,
+  "如果老虎没有跟来，动物们会跑吗？"
+ ],
+ "narration/s50-0": [
+  "Xiaoxiao",
+  -10,
+  "刻舟求剑。一位乘客坐船过江，一不小心，宝剑从船边滑进了水里。他赶紧在船沿上刻了一道记号。"
+ ],
+ "narration/s50-1": [
+  "Xiaoxiao",
+  -10,
+  "小船继续往前走。到了岸边，乘客指着记号说：“剑就在这里掉下去的，我从这里找。”。"
+ ],
+ "narration/s50-2": [
+  "Xiaoxiao",
+  -10,
+  "船夫摇摇头：“记号跟着船走了，河底的剑可没跟着走呀！”乘客这才发现，岸边已经离原来的地方很远了。"
+ ],
+ "narration/s50-3": [
+  "Xiaoxiao",
+  -10,
+  "什么东西跟着船一起走了？"
+ ],
+ "narration/s51-0": [
+  "Xiaoxiao",
+  -10,
+  "画蛇添足。几个人比赛画蛇。第一个画完的人见别人还在画，得意地说：“我还有时间给它添几只脚呢！”。"
+ ],
+ "narration/s51-1": [
+  "Xiaoxiao",
+  -10,
+  "他慢慢画完第一只脚。旁边的人放下笔说：“我画完了！咦，你画的是什么呀？”。"
+ ],
+ "narration/s51-2": [
+  "Xiaoxiao",
+  -10,
+  "“当然是蛇！”大家笑了：“蛇哪有脚呢？”原本最快的那个人没能赢得比赛。"
+ ],
+ "narration/s51-3": [
+  "Xiaoxiao",
+  -10,
+  "你见过的蛇是怎样向前走的？"
+ ],
+ "narration/s52-0": [
+  "Xiaoxiao",
+  -10,
+  "对牛弹琴。音乐家在草地上弹了一支很美的曲子。老牛低着头，嚼呀嚼，一点反应也没有。"
+ ],
+ "narration/s52-1": [
+  "Xiaoxiao",
+  -10,
+  "音乐家想了想，把琴弦拨得像小虫在唱，又学起小牛犊的叫声。"
+ ],
+ "narration/s52-2": [
+  "Xiaoxiao",
+  -10,
+  "老牛停下嚼草，竖起耳朵，转过头来。原来，换一种它熟悉的声音，它就愿意听啦。"
+ ],
+ "narration/s52-3": [
+  "Xiaoxiao",
+  -10,
+  "什么声音会让你马上回头？"
+ ],
+ "narration/s53-0": [
+  "Xiaoxiao",
+  -10,
+  "愚公移山。两座大山挡在家门前。每次出门都要绕很远，愚公和家人商量，决定搬走门前的山。"
+ ],
+ "narration/s53-1": [
+  "Xiaoxiao",
+  -10,
+  "他们一筐一筐运走石头，邻居家的孩子也来帮忙。有人笑他：“你一个人能搬得完吗？”。"
+ ],
+ "narration/s53-2": [
+  "Xiaoxiao",
+  -10,
+  "愚公说：“大家接着做，山就会一点点变小。”传说天神被他们打动，派大力士搬走了两座山。"
+ ],
+ "narration/s53-3": [
+  "Xiaoxiao",
+  -10,
+  "很大的任务，怎样分成小任务？"
+ ],
+ "narration/s54-0": [
+  "Xiaoxiao",
+  -10,
+  "盲人摸象。几位看不见的朋友第一次遇见大象。摸到大耳朵的说：“大象像把扇子！”。"
+ ],
+ "narration/s54-1": [
+  "Xiaoxiao",
+  -10,
+  "摸到腿的说：“像根柱子！”摸到尾巴的说：“明明像条绳子！”大家都觉得自己说得对。"
+ ],
+ "narration/s54-2": [
+  "Xiaoxiao",
+  -10,
+  "他们交换位置，又把每个人的发现拼在一起。原来扇子、柱子和绳子，都是这头大象的一部分。"
+ ],
+ "narration/s54-3": [
+  "Xiaoxiao",
+  -10,
+  "大象的鼻子摸起来可能像什么？"
+ ],
+ "narration/s55-0": [
+  "Xiaoxiao",
+  -10,
+  "哪吒与风火轮。传说小哪吒有一对会冒火光的轮子。他一踩上去，呼的一声，脚下的屋顶就变成了小方块。"
+ ],
+ "narration/s55-1": [
+  "Xiaoxiao",
+  -10,
+  "村外吹起大风，一艘小船在浪尖上打转。哪吒赶紧抛出长长的混天绫，轻轻绕住小船。"
+ ],
+ "narration/s55-2": [
+  "Xiaoxiao",
+  -10,
+  "风火轮慢慢转，红绫一点点收。小船靠了岸，船上的人向天空挥挥手，哪吒也挥了挥手。"
+ ],
+ "narration/s55-3": [
+  "Xiaoxiao",
+  -10,
+  "哪吒用了哪两件宝贝？"
+ ],
+ "narration/s56-0": [
+  "Xiaoxiao",
+  -10,
+  "美猴王出世。花果山上有块大石头。一天，石头裂开，跳出一只眼睛亮闪闪的小猴子。"
+ ],
+ "narration/s56-1": [
+  "Xiaoxiao",
+  -10,
+  "猴群在瀑布边玩耍，想知道水帘后面有什么。石猴自告奋勇，一跃穿过水帘，发现一座宽敞的石洞。"
+ ],
+ "narration/s56-2": [
+  "Xiaoxiao",
+  -10,
+  "石猴回来带大家去看新家。洞里有石桌、石床，雨也淋不着。猴子们欢呼着，推选它做了美猴王。"
+ ],
+ "narration/s56-3": [
+  "Xiaoxiao",
+  -10,
+  "水帘后面藏着什么？"
+ ],
+ "narration/s57-0": [
+  "Xiaoxiao",
+  -10,
+  "孟母三迁。小孟子喜欢模仿身边的人。住在集市附近，他学着商贩的样子，摆好小石头，大声吆喝。"
+ ],
+ "narration/s57-1": [
+  "Xiaoxiao",
+  -10,
+  "妈妈想给他找个合适的学习环境。搬了几次家，他们终于住到了学堂旁边。"
+ ],
+ "narration/s57-2": [
+  "Xiaoxiao",
+  -10,
+  "小孟子听见读书声，也捧起书来。看见学生们相互行礼，他也有模有样地学了起来。"
+ ],
+ "narration/s57-3": [
+  "Xiaoxiao",
+  -10,
+  "你喜欢模仿大人的什么动作？"
+ ],
+ "narration/s58-0": [
+  "Xiaoxiao",
+  -10,
+  "铁杵磨成针。传说李白小时候读书读累了，跑到河边玩。他看见一位老婆婆正拿着粗铁棒，在石头上慢慢磨。"
+ ],
+ "narration/s58-1": [
+  "Xiaoxiao",
+  -10,
+  "“您在做什么？”“我要磨一根绣花针。”李白瞪圆了眼睛：“这要磨多久呀？”。"
+ ],
+ "narration/s58-2": [
+  "Xiaoxiao",
+  -10,
+  "老婆婆说：“每天磨一点，就会细一点。”李白想起没读完的那本书，回家又翻开了一页。"
+ ],
+ "narration/s58-3": [
+  "Xiaoxiao",
+  -10,
+  "有什么本领是你每天练一点学会的？"
+ ],
+ "narration/s59-0": [
+  "Xiaoxiao",
+  -10,
+  "叶公好龙。叶公家到处都有龙。杯子上画着龙，柱子上刻着龙，连衣服上也绣着龙。"
+ ],
+ "narration/s59-1": [
+  "Xiaoxiao",
+  -10,
+  "天上的真龙知道了，想去看看这位朋友。它把头探进窗子，长长的尾巴还留在院子外面。"
+ ],
+ "narration/s59-2": [
+  "Xiaoxiao",
+  -10,
+  "叶公吓得躲了起来。真龙只好悄悄离开。原来叶公喜欢的是画里的龙。"
+ ],
+ "narration/s59-3": [
+  "Xiaoxiao",
+  -10,
+  "如果画里的动物来敲门，你想见谁？"
+ ],
+ "audio/0": [
+  "Xiaoyi",
+  -6,
+  "嗨，你来啦！今天想去萌芽岛的哪里玩呀？"
+ ],
+ "audio/1": [
+  "Xiaoxiao",
+  -14,
+  "山，大山的山。跟着小圆点，从上往下写。"
+ ],
+ "audio/2": [
+  "Xiaoxiao",
+  -14,
+  "从左边开始，先向下，再向右。"
+ ],
+ "audio/3": [
+  "Xiaoxiao",
+  -14,
+  "最后，写右边的一竖。"
+ ],
+ "audio/4": [
+  "Xiaoxiao",
+  -14,
+  "请从发光的小圆点开始，慢慢跟着走。"
+ ],
+ "audio/5": [
+  "Yunxia",
+  -6,
+  "摘下三个苹果，放进篮子里吧。"
+ ],
+ "audio/6": [
+  "Yunxia",
+  -6,
+  "一个。"
+ ],
+ "audio/7": [
+  "Yunxia",
+  -6,
+  "两个。"
+ ],
+ "audio/8": [
+  "Yunxia",
+  -6,
+  "三个。"
+ ],
+ "audio/9": [
+  "Jenny",
+  -14,
+  "apple."
+ ],
+ "audio/10": [
+  "Jenny",
+  -14,
+  "banana."
+ ],
+ "audio/11": [
+  "Jenny",
+  -14,
+  "grapes."
+ ],
+ "audio/12": [
+  "Xiaoyi",
+  -6,
+  "请再听一次，找找看。"
+ ],
+ "audio/13": [
+  "Xiaoxiao",
+  -14,
+  "今天是小熊的生日。熊猫团团带着礼物，来给小熊过生日啦！"
+ ],
+ "audio/14": [
+  "Xiaoxiao",
+  -14,
+  "团团说，生日快乐！小熊伸出双手，接过礼物。"
+ ],
+ "audio/15": [
+  "Xiaoxiao",
+  -14,
+  "收到礼物，小熊该怎么说呢？"
+ ],
+ "audio/16": [
+  "Yunxia",
+  -6,
+  "谢谢你！"
+ ],
+ "audio/17": [
+  "Yunxia",
+  -6,
+  "我还要！"
+ ],
+ "audio/18": [
+  "Xiaoxiao",
+  -14,
+  "小熊说，谢谢你！团团开心地笑了。他们一起分享了生日蛋糕。"
+ ],
+ "audio/19": [
+  "Xiaoxiao",
+  -14,
+  "想想看，怎样说能让朋友感到开心呢？"
+ ],
+ "audio/20": [
+  "Xiaoyi",
+  -6,
+  "哇！一颗星星，送给你！"
+ ],
+ "audio/21": [
+  "Xiaoyi",
+  -6,
+  "对啦！"
+ ],
+ "audio/22": [
+  "Yunxia",
+  -6,
+  "嘿，完成啦！"
+ ],
+ "audio/23": [
+  "Xiaoxiao",
+  -14,
+  "故事开始啦，点一下，听下一页。"
+ ],
+ "audio/24": [
+  "Yunxia",
+  -6,
+  "听一听，找一找。"
+ ],
+ "narration/retell": [
+  "Xiaoxiao",
+  -10,
+  "故事里的三幅画，哪一幅最先发生？按顺序点一遍吧。"
+ ],
+ "narration/retellHint": [
+  "Yunxia",
+  -6,
+  "可以听听这段故事，再找一找。"
+ ],
+ "narration/retellDone": [
+  "Xiaoxiao",
+  -10,
+  "排好啦！看着三幅图，用自己的话讲给家人听吧。"
+ ],
+ "narration/weighStart": [
+  "Yunxia",
+  -6,
+  "大象走上船，船会怎么样？点一点，让它上船吧。"
+ ],
+ "narration/weighMark": [
+  "Yunxia",
+  -6,
+  "船沉下去了一些。请在船边，记下水面的位置。"
+ ],
+ "narration/weighLeave": [
+  "Yunxia",
+  -6,
+  "记号画好了。请大象回到岸上吧。"
+ ],
+ "narration/weighLoad": [
+  "Yunxia",
+  -6,
+  "点一下搬一块石头。水面碰到红线时，点停。多了可以拿回来。"
+ ],
+ "narration/weighMore": [
+  "Yunxia",
+  -6,
+  "红线还在水面上方，再放一块试试。"
+ ],
+ "narration/weighLess": [
+  "Yunxia",
+  -6,
+  "红线已经到了水面下面，拿回一块试试。"
+ ],
+ "narration/weighDone": [
+  "Yunxia",
+  -6,
+  "正好！水面又碰到了红线。船上的石头加起来，和大象一样重。"
+ ],
+ "narration/feel": [
+  "Xiaoxiao",
+  -10,
+  "今天想聊聊哪种心情？每一种心情都可以说出来。"
+ ],
+ "narration/feelTalk": [
+  "Xiaoxiao",
+  -10,
+  "选一句想说的话，听一听，试着跟着说。两种说法都可以。"
+ ],
+ "narration/shelfPlay": [
+  "Yunxia",
+  -6,
+  "选一本故事，读一读，玩一玩。还可以帮曹冲称大象哦。"
+ ],
+ "narration/ask10": [
+  "Xiaoxiao",
+  -10,
+  "吃完饭了。你会怎么做？"
+ ],
+ "narration/line10-0": [
+  "Xiaoyi",
+  -6,
+  "把餐具放回去。"
+ ],
+ "narration/line10-1": [
+  "Xiaoyi",
+  -6,
+  "把碗推给别人。"
+ ],
+ "narration/line10-2": [
+  "Xiaoxiao",
+  -10,
+  "自己收好餐具，大家一起整理餐桌。"
+ ],
+ "narration/ask11": [
+  "Xiaoxiao",
+  -10,
+  "突然想打喷嚏。你会怎么做？"
+ ],
+ "narration/line11-0": [
+  "Xiaoyi",
+  -6,
+  "对着旁边的人。"
+ ],
+ "narration/line11-1": [
+  "Xiaoyi",
+  -6,
+  "用纸巾遮住口鼻。"
+ ],
+ "narration/line11-2": [
+  "Xiaoxiao",
+  -10,
+  "用纸巾遮好，用过的纸巾扔进垃圾桶，再洗手。"
+ ],
+ "narration/ask12": [
+  "Xiaoxiao",
+  -10,
+  "车门开了。你会怎么做？"
+ ],
+ "narration/line12-0": [
+  "Xiaoyi",
+  -6,
+  "先让里面的人下车。"
+ ],
+ "narration/line12-1": [
+  "Xiaoyi",
+  -6,
+  "抢着挤进去。"
+ ],
+ "narration/line12-2": [
+  "Xiaoxiao",
+  -10,
+  "先下后上，大家都有地方走。"
+ ],
+ "narration/ask13": [
+  "Xiaoxiao",
+  -10,
+  "借了朋友的画笔。你会怎么做？"
+ ],
+ "narration/line13-0": [
+  "Xiaoyi",
+  -6,
+  "把它放进书包。"
+ ],
+ "narration/line13-1": [
+  "Xiaoyi",
+  -6,
+  "用完还给朋友。"
+ ],
+ "narration/line13-2": [
+  "Xiaoxiao",
+  -10,
+  "借来的东西要爱惜，用完及时还。"
+ ],
+ "narration/ask14": [
+  "Xiaoxiao",
+  -10,
+  "想吃桌上的橘子。你会怎么做？"
+ ],
+ "narration/line14-0": [
+  "Xiaoyi",
+  -6,
+  "请帮我拿一个。"
+ ],
+ "narration/line14-1": [
+  "Xiaoyi",
+  -6,
+  "大声命令别人拿。"
+ ],
+ "narration/line14-2": [
+  "Xiaoxiao",
+  -10,
+  "有需要就说请，收到帮助说谢谢。"
+ ],
+ "narration/ask15": [
+  "Xiaoxiao",
+  -10,
+  "在公园吃完了点心。你会怎么做？"
+ ],
+ "narration/line15-0": [
+  "Xiaoyi",
+  -6,
+  "包装纸丢在草地上。"
+ ],
+ "narration/line15-1": [
+  "Xiaoyi",
+  -6,
+  "带走包装纸。"
+ ],
+ "narration/line15-2": [
+  "Xiaoxiao",
+  -10,
+  "把垃圾带走，草地就干干净净。"
+ ],
+ "narration/ask16": [
+  "Xiaoxiao",
+  -10,
+  "脱下自己的外套。你会怎么做？"
+ ],
+ "narration/line16-0": [
+  "Xiaoyi",
+  -6,
+  "挂在小挂钩上。"
+ ],
+ "narration/line16-1": [
+  "Xiaoyi",
+  -6,
+  "扔在过道里。"
+ ],
+ "narration/line16-2": [
+  "Xiaoxiao",
+  -10,
+  "外套挂好，下一次穿就很容易找到。"
+ ],
+ "narration/ask17": [
+  "Xiaoxiao",
+  -10,
+  "别人正说着话。你会怎么做？"
+ ],
+ "narration/line17-0": [
+  "Xiaoyi",
+  -6,
+  "马上抢着说。"
+ ],
+ "narration/line17-1": [
+  "Xiaoyi",
+  -6,
+  "等他说完再说。"
+ ],
+ "narration/line17-2": [
+  "Xiaoxiao",
+  -10,
+  "先听完再说，大家都有表达的机会。"
+ ],
+ "narration/ask18": [
+  "Xiaoxiao",
+  -10,
+  "想给朋友拍张照片。你会怎么做？"
+ ],
+ "narration/line18-0": [
+  "Xiaoyi",
+  -6,
+  "先问他愿不愿意。"
+ ],
+ "narration/line18-1": [
+  "Xiaoyi",
+  -6,
+  "偷偷给他拍。"
+ ],
+ "narration/line18-2": [
+  "Xiaoxiao",
+  -10,
+  "拍照前先问一问，不愿意也没关系。"
+ ],
+ "narration/ask19": [
+  "Xiaoxiao",
+  -10,
+  "不想被别人抱。你会怎么做？"
+ ],
+ "narration/line19-0": [
+  "Xiaoyi",
+  -6,
+  "勉强自己答应。"
+ ],
+ "narration/line19-1": [
+  "Xiaoyi",
+  -6,
+  "说我想挥挥手。"
+ ],
+ "narration/line19-2": [
+  "Xiaoxiao",
+  -10,
+  "可以说出自己的感受，挥挥手也能打招呼。"
+ ],
+ "narration/feel0-0": [
+  "Xiaoyi",
+  -6,
+  "生气。积木塔被碰倒了。小手握得紧紧的，想大喊。"
+ ],
+ "narration/feel0-1": [
+  "Xiaoyi",
+  -6,
+  "我很生气，请先停一停。"
+ ],
+ "narration/feel0-2": [
+  "Xiaoxiao",
+  -10,
+  "我想歇一下，再一起搭。"
+ ],
+ "narration/feel0-3": [
+  "Xiaoxiao",
+  -10,
+  "生气也没关系。试着用话说出来，手和脚不伤人。"
+ ],
+ "narration/feel1-0": [
+  "Xiaoyi",
+  -6,
+  "难过。最喜欢的气球飞走了，眼泪快掉下来。"
+ ],
+ "narration/feel1-1": [
+  "Xiaoyi",
+  -6,
+  "我有点难过，能抱抱我吗？"
+ ],
+ "narration/feel1-2": [
+  "Xiaoxiao",
+  -10,
+  "我想坐一会儿，你陪着我好吗？"
+ ],
+ "narration/feel1-3": [
+  "Xiaoxiao",
+  -10,
+  "想哭可以哭，难过的时候可以请人陪一陪。"
+ ],
+ "narration/feel2-0": [
+  "Xiaoyi",
+  -6,
+  "害怕。窗外轰隆一声，雷响了。心跳得好快。"
+ ],
+ "narration/feel2-1": [
+  "Xiaoyi",
+  -6,
+  "我害怕，想和你在一起。"
+ ],
+ "narration/feel2-2": [
+  "Xiaoxiao",
+  -10,
+  "我想抱着玩偶，听你讲故事。"
+ ],
+ "narration/feel2-3": [
+  "Xiaoxiao",
+  -10,
+  "把害怕告诉信任的大人，一起想个安心的办法。"
+ ],
+ "narration/feel3-0": [
+  "Xiaoyi",
+  -6,
+  "开心。第一次拼完了一整幅拼图，忍不住笑了。"
+ ],
+ "narration/feel3-1": [
+  "Xiaoyi",
+  -6,
+  "我真开心，快来看呀！"
+ ],
+ "narration/feel3-2": [
+  "Xiaoxiao",
+  -10,
+  "我想把它画下来，记住今天。"
+ ],
+ "narration/feel3-3": [
+  "Xiaoxiao",
+  -10,
+  "可以和大家分享快乐，也可以安静地享受它。"
+ ],
+ "narration/feel4-0": [
+  "Xiaoyi",
+  -6,
+  "紧张。轮到我给大家唱歌了，心里像有小鼓在敲。"
+ ],
+ "narration/feel4-1": [
+  "Xiaoyi",
+  -6,
+  "我有点紧张，想先试一遍。"
+ ],
+ "narration/feel4-2": [
+  "Xiaoxiao",
+  -10,
+  "你可以和我一起唱吗？"
+ ],
+ "narration/feel4-3": [
+  "Xiaoxiao",
+  -10,
+  "紧张的时候，可以慢慢来，也可以请朋友帮忙。"
+ ],
+ "narration/feel5-0": [
+  "Xiaoyi",
+  -6,
+  "失望。说好要去野餐，可是外面下起了大雨。"
+ ],
+ "narration/feel5-1": [
+  "Xiaoyi",
+  -6,
+  "我好失望，想和你说一说。"
+ ],
+ "narration/feel5-2": [
+  "Xiaoxiao",
+  -10,
+  "我们在客厅铺上野餐垫好吗？"
+ ],
+ "narration/feel5-3": [
+  "Xiaoxiao",
+  -10,
+  "计划变了，失望很自然。等你愿意了，再想想别的玩法。"
+ ],
+ "narration/verse0-0": [
+  "Xiaoxiao",
+  -16,
+  "咏鹅。"
+ ],
+ "narration/verse0-1": [
+  "Xiaoxiao",
+  -10,
+  "学小鹅伸伸脖子，找一找诗里的三种颜色。"
+ ],
+ "narration/verse0-2": [
+  "Xiaoxiao",
+  -16,
+  "鹅，鹅，鹅。"
+ ],
+ "narration/verse0-3": [
+  "Xiaoxiao",
+  -16,
+  "屈项向天歌。"
+ ],
+ "narration/verse0-4": [
+  "Xiaoxiao",
+  -16,
+  "白毛浮绿水。"
+ ],
+ "narration/verse0-5": [
+  "Xiaoxiao",
+  -16,
+  "红掌拨清波。"
+ ],
+ "narration/verse1-0": [
+  "Xiaoxiao",
+  -16,
+  "春晓。"
+ ],
+ "narration/verse1-1": [
+  "Xiaoxiao",
+  -10,
+  "早上听见鸟儿叫。闭上眼睛，你听到了什么？"
+ ],
+ "narration/verse1-2": [
+  "Xiaoxiao",
+  -16,
+  "春眠不觉晓。"
+ ],
+ "narration/verse1-3": [
+  "Xiaoxiao",
+  -16,
+  "处处闻啼鸟。"
+ ],
+ "narration/verse1-4": [
+  "Xiaoxiao",
+  -16,
+  "夜来风雨声。"
+ ],
+ "narration/verse1-5": [
+  "Xiaoxiao",
+  -16,
+  "花落知多少。"
+ ],
+ "narration/verse2-0": [
+  "Xiaoxiao",
+  -16,
+  "静夜思。"
+ ],
+ "narration/verse2-1": [
+  "Xiaoxiao",
+  -10,
+  "月光像白霜。抬头看月亮，你会想起谁？"
+ ],
+ "narration/verse2-2": [
+  "Xiaoxiao",
+  -16,
+  "床前明月光。"
+ ],
+ "narration/verse2-3": [
+  "Xiaoxiao",
+  -16,
+  "疑是地上霜。"
+ ],
+ "narration/verse2-4": [
+  "Xiaoxiao",
+  -16,
+  "举头望明月。"
+ ],
+ "narration/verse2-5": [
+  "Xiaoxiao",
+  -16,
+  "低头思故乡。"
+ ],
+ "narration/verse3-0": [
+  "Xiaoxiao",
+  -16,
+  "登鹳雀楼。"
+ ],
+ "narration/verse3-1": [
+  "Xiaoxiao",
+  -10,
+  "站得高就能看得远。踮起脚尖试一试。"
+ ],
+ "narration/verse3-2": [
+  "Xiaoxiao",
+  -16,
+  "白日依山尽。"
+ ],
+ "narration/verse3-3": [
+  "Xiaoxiao",
+  -16,
+  "黄河入海流。"
+ ],
+ "narration/verse3-4": [
+  "Xiaoxiao",
+  -16,
+  "欲穷千里目。"
+ ],
+ "narration/verse3-5": [
+  "Xiaoxiao",
+  -16,
+  "更上一层楼。"
+ ],
+ "narration/verse4-0": [
+  "Xiaoxiao",
+  -16,
+  "池上。"
+ ],
+ "narration/verse4-1": [
+  "Xiaoxiao",
+  -10,
+  "船把浮萍分开了。用手指画出小船走过的路。"
+ ],
+ "narration/verse4-2": [
+  "Xiaoxiao",
+  -16,
+  "小娃撑小艇。"
+ ],
+ "narration/verse4-3": [
+  "Xiaoxiao",
+  -16,
+  "偷采白莲回。"
+ ],
+ "narration/verse4-4": [
+  "Xiaoxiao",
+  -16,
+  "不解藏踪迹。"
+ ],
+ "narration/verse4-5": [
+  "Xiaoxiao",
+  -16,
+  "浮萍一道开。"
+ ],
+ "narration/verse5-0": [
+  "Xiaoxiao",
+  -16,
+  "悯农·其二。"
+ ],
+ "narration/verse5-1": [
+  "Xiaoxiao",
+  -10,
+  "种粮食很辛苦。吃饭时，怎样珍惜每一粒米？"
+ ],
+ "narration/verse5-2": [
+  "Xiaoxiao",
+  -16,
+  "锄禾日当午。"
+ ],
+ "narration/verse5-3": [
+  "Xiaoxiao",
+  -16,
+  "汗滴禾下土。"
+ ],
+ "narration/verse5-4": [
+  "Xiaoxiao",
+  -16,
+  "谁知盘中餐。"
+ ],
+ "narration/verse5-5": [
+  "Xiaoxiao",
+  -16,
+  "粒粒皆辛苦。"
+ ],
+ "narration/verse6-0": [
+  "Xiaoxiao",
+  -16,
+  "江雪。"
+ ],
+ "narration/verse6-1": [
+  "Xiaoxiao",
+  -10,
+  "下雪的江面很安静。谁还在船上钓鱼呢？"
+ ],
+ "narration/verse6-2": [
+  "Xiaoxiao",
+  -16,
+  "千山鸟飞绝。"
+ ],
+ "narration/verse6-3": [
+  "Xiaoxiao",
+  -16,
+  "万径人踪灭。"
+ ],
+ "narration/verse6-4": [
+  "Xiaoxiao",
+  -16,
+  "孤舟蓑笠翁。"
+ ],
+ "narration/verse6-5": [
+  "Xiaoxiao",
+  -16,
+  "独钓寒江雪。"
+ ],
+ "narration/verse7-0": [
+  "Xiaoxiao",
+  -16,
+  "望庐山瀑布。"
+ ],
+ "narration/verse7-1": [
+  "Xiaoxiao",
+  -10,
+  "远处的瀑布像银河。双手从高处往下画一画。"
+ ],
+ "narration/verse7-2": [
+  "Xiaoxiao",
+  -16,
+  "日照香炉生紫烟。"
+ ],
+ "narration/verse7-3": [
+  "Xiaoxiao",
+  -16,
+  "遥看瀑布挂前川。"
+ ],
+ "narration/verse7-4": [
+  "Xiaoxiao",
+  -16,
+  "飞流直下三千尺。"
+ ],
+ "narration/verse7-5": [
+  "Xiaoxiao",
+  -16,
+  "疑是银河落九天。"
+ ],
+ "narration/verse8-0": [
+  "Xiaoxiao",
+  -16,
+  "山行。"
+ ],
+ "narration/verse8-1": [
+  "Xiaoxiao",
+  -10,
+  "秋天的枫叶比花还红。你见过什么颜色的叶子？"
+ ],
+ "narration/verse8-2": [
+  "Xiaoxiao",
+  -16,
+  "远上寒山石径斜。"
+ ],
+ "narration/verse8-3": [
+  "Xiaoxiao",
+  -16,
+  "白云生处有人家。"
+ ],
+ "narration/verse8-4": [
+  "Xiaoxiao",
+  -16,
+  "停车坐爱枫林晚。"
+ ],
+ "narration/verse8-5": [
+  "Xiaoxiao",
+  -16,
+  "霜叶红于二月花。"
+ ],
+ "narration/verse9-0": [
+  "Xiaoxiao",
+  -16,
+  "赋得古原草送别。"
+ ],
+ "narration/verse9-1": [
+  "Xiaoxiao",
+  -10,
+  "春风一吹，草芽又长出来了。用小手做一颗草芽。"
+ ],
+ "narration/verse9-2": [
+  "Xiaoxiao",
+  -16,
+  "离离原上草。"
+ ],
+ "narration/verse9-3": [
+  "Xiaoxiao",
+  -16,
+  "一岁一枯荣。"
+ ],
+ "narration/verse9-4": [
+  "Xiaoxiao",
+  -16,
+  "野火烧不尽。"
+ ],
+ "narration/verse9-5": [
+  "Xiaoxiao",
+  -16,
+  "春风吹又生。"
+ ],
+ "narration/verse10-0": [
+  "Xiaoxiao",
+  -16,
+  "小儿垂钓。"
+ ],
+ "narration/verse10-1": [
+  "Xiaoxiao",
+  -10,
+  "小朋友怕吓跑小鱼。你能只用手势和我打招呼吗？"
+ ],
+ "narration/verse10-2": [
+  "Xiaoxiao",
+  -16,
+  "蓬头稚子学垂纶。"
+ ],
+ "narration/verse10-3": [
+  "Xiaoxiao",
+  -16,
+  "侧坐莓苔草映身。"
+ ],
+ "narration/verse10-4": [
+  "Xiaoxiao",
+  -16,
+  "路人借问遥招手。"
+ ],
+ "narration/verse10-5": [
+  "Xiaoxiao",
+  -16,
+  "怕得鱼惊不应人。"
+ ],
+ "narration/verse11-0": [
+  "Xiaoxiao",
+  -16,
+  "咏柳。"
+ ],
+ "narration/verse11-1": [
+  "Xiaoxiao",
+  -10,
+  "春风像小剪刀。用两根手指剪出细细的柳叶吧。"
+ ],
+ "narration/verse11-2": [
+  "Xiaoxiao",
+  -16,
+  "碧玉妆成一树高。"
+ ],
+ "narration/verse11-3": [
+  "Xiaoxiao",
+  -16,
+  "万条垂下绿丝绦。"
+ ],
+ "narration/verse11-4": [
+  "Xiaoxiao",
+  -16,
+  "不知细叶谁裁出。"
+ ],
+ "narration/verse11-5": [
+  "Xiaoxiao",
+  -16,
+  "二月春风似剪刀。"
+ ],
+ "narration/verse12-0": [
+  "Xiaoxiao",
+  -16,
+  "小池。"
+ ],
+ "narration/verse12-1": [
+  "Xiaoxiao",
+  -10,
+  "两手合起来做荷叶尖，请小蜻蜓停一停。"
+ ],
+ "narration/verse12-2": [
+  "Xiaoxiao",
+  -16,
+  "泉眼无声惜细流。"
+ ],
+ "narration/verse12-3": [
+  "Xiaoxiao",
+  -16,
+  "树阴照水爱晴柔。"
+ ],
+ "narration/verse12-4": [
+  "Xiaoxiao",
+  -16,
+  "小荷才露尖尖角。"
+ ],
+ "narration/verse12-5": [
+  "Xiaoxiao",
+  -16,
+  "早有蜻蜓立上头。"
+ ],
+ "narration/verse13-0": [
+  "Xiaoxiao",
+  -16,
+  "梅花。"
+ ],
+ "narration/verse13-1": [
+  "Xiaoxiao",
+  -10,
+  "白梅像雪。诗人用鼻子发现了什么？"
+ ],
+ "narration/verse13-2": [
+  "Xiaoxiao",
+  -16,
+  "墙角蜀枝梅。"
+ ],
+ "narration/verse13-3": [
+  "Xiaoxiao",
+  -16,
+  "凌寒独自开。"
+ ],
+ "narration/verse13-4": [
+  "Xiaoxiao",
+  -16,
+  "遥知不是雪。"
+ ],
+ "narration/verse13-5": [
+  "Xiaoxiao",
+  -16,
+  "为有暗香来。"
+ ],
+ "narration/verse14-0": [
+  "Xiaoxiao",
+  -16,
+  "江上渔者。"
+ ],
+ "narration/verse14-1": [
+  "Xiaoxiao",
+  -10,
+  "小船在浪里忽上忽下。用手掌做一条船。"
+ ],
+ "narration/verse14-2": [
+  "Xiaoxiao",
+  -16,
+  "江上往来人。"
+ ],
+ "narration/verse14-3": [
+  "Xiaoxiao",
+  -16,
+  "但爱鲈鱼美。"
+ ],
+ "narration/verse14-4": [
+  "Xiaoxiao",
+  -16,
+  "君看一叶舟。"
+ ],
+ "narration/verse14-5": [
+  "Xiaoxiao",
+  -16,
+  "出没风波里。"
+ ],
+ "narration/verse15-0": [
+  "Xiaoxiao",
+  -16,
+  "春日。"
+ ],
+ "narration/verse15-1": [
+  "Xiaoxiao",
+  -10,
+  "花开了，春天来了。说说你喜欢的花。"
+ ],
+ "narration/verse15-2": [
+  "Xiaoxiao",
+  -16,
+  "胜日寻芳泗水滨。"
+ ],
+ "narration/verse15-3": [
+  "Xiaoxiao",
+  -16,
+  "无边光景一时新。"
+ ],
+ "narration/verse15-4": [
+  "Xiaoxiao",
+  -16,
+  "等闲识得东风面。"
+ ],
+ "narration/verse15-5": [
+  "Xiaoxiao",
+  -16,
+  "万紫千红总是春。"
+ ],
+ "narration/verse16-0": [
+  "Xiaoxiao",
+  -16,
+  "素新市徐公店。"
+ ],
+ "narration/verse16-1": [
+  "Xiaoxiao",
+  -10,
+  "黄蝴蝶飞进黄色的花丛，为什么找不到了？"
+ ],
+ "narration/verse16-2": [
+  "Xiaoxiao",
+  -16,
+  "篱落疏疏一径深。"
+ ],
+ "narration/verse16-3": [
+  "Xiaoxiao",
+  -16,
+  "树头新绿未成阴。"
+ ],
+ "narration/verse16-4": [
+  "Xiaoxiao",
+  -16,
+  "儿童急走追黄蝶。"
+ ],
+ "narration/verse16-5": [
+  "Xiaoxiao",
+  -16,
+  "飞入菜花无处寻。"
+ ],
+ "narration/verse17-0": [
+  "Xiaoxiao",
+  -16,
+  "元日。"
+ ],
+ "narration/verse17-1": [
+  "Xiaoxiao",
+  -10,
+  "过年换上新桃符。你家会贴什么迎接新年？"
+ ],
+ "narration/verse17-2": [
+  "Xiaoxiao",
+  -16,
+  "爆竹声中一岁除。"
+ ],
+ "narration/verse17-3": [
+  "Xiaoxiao",
+  -16,
+  "春风送暖入屠苏。"
+ ],
+ "narration/verse17-4": [
+  "Xiaoxiao",
+  -16,
+  "千门万户曈曈日。"
+ ],
+ "narration/verse17-5": [
+  "Xiaoxiao",
+  -16,
+  "总把新桃换旧符。"
+ ],
+ "narration/verse18-0": [
+  "Xiaoxiao",
+  -16,
+  "如梦令·常记溪亭日暮。"
+ ],
+ "narration/verse18-1": [
+  "Xiaoxiao",
+  -10,
+  "船划进荷花丛，惊起一群水鸟。学学鸟儿展翅吧。"
+ ],
+ "narration/verse18-2": [
+  "Xiaoxiao",
+  -16,
+  "常记溪亭日暮。"
+ ],
+ "narration/verse18-3": [
+  "Xiaoxiao",
+  -16,
+  "沉醉不知归路。"
+ ],
+ "narration/verse18-4": [
+  "Xiaoxiao",
+  -16,
+  "兴尽晚回舟。"
+ ],
+ "narration/verse18-5": [
+  "Xiaoxiao",
+  -16,
+  "误入藕花深处。"
+ ],
+ "narration/verse18-6": [
+  "Xiaoxiao",
+  -16,
+  "争渡，争渡。"
+ ],
+ "narration/verse18-7": [
+  "Xiaoxiao",
+  -16,
+  "惊起一滩鸥鹭。"
+ ],
+ "narration/verse19-0": [
+  "Xiaoxiao",
+  -16,
+  "水调歌头。"
+ ],
+ "narration/verse19-1": [
+  "Xiaoxiao",
+  -10,
+  "相隔很远，也能看同一轮月亮。想把祝福送给谁？"
+ ],
+ "narration/verse19-2": [
+  "Xiaoxiao",
+  -16,
+  "人有悲欢离合。"
+ ],
+ "narration/verse19-3": [
+  "Xiaoxiao",
+  -16,
+  "月有阴晴圆缺。"
+ ],
+ "narration/verse19-4": [
+  "Xiaoxiao",
+  -16,
+  "此事古难全。"
+ ],
+ "narration/verse19-5": [
+  "Xiaoxiao",
+  -16,
+  "但愿人长久。"
+ ],
+ "narration/verse19-6": [
+  "Xiaoxiao",
+  -16,
+  "千里共婵娟。"
+ ],
+ "narration/verse20-0": [
+  "Xiaoxiao",
+  -16,
+  "西江月·夜行黄沙道中。"
+ ],
+ "narration/verse20-1": [
+  "Xiaoxiao",
+  -10,
+  "夏夜里有蝉鸣，还有蛙叫。我们一人学一种吧。"
+ ],
+ "narration/verse20-2": [
+  "Xiaoxiao",
+  -16,
+  "明月别枝惊鹊。"
+ ],
+ "narration/verse20-3": [
+  "Xiaoxiao",
+  -16,
+  "清风半夜鸣蝉。"
+ ],
+ "narration/verse20-4": [
+  "Xiaoxiao",
+  -16,
+  "稻花香里说丰年。"
+ ],
+ "narration/verse20-5": [
+  "Xiaoxiao",
+  -16,
+  "听取蛙声一片。"
+ ],
+ "narration/verse21-0": [
+  "Xiaoxiao",
+  -16,
+  "清平月·村居。"
+ ],
+ "narration/verse21-1": [
+  "Xiaoxiao",
+  -10,
+  "这里的无赖是顽皮可爱的意思。小儿子在做什么？"
+ ],
+ "narration/verse21-2": [
+  "Xiaoxiao",
+  -16,
+  "大儿锄豆溪东。"
+ ],
+ "narration/verse21-3": [
+  "Xiaoxiao",
+  -16,
+  "中儿正织鸡笼。"
+ ],
+ "narration/verse21-4": [
+  "Xiaoxiao",
+  -16,
+  "最喜小儿无赖。"
+ ],
+ "narration/verse21-5": [
+  "Xiaoxiao",
+  -16,
+  "溪头卧包莲蓬。"
+ ],
+ "narration/verse22-0": [
+  "Xiaoxiao",
+  -16,
+  "浣溪沙。"
+ ],
+ "narration/verse22-1": [
+  "Xiaoxiao",
+  -10,
+  "花落了，燕子又飞回来。春天还有哪些变化？"
+ ],
+ "narration/verse22-2": [
+  "Xiaoxiao",
+  -16,
+  "无可奈何花落去。"
+ ],
+ "narration/verse22-3": [
+  "Xiaoxiao",
+  -16,
+  "似曾相识燕归来。"
+ ],
+ "narration/verse22-4": [
+  "Xiaoxiao",
+  -16,
+  "小园香径独徘徊。"
+ ],
+ "narration/verse23-0": [
+  "Xiaoxiao",
+  -16,
+  "如梦令·昨夜雨疏风骤。"
+ ],
+ "narration/verse23-1": [
+  "Xiaoxiao",
+  -10,
+  "风雨过后，绿叶多了，红花少了。用手比一比。"
+ ],
+ "narration/verse23-2": [
+  "Xiaoxiao",
+  -16,
+  "昨夜雨疏风骤。"
+ ],
+ "narration/verse23-3": [
+  "Xiaoxiao",
+  -16,
+  "浓睡不消残酒。"
+ ],
+ "narration/verse23-4": [
+  "Xiaoxiao",
+  -16,
+  "试问卷帘人。"
+ ],
+ "narration/verse23-5": [
+  "Xiaoxiao",
+  -16,
+  "却道海棠依旧。"
+ ],
+ "narration/verse23-6": [
+  "Xiaoxiao",
+  -16,
+  "知否，知否？"
+ ],
+ "narration/verse23-7": [
+  "Xiaoxiao",
+  -16,
+  "应是绿肥红瘦。"
+ ],
+ "narration/verse24-0": [
+  "Xiaoxiao",
+  -16,
+  "江南。"
+ ],
+ "narration/verse24-1": [
+  "Xiaoxiao",
+  -10,
+  "荷叶挨挨挤挤。伸出手，像小鱼一样四处游一游。"
+ ],
+ "narration/verse24-2": [
+  "Xiaoxiao",
+  -16,
+  "江南可采莲。"
+ ],
+ "narration/verse24-3": [
+  "Xiaoxiao",
+  -16,
+  "莲叶何田田。"
+ ],
+ "narration/verse24-4": [
+  "Xiaoxiao",
+  -16,
+  "鱼戏莲叶间。"
+ ],
+ "narration/verse24-5": [
+  "Xiaoxiao",
+  -16,
+  "鱼戏莲叶东。"
+ ],
+ "narration/verse24-6": [
+  "Xiaoxiao",
+  -16,
+  "鱼戏莲叶西。"
+ ],
+ "narration/verse24-7": [
+  "Xiaoxiao",
+  -16,
+  "鱼戏莲叶南。"
+ ],
+ "narration/verse24-8": [
+  "Xiaoxiao",
+  -16,
+  "鱼戏莲叶北。"
+ ],
+ "narration/verse25-0": [
+  "Xiaoxiao",
+  -16,
+  "赤勒歌。"
+ ],
+ "narration/verse25-1": [
+  "Xiaoxiao",
+  -10,
+  "风把高高的草吹弯了，谁露出了脑袋？"
+ ],
+ "narration/verse25-2": [
+  "Xiaoxiao",
+  -16,
+  "赤勒川，阴山下。"
+ ],
+ "narration/verse25-3": [
+  "Xiaoxiao",
+  -16,
+  "天似穹庐。"
+ ],
+ "narration/verse25-4": [
+  "Xiaoxiao",
+  -16,
+  "笼盖四野。"
+ ],
+ "narration/verse25-5": [
+  "Xiaoxiao",
+  -16,
+  "天苍苍，野茫茫。"
+ ],
+ "narration/verse25-6": [
+  "Xiaoxiao",
+  -16,
+  "风吹草低现牛羊。"
+ ],
+ "narration/verse26-0": [
+  "Xiaoxiao",
+  -16,
+  "常歌行。"
+ ],
+ "narration/verse26-1": [
+  "Xiaoxiao",
+  -10,
+  "太阳出来了，叶子上的小露珠去哪儿了？"
+ ],
+ "narration/verse26-2": [
+  "Xiaoxiao",
+  -16,
+  "青青园中葵。"
+ ],
+ "narration/verse26-3": [
+  "Xiaoxiao",
+  -16,
+  "招露待日晞。"
+ ],
+ "narration/verse26-4": [
+  "Xiaoxiao",
+  -16,
+  "阳春布德泽。"
+ ],
+ "narration/verse26-5": [
+  "Xiaoxiao",
+  -16,
+  "万物生光辉。"
+ ],
+ "narration/verse27-0": [
+  "Xiaoxiao",
+  -16,
+  "桃夭。"
+ ],
+ "narration/verse27-1": [
+  "Xiaoxiao",
+  -10,
+  "桃花开得真鲜艳。用小手做一朵盛开的花。"
+ ],
+ "narration/verse27-2": [
+  "Xiaoxiao",
+  -16,
+  "桃之夭夭。"
+ ],
+ "narration/verse27-3": [
+  "Xiaoxiao",
+  -16,
+  "灼灼其华。"
+ ],
+ "narration/verse27-4": [
+  "Xiaoxiao",
+  -16,
+  "之子于归。"
+ ],
+ "narration/verse27-5": [
+  "Xiaoxiao",
+  -16,
+  "宜其室家。"
+ ],
+ "narration/verse28-0": [
+  "Xiaoxiao",
+  -16,
+  "所见。"
+ ],
+ "narration/verse28-1": [
+  "Xiaoxiao",
+  -10,
+  "牧童正唱着歌，为什么忽然安静了？"
+ ],
+ "narration/verse28-2": [
+  "Xiaoxiao",
+  -16,
+  "牧童骑黄牛。"
+ ],
+ "narration/verse28-3": [
+  "Xiaoxiao",
+  -16,
+  "歌声振林樾。"
+ ],
+ "narration/verse28-4": [
+  "Xiaoxiao",
+  -16,
+  "意欲捕鸣蝉。"
+ ],
+ "narration/verse28-5": [
+  "Xiaoxiao",
+  -16,
+  "忽然闭口立。"
+ ],
+ "narration/verse29-0": [
+  "Xiaoxiao",
+  -16,
+  "村居。"
+ ],
+ "narration/verse29-1": [
+  "Xiaoxiao",
+  -10,
+  "纸鸢就是风筝。你想放一只什么样的风筝？"
+ ],
+ "narration/verse29-2": [
+  "Xiaoxiao",
+  -16,
+  "草掌莺飞二月天。"
+ ],
+ "narration/verse29-3": [
+  "Xiaoxiao",
+  -16,
+  "拂堤杨柳醉春烟。"
+ ],
+ "narration/verse29-4": [
+  "Xiaoxiao",
+  -16,
+  "儿童散学归来早。"
+ ],
+ "narration/verse29-5": [
+  "Xiaoxiao",
+  -16,
+  "忙趁东风放纸鸢。"
+ ],
+ "narration/verse30-0": [
+  "Xiaoxiao",
+  -16,
+  "人之初。"
+ ],
+ "narration/verse30-1": [
+  "Xiaoxiao",
+  -10,
+  "好习惯要慢慢养成。你每天坚持做哪件小事？"
+ ],
+ "narration/verse30-2": [
+  "Xiaoxiao",
+  -16,
+  "人之初，性本善。"
+ ],
+ "narration/verse30-3": [
+  "Xiaoxiao",
+  -16,
+  "性相近，习相远。"
+ ],
+ "narration/verse30-4": [
+  "Xiaoxiao",
+  -16,
+  "苟不教，性乃迁。"
+ ],
+ "narration/verse30-5": [
+  "Xiaoxiao",
+  -16,
+  "教之道，贵以专。"
+ ],
+ "narration/verse31-0": [
+  "Xiaoxiao",
+  -16,
+  "玉不琢。"
+ ],
+ "narration/verse31-1": [
+  "Xiaoxiao",
+  -10,
+  "玉石要打磨，学本领也要练习。你想学什么？"
+ ],
+ "narration/verse31-2": [
+  "Xiaoxiao",
+  -16,
+  "玉不琢，不成器。"
+ ],
+ "narration/verse31-3": [
+  "Xiaoxiao",
+  -16,
+  "人不学，不知义。"
+ ],
+ "narration/verse31-4": [
+  "Xiaoxiao",
+  -16,
+  "为人子，方少时。"
+ ],
+ "narration/verse31-5": [
+  "Xiaoxiao",
+  -16,
+  "亲师友，习礼仪。"
+ ],
+ "narration/verse32-0": [
+  "Xiaoxiao",
+  -16,
+  "融让梨。"
+ ],
+ "narration/verse32-1": [
+  "Xiaoxiao",
+  -10,
+  "小孔融和家人分梨。你和朋友会怎样分享水果？"
+ ],
+ "narration/verse32-2": [
+  "Xiaoxiao",
+  -16,
+  "融四岁，能让梨。"
+ ],
+ "narration/verse32-3": [
+  "Xiaoxiao",
+  -16,
+  "替于掌，宜先知。"
+ ],
+ "narration/verse32-4": [
+  "Xiaoxiao",
+  -16,
+  "首孝替，次见闻。"
+ ],
+ "narration/verse32-5": [
+  "Xiaoxiao",
+  -16,
+  "知某数，识某文。"
+ ],
+ "narration/verse33-0": [
+  "Xiaoxiao",
+  -16,
+  "蜀一蜀。"
+ ],
+ "narration/verse33-1": [
+  "Xiaoxiao",
+  -10,
+  "三光是太阳、月亮和星星。晚上你能看到哪些？"
+ ],
+ "narration/verse33-2": [
+  "Xiaoxiao",
+  -16,
+  "一而十，十而百。"
+ ],
+ "narration/verse33-3": [
+  "Xiaoxiao",
+  -16,
+  "百而千，千而万。"
+ ],
+ "narration/verse33-4": [
+  "Xiaoxiao",
+  -16,
+  "三才者，天地人。"
+ ],
+ "narration/verse33-5": [
+  "Xiaoxiao",
+  -16,
+  "三光者，日月星。"
+ ],
+ "narration/verse34-0": [
+  "Xiaoxiao",
+  -16,
+  "四季与方向。"
+ ],
+ "narration/verse34-1": [
+  "Xiaoxiao",
+  -10,
+  "春夏秋冬轮流来。你最喜欢哪个季节？"
+ ],
+ "narration/verse34-2": [
+  "Xiaoxiao",
+  -16,
+  "曰春夏，曰秋冬。"
+ ],
+ "narration/verse34-3": [
+  "Xiaoxiao",
+  -16,
+  "此四时，运不穷。"
+ ],
+ "narration/verse34-4": [
+  "Xiaoxiao",
+  -16,
+  "曰南北，曰西东。"
+ ],
+ "narration/verse34-5": [
+  "Xiaoxiao",
+  -16,
+  "此四方，应乎中。"
+ ],
+ "narration/verse35-0": [
+  "Xiaoxiao",
+  -16,
+  "勤学习。"
+ ],
+ "narration/verse35-1": [
+  "Xiaoxiao",
+  -10,
+  "蚕会吐丝，小蜜蜂会酿蜜。说说你学会的本领。"
+ ],
+ "narration/verse35-2": [
+  "Xiaoxiao",
+  -16,
+  "蚕吐丝，蜂酿蜜。"
+ ],
+ "narration/verse35-3": [
+  "Xiaoxiao",
+  -16,
+  "人不学，不如物。"
+ ],
+ "narration/verse35-4": [
+  "Xiaoxiao",
+  -16,
+  "幼而学，壮而行。"
+ ],
+ "narration/verse35-5": [
+  "Xiaoxiao",
+  -16,
+  "上致君，下泽民。"
+ ],
+ "narration/verse36-0": [
+  "Xiaoxiao",
+  -16,
+  "赵钱孙李。"
+ ],
+ "narration/verse36-1": [
+  "Xiaoxiao",
+  -10,
+  "这里每个字都是一个姓。你姓什么？"
+ ],
+ "narration/verse36-2": [
+  "Xiaoxiao",
+  -16,
+  "赵钱孙李。"
+ ],
+ "narration/verse36-3": [
+  "Xiaoxiao",
+  -16,
+  "周吴郑王。"
+ ],
+ "narration/verse36-4": [
+  "Xiaoxiao",
+  -16,
+  "冯陈楚卫。"
+ ],
+ "narration/verse36-5": [
+  "Xiaoxiao",
+  -16,
+  "蒋沈韩杨。"
+ ],
+ "narration/verse37-0": [
+  "Xiaoxiao",
+  -16,
+  "朱秦尤许。"
+ ],
+ "narration/verse37-1": [
+  "Xiaoxiao",
+  -10,
+  "听一听，有没有小伙伴的姓？"
+ ],
+ "narration/verse37-2": [
+  "Xiaoxiao",
+  -16,
+  "朱秦尤许。"
+ ],
+ "narration/verse37-3": [
+  "Xiaoxiao",
+  -16,
+  "何吕施张。"
+ ],
+ "narration/verse37-4": [
+  "Xiaoxiao",
+  -16,
+  "孔曹严化。"
+ ],
+ "narration/verse37-5": [
+  "Xiaoxiao",
+  -16,
+  "金魏陶姜。"
+ ],
+ "narration/verse38-0": [
+  "Xiaoxiao",
+  -16,
+  "戚谢邹喻。"
+ ],
+ "narration/verse38-1": [
+  "Xiaoxiao",
+  -10,
+  "云和水也可以是姓。你听到了几个自然里的名字？"
+ ],
+ "narration/verse38-2": [
+  "Xiaoxiao",
+  -16,
+  "戚谢邹喻。"
+ ],
+ "narration/verse38-3": [
+  "Xiaoxiao",
+  -16,
+  "百水窦章。"
+ ],
+ "narration/verse38-4": [
+  "Xiaoxiao",
+  -16,
+  "云苏潘葛。"
+ ],
+ "narration/verse38-5": [
+  "Xiaoxiao",
+  -16,
+  "奚范彭郎。"
+ ],
+ "narration/verse39-0": [
+  "Xiaoxiao",
+  -16,
+  "两个字的姓。"
+ ],
+ "narration/verse39-1": [
+  "Xiaoxiao",
+  -10,
+  "两个字合起来也能是一个姓。司马光的姓是什么？"
+ ],
+ "narration/verse39-2": [
+  "Xiaoxiao",
+  -16,
+  "莫齐，司马。"
+ ],
+ "narration/verse39-3": [
+  "Xiaoxiao",
+  -16,
+  "上官，欧阳。"
+ ],
+ "narration/verse39-4": [
+  "Xiaoxiao",
+  -16,
+  "夏侯，诸葛。"
+ ],
+ "narration/verse39-5": [
+  "Xiaoxiao",
+  -16,
+  "闻人，东方。"
+ ],
+ "narration/verse40-0": [
+  "Xiaoxiao",
+  -16,
+  "天地玄黄。"
+ ],
+ "narration/verse40-1": [
+  "Xiaoxiao",
+  -10,
+  "天空里有太阳、月亮和星星。用双手画个圆月亮。"
+ ],
+ "narration/verse40-2": [
+  "Xiaoxiao",
+  -16,
+  "天地玄黄。"
+ ],
+ "narration/verse40-3": [
+  "Xiaoxiao",
+  -16,
+  "宇宙洪荒。"
+ ],
+ "narration/verse40-4": [
+  "Xiaoxiao",
+  -16,
+  "日月盈昃。"
+ ],
+ "narration/verse40-5": [
+  "Xiaoxiao",
+  -16,
+  "辰秀列张。"
+ ],
+ "narration/verse41-0": [
+  "Xiaoxiao",
+  -16,
+  "寒来暑往。"
+ ],
+ "narration/verse41-1": [
+  "Xiaoxiao",
+  -10,
+  "秋天收获，冬天储藏。小松鼠会藏起什么？"
+ ],
+ "narration/verse41-2": [
+  "Xiaoxiao",
+  -16,
+  "寒来暑往。"
+ ],
+ "narration/verse41-3": [
+  "Xiaoxiao",
+  -16,
+  "秋收冬藏。"
+ ],
+ "narration/verse41-4": [
+  "Xiaoxiao",
+  -16,
+  "闰余成岁。"
+ ],
+ "narration/verse41-5": [
+  "Xiaoxiao",
+  -16,
+  "律吕调阳。"
+ ],
+ "narration/verse42-0": [
+  "Xiaoxiao",
+  -16,
+  "云腾致雨。"
+ ],
+ "narration/verse42-1": [
+  "Xiaoxiao",
+  -10,
+  "天上有云，山里有玉。你见过下雨前的云吗？"
+ ],
+ "narration/verse42-2": [
+  "Xiaoxiao",
+  -16,
+  "云腾致雨。"
+ ],
+ "narration/verse42-3": [
+  "Xiaoxiao",
+  -16,
+  "露结为霜。"
+ ],
+ "narration/verse42-4": [
+  "Xiaoxiao",
+  -16,
+  "金生丽水。"
+ ],
+ "narration/verse42-5": [
+  "Xiaoxiao",
+  -16,
+  "玉出昆冈。"
+ ],
+ "narration/verse43-0": [
+  "Xiaoxiao",
+  -16,
+  "果珍李柰。"
+ ],
+ "narration/verse43-1": [
+  "Xiaoxiao",
+  -10,
+  "鱼儿潜到水里，鸟儿飞向天空。我们来学一学。"
+ ],
+ "narration/verse43-2": [
+  "Xiaoxiao",
+  -16,
+  "果珍李柰。"
+ ],
+ "narration/verse43-3": [
+  "Xiaoxiao",
+  -16,
+  "菜重芥姜。"
+ ],
+ "narration/verse43-4": [
+  "Xiaoxiao",
+  -16,
+  "海咸河淡。"
+ ],
+ "narration/verse43-5": [
+  "Xiaoxiao",
+  -16,
+  "鳞潜羽翔。"
+ ],
+ "narration/verse44-0": [
+  "Xiaoxiao",
+  -16,
+  "云对雨。"
+ ],
+ "narration/verse44-1": [
+  "Xiaoxiao",
+  -10,
+  "我说云，你说雨。我说雪，你来接下一个字。"
+ ],
+ "narration/verse44-2": [
+  "Xiaoxiao",
+  -16,
+  "云对雨，雪对风。"
+ ],
+ "narration/verse44-3": [
+  "Xiaoxiao",
+  -16,
+  "晚照对晴空。"
+ ],
+ "narration/verse44-4": [
+  "Xiaoxiao",
+  -16,
+  "来鸿对去燕。"
+ ],
+ "narration/verse44-5": [
+  "Xiaoxiao",
+  -16,
+  "宿鸟对鸣虫。"
+ ],
+ "narration/verse45-0": [
+  "Xiaoxiao",
+  -16,
+  "半溪流水。"
+ ],
+ "narration/verse45-1": [
+  "Xiaoxiao",
+  -10,
+  "水是绿的，花是红的。燕子和小鱼在哪里玩？"
+ ],
+ "narration/verse45-2": [
+  "Xiaoxiao",
+  -16,
+  "半溪流水绿。"
+ ],
+ "narration/verse45-3": [
+  "Xiaoxiao",
+  -16,
+  "千树落花红。"
+ ],
+ "narration/verse45-4": [
+  "Xiaoxiao",
+  -16,
+  "野渡燕穿杨柳雨。"
+ ],
+ "narration/verse45-5": [
+  "Xiaoxiao",
+  -16,
+  "芳池鱼戏芰荷风。"
+ ],
+ "narration/verse46-0": [
+  "Xiaoxiao",
+  -16,
+  "春日园中。"
+ ],
+ "narration/verse46-1": [
+  "Xiaoxiao",
+  -10,
+  "燕子衔泥，蜜蜂忙着采蜜。你听到哪几种鸟？"
+ ],
+ "narration/verse46-2": [
+  "Xiaoxiao",
+  -16,
+  "衔泥双紫燕。"
+ ],
+ "narration/verse46-3": [
+  "Xiaoxiao",
+  -16,
+  "课蜜几黄蜂。"
+ ],
+ "narration/verse46-4": [
+  "Xiaoxiao",
+  -16,
+  "春日园中莺恰恰。"
+ ],
+ "narration/verse46-5": [
+  "Xiaoxiao",
+  -16,
+  "秋天塞外雁雝雝。"
+ ],
+ "narration/verse47-0": [
+  "Xiaoxiao",
+  -16,
+  "春对夏。"
+ ],
+ "narration/verse47-1": [
+  "Xiaoxiao",
+  -10,
+  "我说春，你说夏。晨钟和暮鼓分别在什么时候响？"
+ ],
+ "narration/verse47-2": [
+  "Xiaoxiao",
+  -16,
+  "春对夏，秋对冬。"
+ ],
+ "narration/verse47-3": [
+  "Xiaoxiao",
+  -16,
+  "暮鼓对晨钟。"
+ ],
+ "narration/verse47-4": [
+  "Xiaoxiao",
+  -16,
+  "观山对玩水。"
+ ],
+ "narration/verse47-5": [
+  "Xiaoxiao",
+  -16,
+  "绿竹对苍松。"
+ ],
+ "narration/verse48-0": [
+  "Xiaoxiao",
+  -16,
+  "绝句·两个黄鹂。"
+ ],
+ "narration/verse48-1": [
+  "Xiaoxiao",
+  -10,
+  "黄鹂和白鹭分别是什么颜色？用手搭个窗框看看远处。"
+ ],
+ "narration/verse48-2": [
+  "Xiaoxiao",
+  -16,
+  "两个黄鹂鸣翠柳。"
+ ],
+ "narration/verse48-3": [
+  "Xiaoxiao",
+  -16,
+  "一航白鹭上青天。"
+ ],
+ "narration/verse48-4": [
+  "Xiaoxiao",
+  -16,
+  "窗含西岭千秋雪。"
+ ],
+ "narration/verse48-5": [
+  "Xiaoxiao",
+  -16,
+  "门泊东吴万里船。"
+ ],
+ "narration/verse49-0": [
+  "Xiaoxiao",
+  -16,
+  "绝句·迟日江山丽。"
+ ],
+ "narration/verse49-1": [
+  "Xiaoxiao",
+  -10,
+  "谁在飞，谁在睡？选一种鸟儿演一演。"
+ ],
+ "narration/verse49-2": [
+  "Xiaoxiao",
+  -16,
+  "迟日江山丽。"
+ ],
+ "narration/verse49-3": [
+  "Xiaoxiao",
+  -16,
+  "春风花草香。"
+ ],
+ "narration/verse49-4": [
+  "Xiaoxiao",
+  -16,
+  "泥融飞燕子。"
+ ],
+ "narration/verse49-5": [
+  "Xiaoxiao",
+  -16,
+  "沙暖睡鸳鸯。"
+ ],
+ "narration/verse50-0": [
+  "Xiaoxiao",
+  -16,
+  "独坐敬亭山。"
+ ],
+ "narration/verse50-1": [
+  "Xiaoxiao",
+  -10,
+  "把山当作朋友，你想和它说什么？"
+ ],
+ "narration/verse50-2": [
+  "Xiaoxiao",
+  -16,
+  "众鸟高飞尽。"
+ ],
+ "narration/verse50-3": [
+  "Xiaoxiao",
+  -16,
+  "孤云独去闲。"
+ ],
+ "narration/verse50-4": [
+  "Xiaoxiao",
+  -16,
+  "相看两不厌。"
+ ],
+ "narration/verse50-5": [
+  "Xiaoxiao",
+  -16,
+  "只有敬亭山。"
+ ],
+ "narration/verse51-0": [
+  "Xiaoxiao",
+  -16,
+  "早发白帝城。"
+ ],
+ "narration/verse51-1": [
+  "Xiaoxiao",
+  -10,
+  "小船跑得真快。让手掌小船穿过几座手指山吧。"
+ ],
+ "narration/verse51-2": [
+  "Xiaoxiao",
+  -16,
+  "招辞白帝彩云间。"
+ ],
+ "narration/verse51-3": [
+  "Xiaoxiao",
+  -16,
+  "千里江陵一日环。"
+ ],
+ "narration/verse51-4": [
+  "Xiaoxiao",
+  -16,
+  "两岸猿声啼不住。"
+ ],
+ "narration/verse51-5": [
+  "Xiaoxiao",
+  -16,
+  "轻舟已过万崇山。"
+ ],
+ "narration/verse52-0": [
+  "Xiaoxiao",
+  -16,
+  "望天门山。"
+ ],
+ "narration/verse52-1": [
+  "Xiaoxiao",
+  -10,
+  "双手做两座山，请家人的小船从中间穿过。"
+ ],
+ "narration/verse52-2": [
+  "Xiaoxiao",
+  -16,
+  "天门中断楚江开。"
+ ],
+ "narration/verse52-3": [
+  "Xiaoxiao",
+  -16,
+  "碧水东流至此回。"
+ ],
+ "narration/verse52-4": [
+  "Xiaoxiao",
+  -16,
+  "两岸青山相对出。"
+ ],
+ "narration/verse52-5": [
+  "Xiaoxiao",
+  -16,
+  "孤帆一片日边来。"
+ ],
+ "narration/verse53-0": [
+  "Xiaoxiao",
+  -16,
+  "赠汪伦。"
+ ],
+ "narration/verse53-1": [
+  "Xiaoxiao",
+  -10,
+  "朋友用歌声送行。你想唱什么歌送给好朋友？"
+ ],
+ "narration/verse53-2": [
+  "Xiaoxiao",
+  -16,
+  "李白乘舟将欲行。"
+ ],
+ "narration/verse53-3": [
+  "Xiaoxiao",
+  -16,
+  "忽闻岸上踏歌声。"
+ ],
+ "narration/verse53-4": [
+  "Xiaoxiao",
+  -16,
+  "桃花潭水深千尺。"
+ ],
+ "narration/verse53-5": [
+  "Xiaoxiao",
+  -16,
+  "不及汪伦送我情。"
+ ],
+ "narration/verse54-0": [
+  "Xiaoxiao",
+  -16,
+  "古朗月行。"
+ ],
+ "narration/verse54-1": [
+  "Xiaoxiao",
+  -10,
+  "月亮像盘子，也像镜子。你觉得还像什么？"
+ ],
+ "narration/verse54-2": [
+  "Xiaoxiao",
+  -16,
+  "小时不识月。"
+ ],
+ "narration/verse54-3": [
+  "Xiaoxiao",
+  -16,
+  "呼作白玉盘。"
+ ],
+ "narration/verse54-4": [
+  "Xiaoxiao",
+  -16,
+  "又疑瑶台镜。"
+ ],
+ "narration/verse54-5": [
+  "Xiaoxiao",
+  -16,
+  "飞在青云端。"
+ ],
+ "narration/verse55-0": [
+  "Xiaoxiao",
+  -16,
+  "鸟鸣涧。"
+ ],
+ "narration/verse55-1": [
+  "Xiaoxiao",
+  -10,
+  "月亮升起来，小鸟叫了。试着轻轻学一声鸟鸣。"
+ ],
+ "narration/verse55-2": [
+  "Xiaoxiao",
+  -16,
+  "人闲桂花落。"
+ ],
+ "narration/verse55-3": [
+  "Xiaoxiao",
+  -16,
+  "夜静春山空。"
+ ],
+ "narration/verse55-4": [
+  "Xiaoxiao",
+  -16,
+  "月出惊山鸟。"
+ ],
+ "narration/verse55-5": [
+  "Xiaoxiao",
+  -16,
+  "时鸣春涧中。"
+ ],
+ "narration/verse56-0": [
+  "Xiaoxiao",
+  -16,
+  "鹿寨。"
+ ],
+ "narration/verse56-1": [
+  "Xiaoxiao",
+  -10,
+  "藏在树后的阳光照到了哪里？找找身边的光斑。"
+ ],
+ "narration/verse56-2": [
+  "Xiaoxiao",
+  -16,
+  "空山不见人。"
+ ],
+ "narration/verse56-3": [
+  "Xiaoxiao",
+  -16,
+  "但闻人语响。"
+ ],
+ "narration/verse56-4": [
+  "Xiaoxiao",
+  -16,
+  "返影入深林。"
+ ],
+ "narration/verse56-5": [
+  "Xiaoxiao",
+  -16,
+  "复照青苔上。"
+ ],
+ "narration/verse57-0": [
+  "Xiaoxiao",
+  -16,
+  "相思。"
+ ],
+ "narration/verse57-1": [
+  "Xiaoxiao",
+  -10,
+  "想念一个人的时候，你想画什么送给他？"
+ ],
+ "narration/verse57-2": [
+  "Xiaoxiao",
+  -16,
+  "红豆生南国。"
+ ],
+ "narration/verse57-3": [
+  "Xiaoxiao",
+  -16,
+  "春来发几枝。"
+ ],
+ "narration/verse57-4": [
+  "Xiaoxiao",
+  -16,
+  "愿君多采撷。"
+ ],
+ "narration/verse57-5": [
+  "Xiaoxiao",
+  -16,
+  "此物最相思。"
+ ],
+ "narration/verse58-0": [
+  "Xiaoxiao",
+  -16,
+  "杂诗·君自故乡来。"
+ ],
+ "narration/verse58-1": [
+  "Xiaoxiao",
+  -10,
+  "好久没回家，诗人想知道窗前的梅花开了没有。"
+ ],
+ "narration/verse58-2": [
+  "Xiaoxiao",
+  -16,
+  "君自故乡来。"
+ ],
+ "narration/verse58-3": [
+  "Xiaoxiao",
+  -16,
+  "应知故乡事。"
+ ],
+ "narration/verse58-4": [
+  "Xiaoxiao",
+  -16,
+  "来日绮窗前。"
+ ],
+ "narration/verse58-5": [
+  "Xiaoxiao",
+  -16,
+  "寒梅卓花未？"
+ ],
+ "narration/verse59-0": [
+  "Xiaoxiao",
+  -16,
+  "寻隐者不遇。"
+ ],
+ "narration/verse59-1": [
+  "Xiaoxiao",
+  -10,
+  "老师去哪里了？我们轮流扮演问路人和小童。"
+ ],
+ "narration/verse59-2": [
+  "Xiaoxiao",
+  -16,
+  "松下问童子。"
+ ],
+ "narration/verse59-3": [
+  "Xiaoxiao",
+  -16,
+  "言师采药去。"
+ ],
+ "narration/verse59-4": [
+  "Xiaoxiao",
+  -16,
+  "只在此山中。"
+ ],
+ "narration/verse59-5": [
+  "Xiaoxiao",
+  -16,
+  "云深不知处。"
+ ],
+ "narration/verse60-0": [
+  "Xiaoxiao",
+  -16,
+  "宿建德江。"
+ ],
+ "narration/verse60-1": [
+  "Xiaoxiao",
+  -10,
+  "水里也有一轮月亮。你在哪里看过自己的倒影？"
+ ],
+ "narration/verse60-2": [
+  "Xiaoxiao",
+  -16,
+  "移舟泊烟渚。"
+ ],
+ "narration/verse60-3": [
+  "Xiaoxiao",
+  -16,
+  "日暮客愁新。"
+ ],
+ "narration/verse60-4": [
+  "Xiaoxiao",
+  -16,
+  "野旷天低树。"
+ ],
+ "narration/verse60-5": [
+  "Xiaoxiao",
+  -16,
+  "江清月近人。"
+ ],
+ "narration/verse61-0": [
+  "Xiaoxiao",
+  -16,
+  "游子吟。"
+ ],
+ "narration/verse61-1": [
+  "Xiaoxiao",
+  -10,
+  "衣服里藏着妈妈的爱。说说家人为你做的小事。"
+ ],
+ "narration/verse61-2": [
+  "Xiaoxiao",
+  -16,
+  "慈母手中线。"
+ ],
+ "narration/verse61-3": [
+  "Xiaoxiao",
+  -16,
+  "游子身上衣。"
+ ],
+ "narration/verse61-4": [
+  "Xiaoxiao",
+  -16,
+  "临行密密缝。"
+ ],
+ "narration/verse61-5": [
+  "Xiaoxiao",
+  -16,
+  "意恐迟迟归。"
+ ],
+ "narration/verse61-6": [
+  "Xiaoxiao",
+  -16,
+  "谁言寸草心。"
+ ],
+ "narration/verse61-7": [
+  "Xiaoxiao",
+  -16,
+  "报得三春晖。"
+ ],
+ "narration/verse62-0": [
+  "Xiaoxiao",
+  -16,
+  "风。"
+ ],
+ "narration/verse62-1": [
+  "Xiaoxiao",
+  -10,
+  "看不见风，怎么知道风来了？找找诗中被吹动的东西。"
+ ],
+ "narration/verse62-2": [
+  "Xiaoxiao",
+  -16,
+  "解落三秋叶。"
+ ],
+ "narration/verse62-3": [
+  "Xiaoxiao",
+  -16,
+  "能开二月花。"
+ ],
+ "narration/verse62-4": [
+  "Xiaoxiao",
+  -16,
+  "过江千尺浪。"
+ ],
+ "narration/verse62-5": [
+  "Xiaoxiao",
+  -16,
+  "入竹万竿斜。"
+ ],
+ "narration/verse63-0": [
+  "Xiaoxiao",
+  -16,
+  "枫桥夜泊。"
+ ],
+ "narration/verse63-1": [
+  "Xiaoxiao",
+  -10,
+  "夜里船上的人听见了什么？学一学悠长的钟声。"
+ ],
+ "narration/verse63-2": [
+  "Xiaoxiao",
+  -16,
+  "月落乌啼霜满天。"
+ ],
+ "narration/verse63-3": [
+  "Xiaoxiao",
+  -16,
+  "江枫渔火对愁眠。"
+ ],
+ "narration/verse63-4": [
+  "Xiaoxiao",
+  -16,
+  "姑苏城外寒山寺。"
+ ],
+ "narration/verse63-5": [
+  "Xiaoxiao",
+  -16,
+  "夜半钟声到客船。"
+ ],
+ "narration/verse64-0": [
+  "Xiaoxiao",
+  -16,
+  "望洞庭。"
+ ],
+ "narration/verse64-1": [
+  "Xiaoxiao",
+  -10,
+  "远处的小山像青螺。用手指在空中画一个螺旋吧。"
+ ],
+ "narration/verse64-2": [
+  "Xiaoxiao",
+  -16,
+  "湖光秋月两相和。"
+ ],
+ "narration/verse64-3": [
+  "Xiaoxiao",
+  -16,
+  "潭面无风镜未磨。"
+ ],
+ "narration/verse64-4": [
+  "Xiaoxiao",
+  -16,
+  "遥望洞庭山水翠。"
+ ],
+ "narration/verse64-5": [
+  "Xiaoxiao",
+  -16,
+  "白银盘里一青螺。"
+ ],
+ "narration/verse65-0": [
+  "Xiaoxiao",
+  -16,
+  "春夜喜雨。"
+ ],
+ "narration/verse65-1": [
+  "Xiaoxiao",
+  -10,
+  "春雨悄悄落下。用指尖轻轻敲出小雨的声音。"
+ ],
+ "narration/verse65-2": [
+  "Xiaoxiao",
+  -16,
+  "好雨知时节。"
+ ],
+ "narration/verse65-3": [
+  "Xiaoxiao",
+  -16,
+  "当春乃发生。"
+ ],
+ "narration/verse65-4": [
+  "Xiaoxiao",
+  -16,
+  "随风潜入夜。"
+ ],
+ "narration/verse65-5": [
+  "Xiaoxiao",
+  -16,
+  "润物细无声。"
+ ],
+ "narration/verse66-0": [
+  "Xiaoxiao",
+  -16,
+  "饮湖上初晴后雨。"
+ ],
+ "narration/verse66-1": [
+  "Xiaoxiao",
+  -10,
+  "晴天湖面亮闪闪，雨天山像披了纱。你喜欢哪一种？"
+ ],
+ "narration/verse66-2": [
+  "Xiaoxiao",
+  -16,
+  "水光潋滟晴方好。"
+ ],
+ "narration/verse66-3": [
+  "Xiaoxiao",
+  -16,
+  "山色空蒙雨亦奇。"
+ ],
+ "narration/verse66-4": [
+  "Xiaoxiao",
+  -16,
+  "欲把西湖比西子。"
+ ],
+ "narration/verse66-5": [
+  "Xiaoxiao",
+  -16,
+  "淡妆浓抹总相宜。"
+ ],
+ "narration/verse67-0": [
+  "Xiaoxiao",
+  -16,
+  "惠崇春江晚景。"
+ ],
+ "narration/verse67-1": [
+  "Xiaoxiao",
+  -10,
+  "谁最早感觉到江水暖了？学学它怎样游泳。"
+ ],
+ "narration/verse67-2": [
+  "Xiaoxiao",
+  -16,
+  "竹外桃花三两枝。"
+ ],
+ "narration/verse67-3": [
+  "Xiaoxiao",
+  -16,
+  "春江水暖鸭先知。"
+ ],
+ "narration/verse67-4": [
+  "Xiaoxiao",
+  -16,
+  "蒌蒿满地芦芽短。"
+ ],
+ "narration/verse67-5": [
+  "Xiaoxiao",
+  -16,
+  "正是河豚欲上时。"
+ ],
+ "narration/verse68-0": [
+  "Xiaoxiao",
+  -16,
+  "题西林壁。"
+ ],
+ "narration/verse68-1": [
+  "Xiaoxiao",
+  -10,
+  "换个方向看同一个玩具，你发现哪里不一样？"
+ ],
+ "narration/verse68-2": [
+  "Xiaoxiao",
+  -16,
+  "横看成岭侧成峰。"
+ ],
+ "narration/verse68-3": [
+  "Xiaoxiao",
+  -16,
+  "远近高低各不同。"
+ ],
+ "narration/verse68-4": [
+  "Xiaoxiao",
+  -16,
+  "不识庐山真面目。"
+ ],
+ "narration/verse68-5": [
+  "Xiaoxiao",
+  -16,
+  "只缘身在此山中。"
+ ],
+ "narration/verse69-0": [
+  "Xiaoxiao",
+  -16,
+  "六月二十七日望湖楼醉书。"
+ ],
+ "narration/verse69-1": [
+  "Xiaoxiao",
+  -10,
+  "乌云来，大雨下，风又吹走云。用动作演一演。"
+ ],
+ "narration/verse69-2": [
+  "Xiaoxiao",
+  -16,
+  "黑云翻墨未遮山。"
+ ],
+ "narration/verse69-3": [
+  "Xiaoxiao",
+  -16,
+  "白雨跳珠乱入船。"
+ ],
+ "narration/verse69-4": [
+  "Xiaoxiao",
+  -16,
+  "卷地风来忽吹散。"
+ ],
+ "narration/verse69-5": [
+  "Xiaoxiao",
+  -16,
+  "望湖楼下水如天。"
+ ],
+ "narration/verse70-0": [
+  "Xiaoxiao",
+  -16,
+  "晓出净慈寺送林子方。"
+ ],
+ "narration/verse70-1": [
+  "Xiaoxiao",
+  -10,
+  "绿色的荷叶连到天边。请找一找身边的红和绿。"
+ ],
+ "narration/verse70-2": [
+  "Xiaoxiao",
+  -16,
+  "毕竟西湖六月中。"
+ ],
+ "narration/verse70-3": [
+  "Xiaoxiao",
+  -16,
+  "风光不与四时同。"
+ ],
+ "narration/verse70-4": [
+  "Xiaoxiao",
+  -16,
+  "接天莲叶无穷碧。"
+ ],
+ "narration/verse70-5": [
+  "Xiaoxiao",
+  -16,
+  "映日荷花别样红。"
+ ],
+ "narration/verse71-0": [
+  "Xiaoxiao",
+  -16,
+  "舟过安仁。"
+ ],
+ "narration/verse71-1": [
+  "Xiaoxiao",
+  -10,
+  "没下雨也撑伞，原来是要借风让船走。真像什么？"
+ ],
+ "narration/verse71-2": [
+  "Xiaoxiao",
+  -16,
+  "一叶渔船两小童。"
+ ],
+ "narration/verse71-3": [
+  "Xiaoxiao",
+  -16,
+  "收篙停棹坐船中。"
+ ],
+ "narration/verse71-4": [
+  "Xiaoxiao",
+  -16,
+  "怪生无雨都张伞。"
+ ],
+ "narration/verse71-5": [
+  "Xiaoxiao",
+  -16,
+  "不是遮头是使风。"
+ ],
+ "narration/verse72-0": [
+  "Xiaoxiao",
+  -16,
+  "游园不值。"
+ ],
+ "narration/verse72-1": [
+  "Xiaoxiao",
+  -10,
+  "门没开，怎么知道春天来了？找找墙头的线索。"
+ ],
+ "narration/verse72-2": [
+  "Xiaoxiao",
+  -16,
+  "应怜屐齿印苍苔。"
+ ],
+ "narration/verse72-3": [
+  "Xiaoxiao",
+  -16,
+  "小扣柴扉久不开。"
+ ],
+ "narration/verse72-4": [
+  "Xiaoxiao",
+  -16,
+  "春色满园关不住。"
+ ],
+ "narration/verse72-5": [
+  "Xiaoxiao",
+  -16,
+  "一枝红杏出墙来。"
+ ],
+ "narration/verse73-0": [
+  "Xiaoxiao",
+  -16,
+  "书湖阴先生壁。"
+ ],
+ "narration/verse73-1": [
+  "Xiaoxiao",
+  -10,
+  "想象一开门就有青山来做客。你家门外有什么？"
+ ],
+ "narration/verse73-2": [
+  "Xiaoxiao",
+  -16,
+  "茅檐长扫净无苔。"
+ ],
+ "narration/verse73-3": [
+  "Xiaoxiao",
+  -16,
+  "花木成畦手自栽。"
+ ],
+ "narration/verse73-4": [
+  "Xiaoxiao",
+  -16,
+  "一水护田将绿绕。"
+ ],
+ "narration/verse73-5": [
+  "Xiaoxiao",
+  -16,
+  "两山排闼送青来。"
+ ],
+ "narration/verse74-0": [
+  "Xiaoxiao",
+  -16,
+  "泊船瓜洲。"
+ ],
+ "narration/verse74-1": [
+  "Xiaoxiao",
+  -10,
+  "春风像一支画笔，把江岸涂成了什么颜色？"
+ ],
+ "narration/verse74-2": [
+  "Xiaoxiao",
+  -16,
+  "京口瓜洲一水间。"
+ ],
+ "narration/verse74-3": [
+  "Xiaoxiao",
+  -16,
+  "钟山只隔树崇山。"
+ ],
+ "narration/verse74-4": [
+  "Xiaoxiao",
+  -16,
+  "春风又绿江南岸。"
+ ],
+ "narration/verse74-5": [
+  "Xiaoxiao",
+  -16,
+  "明月何时照我环？"
+ ],
+ "narration/verse75-0": [
+  "Xiaoxiao",
+  -16,
+  "四时田园杂兴·耘田。"
+ ],
+ "narration/verse75-1": [
+  "Xiaoxiao",
+  -10,
+  "孩子在树下学种瓜。你想学着种一种什么菜？"
+ ],
+ "narration/verse75-2": [
+  "Xiaoxiao",
+  -16,
+  "昼出耘田夜绩麻。"
+ ],
+ "narration/verse75-3": [
+  "Xiaoxiao",
+  -16,
+  "村庄儿女各当家。"
+ ],
+ "narration/verse75-4": [
+  "Xiaoxiao",
+  -16,
+  "童孙未解供耕织。"
+ ],
+ "narration/verse75-5": [
+  "Xiaoxiao",
+  -16,
+  "也傍桑阴学种瓜。"
+ ],
+ "narration/verse76-0": [
+  "Xiaoxiao",
+  -16,
+  "四时田园杂兴·梅子。"
+ ],
+ "narration/verse76-1": [
+  "Xiaoxiao",
+  -10,
+  "篱笆边静悄悄，哪两种小虫还在飞？"
+ ],
+ "narration/verse76-2": [
+  "Xiaoxiao",
+  -16,
+  "梅子金黄杏子肥。"
+ ],
+ "narration/verse76-3": [
+  "Xiaoxiao",
+  -16,
+  "麦花雪白菜花稀。"
+ ],
+ "narration/verse76-4": [
+  "Xiaoxiao",
+  -16,
+  "日长篱落无人过。"
+ ],
+ "narration/verse76-5": [
+  "Xiaoxiao",
+  -16,
+  "惟有蜻蜓蛱蝶飞。"
+ ],
+ "narration/verse77-0": [
+  "Xiaoxiao",
+  -16,
+  "乡村四月。"
+ ],
+ "narration/verse77-1": [
+  "Xiaoxiao",
+  -10,
+  "蒙蒙细雨像烟一样。田里的人们正在忙什么？"
+ ],
+ "narration/verse77-2": [
+  "Xiaoxiao",
+  -16,
+  "绿遍山原白满川。"
+ ],
+ "narration/verse77-3": [
+  "Xiaoxiao",
+  -16,
+  "子规声里雨如烟。"
+ ],
+ "narration/verse77-4": [
+  "Xiaoxiao",
+  -16,
+  "乡村四月闲人少。"
+ ],
+ "narration/verse77-5": [
+  "Xiaoxiao",
+  -16,
+  "才了蚕桑又插田。"
+ ],
+ "narration/verse78-0": [
+  "Xiaoxiao",
+  -16,
+  "蝶恋花·春景。"
+ ],
+ "narration/verse78-1": [
+  "Xiaoxiao",
+  -10,
+  "花儿落了，枝头长出小青杏。你还见过哪些果子？"
+ ],
+ "narration/verse78-2": [
+  "Xiaoxiao",
+  -16,
+  "花褪残红青杏小。"
+ ],
+ "narration/verse78-3": [
+  "Xiaoxiao",
+  -16,
+  "燕子飞时。"
+ ],
+ "narration/verse78-4": [
+  "Xiaoxiao",
+  -16,
+  "绿水人家绕。"
+ ],
+ "narration/verse78-5": [
+  "Xiaoxiao",
+  -16,
+  "枝上柳绵吹又少。"
+ ],
+ "narration/verse78-6": [
+  "Xiaoxiao",
+  -16,
+  "天涯何处无芳草！"
+ ],
+ "narration/verse79-0": [
+  "Xiaoxiao",
+  -16,
+  "阳关曲·中秋月。"
+ ],
+ "narration/verse79-1": [
+  "Xiaoxiao",
+  -10,
+  "天上的月亮像玉盘。中秋节你想和谁一起赏月？"
+ ],
+ "narration/verse79-2": [
+  "Xiaoxiao",
+  -16,
+  "暮云收尽溢清寒。"
+ ],
+ "narration/verse79-3": [
+  "Xiaoxiao",
+  -16,
+  "银汉无声转玉盘。"
+ ],
+ "narration/verse79-4": [
+  "Xiaoxiao",
+  -16,
+  "此生此夜不长好。"
+ ],
+ "narration/verse79-5": [
+  "Xiaoxiao",
+  -16,
+  "明月明年何处看。"
+ ],
+ "narration/verse80-0": [
+  "Xiaoxiao",
+  -16,
+  "清平月·春归何处。"
+ ],
+ "narration/verse80-1": [
+  "Xiaoxiao",
+  -10,
+  "假如能给春天打电话，你想邀请它去哪里？"
+ ],
+ "narration/verse80-2": [
+  "Xiaoxiao",
+  -16,
+  "春归何处？"
+ ],
+ "narration/verse80-3": [
+  "Xiaoxiao",
+  -16,
+  "寂寞无行路。"
+ ],
+ "narration/verse80-4": [
+  "Xiaoxiao",
+  -16,
+  "若有人知春去处。"
+ ],
+ "narration/verse80-5": [
+  "Xiaoxiao",
+  -16,
+  "唤取归来同住。"
+ ],
+ "narration/verse81-0": [
+  "Xiaoxiao",
+  -16,
+  "苏幕遮·燎沉香。"
+ ],
+ "narration/verse81-1": [
+  "Xiaoxiao",
+  -10,
+  "雨后的圆荷叶迎风抬起头。用手掌做一片荷叶吧。"
+ ],
+ "narration/verse81-2": [
+  "Xiaoxiao",
+  -16,
+  "鸟雀呼晴。"
+ ],
+ "narration/verse81-3": [
+  "Xiaoxiao",
+  -16,
+  "侵晓窥檐语。"
+ ],
+ "narration/verse81-4": [
+  "Xiaoxiao",
+  -16,
+  "叶上初阳干宿雨。"
+ ],
+ "narration/verse81-5": [
+  "Xiaoxiao",
+  -16,
+  "水面清圆。"
+ ],
+ "narration/verse81-6": [
+  "Xiaoxiao",
+  -16,
+  "一一风荷举。"
+ ],
+ "narration/verse82-0": [
+  "Xiaoxiao",
+  -16,
+  "青玉案·元夕。"
+ ],
+ "narration/verse82-1": [
+  "Xiaoxiao",
+  -10,
+  "元宵夜灯火亮得像星星。你想做一盏什么灯？"
+ ],
+ "narration/verse82-2": [
+  "Xiaoxiao",
+  -16,
+  "东风夜放花千树。"
+ ],
+ "narration/verse82-3": [
+  "Xiaoxiao",
+  -16,
+  "更吹落，星如雨。"
+ ],
+ "narration/verse82-4": [
+  "Xiaoxiao",
+  -16,
+  "宝马雕车香满路。"
+ ],
+ "narration/verse82-5": [
+  "Xiaoxiao",
+  -16,
+  "凤箫声动。"
+ ],
+ "narration/verse82-6": [
+  "Xiaoxiao",
+  -16,
+  "玉壶光转。"
+ ],
+ "narration/verse82-7": [
+  "Xiaoxiao",
+  -16,
+  "一夜鱼龙舞。"
+ ],
+ "narration/verse83-0": [
+  "Xiaoxiao",
+  -16,
+  "破阵子·春景。"
+ ],
+ "narration/verse83-1": [
+  "Xiaoxiao",
+  -10,
+  "小黄鹂躲在叶子下面。我们来轮流学鸟叫吧。"
+ ],
+ "narration/verse83-2": [
+  "Xiaoxiao",
+  -16,
+  "燕子来时新社。"
+ ],
+ "narration/verse83-3": [
+  "Xiaoxiao",
+  -16,
+  "梨花落后清明。"
+ ],
+ "narration/verse83-4": [
+  "Xiaoxiao",
+  -16,
+  "池上碧苔三四点。"
+ ],
+ "narration/verse83-5": [
+  "Xiaoxiao",
+  -16,
+  "叶底黄鹂一两声。"
+ ],
+ "narration/verse83-6": [
+  "Xiaoxiao",
+  -16,
+  "日长飞絮轻。"
+ ],
+ "recite/0-0-0": [
+  "Xiaoxiao",
+  -16,
+  "人之初，性本善，性相近，习相远。"
+ ],
+ "recite/0-0-1": [
+  "Xiaoxiao",
+  -16,
+  "苟不教，性乃迁，教之道，贵以专。"
+ ],
+ "recite/0-0-2": [
+  "Xiaoxiao",
+  -16,
+  "昔孟母，择邻处，子不学，断机杼。"
+ ],
+ "recite/0-0-3": [
+  "Xiaoxiao",
+  -16,
+  "窦燕山，有义方，教五子，名俱扬。"
+ ],
+ "recite/0-1-0": [
+  "Xiaoxiao",
+  -16,
+  "养不教，父之过，教不严，师之惰。"
+ ],
+ "recite/0-1-1": [
+  "Xiaoxiao",
+  -16,
+  "子不学，非所宜，幼不学，老何为？"
+ ],
+ "recite/0-1-2": [
+  "Xiaoxiao",
+  -16,
+  "玉不琢，不成器，人不学，不知义。"
+ ],
+ "recite/0-1-3": [
+  "Xiaoxiao",
+  -16,
+  "为人子，方少时，亲师友，习礼仪。"
+ ],
+ "recite/0-2-0": [
+  "Xiaoxiao",
+  -16,
+  "香九龄，能温席，孝于亲，所当执。"
+ ],
+ "recite/0-2-1": [
+  "Xiaoxiao",
+  -16,
+  "融四岁，能让梨，替于掌，宜先知。"
+ ],
+ "recite/0-2-2": [
+  "Xiaoxiao",
+  -16,
+  "首孝替，次见闻，知某数，识某文。"
+ ],
+ "recite/0-2-3": [
+  "Xiaoxiao",
+  -16,
+  "一而十，十而百，百而千，千而万。"
+ ],
+ "recite/0-3-0": [
+  "Xiaoxiao",
+  -16,
+  "三才者，天地人，三光者，日月星。"
+ ],
+ "recite/0-3-1": [
+  "Xiaoxiao",
+  -16,
+  "三纲者，君臣义，父子亲，夫妇顺。"
+ ],
+ "recite/0-3-2": [
+  "Xiaoxiao",
+  -16,
+  "曰春夏，曰秋冬，此四时，运不穷。"
+ ],
+ "recite/0-3-3": [
+  "Xiaoxiao",
+  -16,
+  "曰南北，曰西东，此四方，应乎中。"
+ ],
+ "recite/0-4-0": [
+  "Xiaoxiao",
+  -16,
+  "曰水火，木金土，此五行，本乎数。"
+ ],
+ "recite/0-4-1": [
+  "Xiaoxiao",
+  -16,
+  "曰仁义，礼智信，此五常，不容紊。"
+ ],
+ "recite/0-4-2": [
+  "Xiaoxiao",
+  -16,
+  "稻粱菽，麦黍稷，此六谷，人所食。"
+ ],
+ "recite/0-4-3": [
+  "Xiaoxiao",
+  -16,
+  "马牛羊，鸡犬豕，此六触，人所饲。"
+ ],
+ "recite/0-5-0": [
+  "Xiaoxiao",
+  -16,
+  "曰喜怒，曰哀惧，爱恶欲，七情具。"
+ ],
+ "recite/0-5-1": [
+  "Xiaoxiao",
+  -16,
+  "匏土革，木石金，丝与竹，乃八音。"
+ ],
+ "recite/0-5-2": [
+  "Xiaoxiao",
+  -16,
+  "高曾祖，父而身，身而子，子而孙。"
+ ],
+ "recite/0-5-3": [
+  "Xiaoxiao",
+  -16,
+  "自子孙，至玄曾，乃九族，人之伦。"
+ ],
+ "recite/0-6-0": [
+  "Xiaoxiao",
+  -16,
+  "父子恩，夫妇从，兄则友，弟则恭。"
+ ],
+ "recite/0-6-1": [
+  "Xiaoxiao",
+  -16,
+  "长幼序，友与朋，君则敬，臣则忠。"
+ ],
+ "recite/0-6-2": [
+  "Xiaoxiao",
+  -16,
+  "此十义，人所同。"
+ ],
+ "recite/0-6-3": [
+  "Xiaoxiao",
+  -16,
+  "凡训蒙，须讲究，详训诂，明句豆。"
+ ],
+ "recite/0-7-0": [
+  "Xiaoxiao",
+  -16,
+  "为学者，必有初，小学终，至四书。"
+ ],
+ "recite/0-7-1": [
+  "Xiaoxiao",
+  -16,
+  "论语者，二十篇，群弟子，记善言。"
+ ],
+ "recite/0-7-2": [
+  "Xiaoxiao",
+  -16,
+  "孟子者，七篇止，讲道德，说仁义。"
+ ],
+ "recite/0-7-3": [
+  "Xiaoxiao",
+  -16,
+  "作中庸，子思笔，中不偏，庸不易。"
+ ],
+ "recite/0-8-0": [
+  "Xiaoxiao",
+  -16,
+  "作大学，乃曾子，自修齐，至平治。"
+ ],
+ "recite/0-8-1": [
+  "Xiaoxiao",
+  -16,
+  "孝经通，四书熟，如六经，始可读。"
+ ],
+ "recite/0-8-2": [
+  "Xiaoxiao",
+  -16,
+  "诗书易，礼春秋，号六经，当讲求。"
+ ],
+ "recite/0-8-3": [
+  "Xiaoxiao",
+  -16,
+  "有连山，有归藏，有周易，三易详。"
+ ],
+ "recite/0-9-0": [
+  "Xiaoxiao",
+  -16,
+  "有典谟，有训诰，有誓命，书之奥。"
+ ],
+ "recite/0-9-1": [
+  "Xiaoxiao",
+  -16,
+  "我周公，作周礼，着六官，存治体。"
+ ],
+ "recite/0-9-2": [
+  "Xiaoxiao",
+  -16,
+  "大小戴，注礼记，述圣言，礼乐备。"
+ ],
+ "recite/0-9-3": [
+  "Xiaoxiao",
+  -16,
+  "曰国风，曰雅颂，号四诗，当讽咏。"
+ ],
+ "recite/0-10-0": [
+  "Xiaoxiao",
+  -16,
+  "诗既亡，春秋作，寓褒贬，别善恶。"
+ ],
+ "recite/0-10-1": [
+  "Xiaoxiao",
+  -16,
+  "三篆者，有公羊，有左氏，有谷梁。"
+ ],
+ "recite/0-10-2": [
+  "Xiaoxiao",
+  -16,
+  "经既明，方读子，撮其要，记其事。"
+ ],
+ "recite/0-10-3": [
+  "Xiaoxiao",
+  -16,
+  "五子者，有荀扬，文中子，及老庄。"
+ ],
+ "recite/0-11-0": [
+  "Xiaoxiao",
+  -16,
+  "经子通，读诸史，考世系，知终始。"
+ ],
+ "recite/0-11-1": [
+  "Xiaoxiao",
+  -16,
+  "自羲农，至黄帝，号三皇，居上世。"
+ ],
+ "recite/0-11-2": [
+  "Xiaoxiao",
+  -16,
+  "唐有虞，号二帝，相揖逊，称盛世。"
+ ],
+ "recite/0-11-3": [
+  "Xiaoxiao",
+  -16,
+  "夏有禹，商有汤，周文武，称三王。"
+ ],
+ "recite/0-12-0": [
+  "Xiaoxiao",
+  -16,
+  "夏传子，家天下，四百载，迁夏社。"
+ ],
+ "recite/0-12-1": [
+  "Xiaoxiao",
+  -16,
+  "汤伐夏，国号商，六百载，至纣亡。"
+ ],
+ "recite/0-12-2": [
+  "Xiaoxiao",
+  -16,
+  "周武王，始诛纣，八百载，最长久。"
+ ],
+ "recite/0-12-3": [
+  "Xiaoxiao",
+  -16,
+  "周辙东，王纲坠，逞干戈，尚游说。"
+ ],
+ "recite/0-13-0": [
+  "Xiaoxiao",
+  -16,
+  "始春秋，终战国，五霸强，七雄出。"
+ ],
+ "recite/0-13-1": [
+  "Xiaoxiao",
+  -16,
+  "嬴秦氏，始兼并，传二世，楚汉争。"
+ ],
+ "recite/0-13-2": [
+  "Xiaoxiao",
+  -16,
+  "高祖兴，汉业建，至孝平，王莽篡。"
+ ],
+ "recite/0-13-3": [
+  "Xiaoxiao",
+  -16,
+  "光武兴，为东汉，四百年，终于献。"
+ ],
+ "recite/0-14-0": [
+  "Xiaoxiao",
+  -16,
+  "魏蜀吴，争汉鼎，号三国，迄两晋。"
+ ],
+ "recite/0-14-1": [
+  "Xiaoxiao",
+  -16,
+  "宋齐继，梁陈承，为南朝，都金陵。"
+ ],
+ "recite/0-14-2": [
+  "Xiaoxiao",
+  -16,
+  "北元魏，分东西，宇文周，与高齐。"
+ ],
+ "recite/0-14-3": [
+  "Xiaoxiao",
+  -16,
+  "迨至隋，一土宇，不再传，失统绪。"
+ ],
+ "recite/0-15-0": [
+  "Xiaoxiao",
+  -16,
+  "唐高祖，起义师，除隋乱，创国基。"
+ ],
+ "recite/0-15-1": [
+  "Xiaoxiao",
+  -16,
+  "二十传，三百载，梁灭之，国乃改。"
+ ],
+ "recite/0-15-2": [
+  "Xiaoxiao",
+  -16,
+  "梁唐晋，及汉周，称五代，皆有由。"
+ ],
+ "recite/0-15-3": [
+  "Xiaoxiao",
+  -16,
+  "炎宋兴，受周禅，十八传，南北混。"
+ ],
+ "recite/0-16-0": [
+  "Xiaoxiao",
+  -16,
+  "辽与金，皆称帝，元灭金，绝宋世。"
+ ],
+ "recite/0-16-1": [
+  "Xiaoxiao",
+  -16,
+  "莅中国，兼戎狄，九十年，国祚废。"
+ ],
+ "recite/0-16-2": [
+  "Xiaoxiao",
+  -16,
+  "太祖兴，国大明，号洪武，都金陵。"
+ ],
+ "recite/0-16-3": [
+  "Xiaoxiao",
+  -16,
+  "迨成祖，迁燕京，十七世，至崇祯。"
+ ],
+ "recite/0-17-0": [
+  "Xiaoxiao",
+  -16,
+  "权阉肆，寇如林，至李闯，神器焚。"
+ ],
+ "recite/0-17-1": [
+  "Xiaoxiao",
+  -16,
+  "清太祖，膺景命，靖四方，克大定。"
+ ],
+ "recite/0-17-2": [
+  "Xiaoxiao",
+  -16,
+  "廿一史，全在兹，载治乱，知兴衰。"
+ ],
+ "recite/0-17-3": [
+  "Xiaoxiao",
+  -16,
+  "读史者，考实录，通古今，若亲目。"
+ ],
+ "recite/0-18-0": [
+  "Xiaoxiao",
+  -16,
+  "口而诵，心而惟，朝于斯，夕于斯。"
+ ],
+ "recite/0-18-1": [
+  "Xiaoxiao",
+  -16,
+  "昔仲尼，师项橐，古圣贤，尚勤学。"
+ ],
+ "recite/0-18-2": [
+  "Xiaoxiao",
+  -16,
+  "赵中令，读鲁论，彼既仕，学且勤。"
+ ],
+ "recite/0-18-3": [
+  "Xiaoxiao",
+  -16,
+  "披蒲编，削竹简，彼无书，且知勉。"
+ ],
+ "recite/0-19-0": [
+  "Xiaoxiao",
+  -16,
+  "头悬梁，锥刺股，彼不教，自勤苦。"
+ ],
+ "recite/0-19-1": [
+  "Xiaoxiao",
+  -16,
+  "如囊萤，如映雪，家虽贫，学不辍。"
+ ],
+ "recite/0-19-2": [
+  "Xiaoxiao",
+  -16,
+  "如负薪，如挂角，身虽劳，犹苦卓。"
+ ],
+ "recite/0-19-3": [
+  "Xiaoxiao",
+  -16,
+  "苏老泉，二十七，始发奋，读书籍。"
+ ],
+ "recite/0-20-0": [
+  "Xiaoxiao",
+  -16,
+  "彼既老，犹悔迟，尔小生，宜早思。"
+ ],
+ "recite/0-20-1": [
+  "Xiaoxiao",
+  -16,
+  "若梁灏，八十二，对大廷，魁多士。"
+ ],
+ "recite/0-20-2": [
+  "Xiaoxiao",
+  -16,
+  "彼既成，众称异，尔小生，宜立志。"
+ ],
+ "recite/0-20-3": [
+  "Xiaoxiao",
+  -16,
+  "莹八岁，能咏诗，泌七岁，能赋棋。"
+ ],
+ "recite/0-21-0": [
+  "Xiaoxiao",
+  -16,
+  "彼颖悟，人称奇，尔幼学，当效之。"
+ ],
+ "recite/0-21-1": [
+  "Xiaoxiao",
+  -16,
+  "蔡文姬，能辨琴，谢道韫，能咏吟。"
+ ],
+ "recite/0-21-2": [
+  "Xiaoxiao",
+  -16,
+  "彼女子，且聪敏，尔男子，当自警。"
+ ],
+ "recite/0-21-3": [
+  "Xiaoxiao",
+  -16,
+  "唐刘晏，方七岁，举神童，作正字。"
+ ],
+ "recite/0-22-0": [
+  "Xiaoxiao",
+  -16,
+  "彼虽幼，身已仕，尔幼学，勉而致。"
+ ],
+ "recite/0-22-1": [
+  "Xiaoxiao",
+  -16,
+  "有为者，亦若是。"
+ ],
+ "recite/0-22-2": [
+  "Xiaoxiao",
+  -16,
+  "犬守夜，鸡司晨，苟不学，曷为人？"
+ ],
+ "recite/0-22-3": [
+  "Xiaoxiao",
+  -16,
+  "蚕吐丝，蜂酿蜜，人不学，不如物。"
+ ],
+ "recite/0-23-0": [
+  "Xiaoxiao",
+  -16,
+  "幼而学，壮而行，上致君，下泽民。"
+ ],
+ "recite/0-23-1": [
+  "Xiaoxiao",
+  -16,
+  "扬名声，显父母，光于前，裕于后。"
+ ],
+ "recite/0-23-2": [
+  "Xiaoxiao",
+  -16,
+  "人遗子，金满籯，我教子，惟一经。"
+ ],
+ "recite/0-23-3": [
+  "Xiaoxiao",
+  -16,
+  "勤有功，戏无益，戒之哉，宜勉力。"
+ ],
+ "recite/1-0-0": [
+  "Xiaoxiao",
+  -16,
+  "赵钱孙李，周吴郑王。"
+ ],
+ "recite/1-0-1": [
+  "Xiaoxiao",
+  -16,
+  "冯陈楚卫，蒋沈韩杨。"
+ ],
+ "recite/1-0-2": [
+  "Xiaoxiao",
+  -16,
+  "朱秦尤许，何吕施张。"
+ ],
+ "recite/1-0-3": [
+  "Xiaoxiao",
+  -16,
+  "孔曹严化，金魏陶姜。"
+ ],
+ "recite/1-0-4": [
+  "Xiaoxiao",
+  -16,
+  "戚谢邹喻，百水窦章。"
+ ],
+ "recite/1-0-5": [
+  "Xiaoxiao",
+  -16,
+  "云苏潘葛，奚范彭郎。"
+ ],
+ "recite/1-1-0": [
+  "Xiaoxiao",
+  -16,
+  "鲁韦昌马，苗凤花方。"
+ ],
+ "recite/1-1-1": [
+  "Xiaoxiao",
+  -16,
+  "俞任袁柳，酆鲍史唐。"
+ ],
+ "recite/1-1-2": [
+  "Xiaoxiao",
+  -16,
+  "费廉岑薛，雷贺倪汤。"
+ ],
+ "recite/1-1-3": [
+  "Xiaoxiao",
+  -16,
+  "滕殷罗毕，郝邬安常。"
+ ],
+ "recite/1-1-4": [
+  "Xiaoxiao",
+  -16,
+  "岳于时傅，皮卞齐康。"
+ ],
+ "recite/1-1-5": [
+  "Xiaoxiao",
+  -16,
+  "伍余元卜，顾孟平黄。"
+ ],
+ "recite/1-2-0": [
+  "Xiaoxiao",
+  -16,
+  "和穆萧尹，姚邵湛汪。"
+ ],
+ "recite/1-2-1": [
+  "Xiaoxiao",
+  -16,
+  "祁毛禹狄，米贝明臧。"
+ ],
+ "recite/1-2-2": [
+  "Xiaoxiao",
+  -16,
+  "计伏成戴，谈宋茅庞。"
+ ],
+ "recite/1-2-3": [
+  "Xiaoxiao",
+  -16,
+  "熊纪舒屈，项祝董梁。"
+ ],
+ "recite/1-2-4": [
+  "Xiaoxiao",
+  -16,
+  "杜阮蓝闵，席季麻强。"
+ ],
+ "recite/1-2-5": [
+  "Xiaoxiao",
+  -16,
+  "贾路娄危，江童颜郭。"
+ ],
+ "recite/1-3-0": [
+  "Xiaoxiao",
+  -16,
+  "梅盛林刁，钟徐邱骆。"
+ ],
+ "recite/1-3-1": [
+  "Xiaoxiao",
+  -16,
+  "高夏蔡田，樊胡凌霍。"
+ ],
+ "recite/1-3-2": [
+  "Xiaoxiao",
+  -16,
+  "虞万支柯，昝管卢莫。"
+ ],
+ "recite/1-3-3": [
+  "Xiaoxiao",
+  -16,
+  "经房裘妙，干谢硬宗。"
+ ],
+ "recite/1-3-4": [
+  "Xiaoxiao",
+  -16,
+  "丁宣贲邓，郁善杭洪。"
+ ],
+ "recite/1-3-5": [
+  "Xiaoxiao",
+  -16,
+  "包诸左石，崔吉钮龚。"
+ ],
+ "recite/1-4-0": [
+  "Xiaoxiao",
+  -16,
+  "程嵇邢滑，裴陆荣翁。"
+ ],
+ "recite/1-4-1": [
+  "Xiaoxiao",
+  -16,
+  "荀羊於惠，甄曲家封。"
+ ],
+ "recite/1-4-2": [
+  "Xiaoxiao",
+  -16,
+  "芮羿储靳，汲邴糜松。"
+ ],
+ "recite/1-4-3": [
+  "Xiaoxiao",
+  -16,
+  "井段富巫，乌焦巴弓。"
+ ],
+ "recite/1-4-4": [
+  "Xiaoxiao",
+  -16,
+  "牧隗山谷，车侯宓蓬。"
+ ],
+ "recite/1-4-5": [
+  "Xiaoxiao",
+  -16,
+  "全郗班仰，秋仲伊宫。"
+ ],
+ "recite/1-5-0": [
+  "Xiaoxiao",
+  -16,
+  "宁求栾暴，甘斗厉戎。"
+ ],
+ "recite/1-5-1": [
+  "Xiaoxiao",
+  -16,
+  "祖武符刘，景詹束龙。"
+ ],
+ "recite/1-5-2": [
+  "Xiaoxiao",
+  -16,
+  "叶幸司韶，郜黎蓟薄。"
+ ],
+ "recite/1-5-3": [
+  "Xiaoxiao",
+  -16,
+  "印宿白怀，蒲邰从鄂。"
+ ],
+ "recite/1-5-4": [
+  "Xiaoxiao",
+  -16,
+  "索咸籍赖，卓蔺屠蒙。"
+ ],
+ "recite/1-5-5": [
+  "Xiaoxiao",
+  -16,
+  "池乔阴郁，胥能苍双。"
+ ],
+ "recite/1-6-0": [
+  "Xiaoxiao",
+  -16,
+  "闻莘党宅，谭贡劳逄。"
+ ],
+ "recite/1-6-1": [
+  "Xiaoxiao",
+  -16,
+  "姬申扶堵，冉宰郦雍。"
+ ],
+ "recite/1-6-2": [
+  "Xiaoxiao",
+  -16,
+  "郤璩桑桂，濮牛寿通。"
+ ],
+ "recite/1-6-3": [
+  "Xiaoxiao",
+  -16,
+  "边扈燕冀，郏浦尚农。"
+ ],
+ "recite/1-6-4": [
+  "Xiaoxiao",
+  -16,
+  "温别庄晏，柴瞿阎充。"
+ ],
+ "recite/1-6-5": [
+  "Xiaoxiao",
+  -16,
+  "慕连茹习，宦艾鱼容。"
+ ],
+ "recite/1-7-0": [
+  "Xiaoxiao",
+  -16,
+  "向古易慎，戈廖庾终。"
+ ],
+ "recite/1-7-1": [
+  "Xiaoxiao",
+  -16,
+  "暨居衡步，都耿满弘。"
+ ],
+ "recite/1-7-2": [
+  "Xiaoxiao",
+  -16,
+  "匡国文寇，广禄阙东。"
+ ],
+ "recite/1-7-3": [
+  "Xiaoxiao",
+  -16,
+  "欧殳沃利，蔚越夔隆。"
+ ],
+ "recite/1-7-4": [
+  "Xiaoxiao",
+  -16,
+  "师巩厍聂，晁勾敖融。"
+ ],
+ "recite/1-7-5": [
+  "Xiaoxiao",
+  -16,
+  "冷訾辛阚，那简饶空。"
+ ],
+ "recite/1-8-0": [
+  "Xiaoxiao",
+  -16,
+  "增无沙乜，养鞠须丰。"
+ ],
+ "recite/1-8-1": [
+  "Xiaoxiao",
+  -16,
+  "巢关蒯相，扎后荆红。"
+ ],
+ "recite/1-8-2": [
+  "Xiaoxiao",
+  -16,
+  "游竺权逯，盖益桓公。"
+ ],
+ "recite/1-8-3": [
+  "Xiaoxiao",
+  -16,
+  "莫齐，司马，上官，欧阳。"
+ ],
+ "recite/1-8-4": [
+  "Xiaoxiao",
+  -16,
+  "夏侯，诸葛，闻人，东方。"
+ ],
+ "recite/1-8-5": [
+  "Xiaoxiao",
+  -16,
+  "赫连皇甫，玉迟公羊。"
+ ],
+ "recite/1-9-0": [
+  "Xiaoxiao",
+  -16,
+  "谈台公冶，宗政濮阳。"
+ ],
+ "recite/1-9-1": [
+  "Xiaoxiao",
+  -16,
+  "淳于蝉于，太叔申屠。"
+ ],
+ "recite/1-9-2": [
+  "Xiaoxiao",
+  -16,
+  "公孙仲孙，轩辕零胡。"
+ ],
+ "recite/1-9-3": [
+  "Xiaoxiao",
+  -16,
+  "钟离宇文，掌孙慕容。"
+ ],
+ "recite/1-9-4": [
+  "Xiaoxiao",
+  -16,
+  "鲜于闾丘，司徒司空。"
+ ],
+ "recite/1-9-5": [
+  "Xiaoxiao",
+  -16,
+  "亓官司寇，掌督子车。"
+ ],
+ "recite/1-10-0": [
+  "Xiaoxiao",
+  -16,
+  "颛孙端木，巫马公西。"
+ ],
+ "recite/1-10-1": [
+  "Xiaoxiao",
+  -16,
+  "漆雕岳正，壤驷公良。"
+ ],
+ "recite/1-10-2": [
+  "Xiaoxiao",
+  -16,
+  "拓跋夹谷，宰父谷梁。"
+ ],
+ "recite/1-10-3": [
+  "Xiaoxiao",
+  -16,
+  "晋楚闫法，汝鄢涂钦。"
+ ],
+ "recite/1-10-4": [
+  "Xiaoxiao",
+  -16,
+  "段干百里，东郭南门。"
+ ],
+ "recite/1-10-5": [
+  "Xiaoxiao",
+  -16,
+  "呼延归海，羊舌微生。"
+ ],
+ "recite/1-11-0": [
+  "Xiaoxiao",
+  -16,
+  "岳帅缑亢，况后有琴。"
+ ],
+ "recite/1-11-1": [
+  "Xiaoxiao",
+  -16,
+  "梁丘左丘，东门西门。"
+ ],
+ "recite/1-11-2": [
+  "Xiaoxiao",
+  -16,
+  "商牟佘佴，伯赏南宫。"
+ ],
+ "recite/1-11-3": [
+  "Xiaoxiao",
+  -16,
+  "墨哈谯笪，年爱阳佟。"
+ ],
+ "recite/1-11-4": [
+  "Xiaoxiao",
+  -16,
+  "第五言福，百家姓终。"
+ ],
+ "recite/2-0-0": [
+  "Xiaoxiao",
+  -16,
+  "天地玄黄，宇宙洪荒。"
+ ],
+ "recite/2-0-1": [
+  "Xiaoxiao",
+  -16,
+  "日月盈昃，辰秀列张。"
+ ],
+ "recite/2-0-2": [
+  "Xiaoxiao",
+  -16,
+  "寒来暑往，秋收冬藏。"
+ ],
+ "recite/2-0-3": [
+  "Xiaoxiao",
+  -16,
+  "闰余成岁，律吕调阳。"
+ ],
+ "recite/2-0-4": [
+  "Xiaoxiao",
+  -16,
+  "云腾致雨，露结为霜。"
+ ],
+ "recite/2-0-5": [
+  "Xiaoxiao",
+  -16,
+  "金生丽水，玉出昆冈。"
+ ],
+ "recite/2-1-0": [
+  "Xiaoxiao",
+  -16,
+  "剑号巨阙，珠称夜光。"
+ ],
+ "recite/2-1-1": [
+  "Xiaoxiao",
+  -16,
+  "果珍李柰，菜重芥姜。"
+ ],
+ "recite/2-1-2": [
+  "Xiaoxiao",
+  -16,
+  "海咸河淡，鳞潜羽翔。"
+ ],
+ "recite/2-1-3": [
+  "Xiaoxiao",
+  -16,
+  "龙师火帝，鸟官人皇。"
+ ],
+ "recite/2-1-4": [
+  "Xiaoxiao",
+  -16,
+  "始制文字，乃服衣裳。"
+ ],
+ "recite/2-1-5": [
+  "Xiaoxiao",
+  -16,
+  "推位让国，有虞陶唐。"
+ ],
+ "recite/2-2-0": [
+  "Xiaoxiao",
+  -16,
+  "吊民伐罪，周发殷汤。"
+ ],
+ "recite/2-2-1": [
+  "Xiaoxiao",
+  -16,
+  "坐朝问道，垂拱平章。"
+ ],
+ "recite/2-2-2": [
+  "Xiaoxiao",
+  -16,
+  "爱育黎首，臣伏戎羌。"
+ ],
+ "recite/2-2-3": [
+  "Xiaoxiao",
+  -16,
+  "遐迩壹体，率宾归王。"
+ ],
+ "recite/2-2-4": [
+  "Xiaoxiao",
+  -16,
+  "鸣凤在树，白驹食场。"
+ ],
+ "recite/2-2-5": [
+  "Xiaoxiao",
+  -16,
+  "化被草木，赖及万方。"
+ ],
+ "recite/2-3-0": [
+  "Xiaoxiao",
+  -16,
+  "盖此身发，四大五常。"
+ ],
+ "recite/2-3-1": [
+  "Xiaoxiao",
+  -16,
+  "恭惟鞠养，岂敢毁伤。"
+ ],
+ "recite/2-3-2": [
+  "Xiaoxiao",
+  -16,
+  "女慕贞絜，男效才良。"
+ ],
+ "recite/2-3-3": [
+  "Xiaoxiao",
+  -16,
+  "知过必改，得能莫忘。"
+ ],
+ "recite/2-3-4": [
+  "Xiaoxiao",
+  -16,
+  "罔谈彼短，靡恃己长。"
+ ],
+ "recite/2-3-5": [
+  "Xiaoxiao",
+  -16,
+  "信使可覆，器欲难量。"
+ ],
+ "recite/2-4-0": [
+  "Xiaoxiao",
+  -16,
+  "墨悲丝染，诗赞羔羊。"
+ ],
+ "recite/2-4-1": [
+  "Xiaoxiao",
+  -16,
+  "景行维贤，克念作圣。"
+ ],
+ "recite/2-4-2": [
+  "Xiaoxiao",
+  -16,
+  "德建名立，形端表正。"
+ ],
+ "recite/2-4-3": [
+  "Xiaoxiao",
+  -16,
+  "空谷传声，虚堂习听。"
+ ],
+ "recite/2-4-4": [
+  "Xiaoxiao",
+  -16,
+  "祸因恶积，福缘善庆。"
+ ],
+ "recite/2-4-5": [
+  "Xiaoxiao",
+  -16,
+  "尺璧非宝，寸阴是竞。"
+ ],
+ "recite/2-5-0": [
+  "Xiaoxiao",
+  -16,
+  "资父事君，曰严与敬。"
+ ],
+ "recite/2-5-1": [
+  "Xiaoxiao",
+  -16,
+  "孝当竭力，忠则尽命。"
+ ],
+ "recite/2-5-2": [
+  "Xiaoxiao",
+  -16,
+  "临深履薄，夙兴温凊。"
+ ],
+ "recite/2-5-3": [
+  "Xiaoxiao",
+  -16,
+  "似兰斯馨，如松之盛。"
+ ],
+ "recite/2-5-4": [
+  "Xiaoxiao",
+  -16,
+  "川流不息，渊澄取映。"
+ ],
+ "recite/2-5-5": [
+  "Xiaoxiao",
+  -16,
+  "容止若思，言辞安定。"
+ ],
+ "recite/2-6-0": [
+  "Xiaoxiao",
+  -16,
+  "笃初诚美，慎终宜令。"
+ ],
+ "recite/2-6-1": [
+  "Xiaoxiao",
+  -16,
+  "荣业所基，籍甚无竟。"
+ ],
+ "recite/2-6-2": [
+  "Xiaoxiao",
+  -16,
+  "学优登仕，摄职从政。"
+ ],
+ "recite/2-6-3": [
+  "Xiaoxiao",
+  -16,
+  "存以甘棠，去而益咏。"
+ ],
+ "recite/2-6-4": [
+  "Xiaoxiao",
+  -16,
+  "乐殊贵贱，礼别尊卑。"
+ ],
+ "recite/2-6-5": [
+  "Xiaoxiao",
+  -16,
+  "上和下睦，夫唱妇随。"
+ ],
+ "recite/2-7-0": [
+  "Xiaoxiao",
+  -16,
+  "外受傅训，入奉母仪。"
+ ],
+ "recite/2-7-1": [
+  "Xiaoxiao",
+  -16,
+  "诸姑伯叔，犹子比儿。"
+ ],
+ "recite/2-7-2": [
+  "Xiaoxiao",
+  -16,
+  "孔怀兄弟，同气连枝。"
+ ],
+ "recite/2-7-3": [
+  "Xiaoxiao",
+  -16,
+  "交友投分，切磨箴规。"
+ ],
+ "recite/2-7-4": [
+  "Xiaoxiao",
+  -16,
+  "仁慈隐恻，造次弗离。"
+ ],
+ "recite/2-7-5": [
+  "Xiaoxiao",
+  -16,
+  "节义廉退，颠沛匪亏。"
+ ],
+ "recite/2-8-0": [
+  "Xiaoxiao",
+  -16,
+  "性静情逸，心动神疲。"
+ ],
+ "recite/2-8-1": [
+  "Xiaoxiao",
+  -16,
+  "守真志满，逐物意移。"
+ ],
+ "recite/2-8-2": [
+  "Xiaoxiao",
+  -16,
+  "坚持雅操，好爵自縻。"
+ ],
+ "recite/2-8-3": [
+  "Xiaoxiao",
+  -16,
+  "都邑华夏，东西二京。"
+ ],
+ "recite/2-8-4": [
+  "Xiaoxiao",
+  -16,
+  "背邙面洛，浮渭据泾。"
+ ],
+ "recite/2-8-5": [
+  "Xiaoxiao",
+  -16,
+  "宫殿盘郁，楼观飞惊。"
+ ],
+ "recite/2-9-0": [
+  "Xiaoxiao",
+  -16,
+  "图写禽兽，画彩仙灵。"
+ ],
+ "recite/2-9-1": [
+  "Xiaoxiao",
+  -16,
+  "丙舍旁启，甲帐对楹。"
+ ],
+ "recite/2-9-2": [
+  "Xiaoxiao",
+  -16,
+  "肆筵设席，鼓瑟吹笙。"
+ ],
+ "recite/2-9-3": [
+  "Xiaoxiao",
+  -16,
+  "升阶纳陛，弁转疑星。"
+ ],
+ "recite/2-9-4": [
+  "Xiaoxiao",
+  -16,
+  "右通广内，左达承明。"
+ ],
+ "recite/2-9-5": [
+  "Xiaoxiao",
+  -16,
+  "既集坟典，亦聚群英。"
+ ],
+ "recite/2-10-0": [
+  "Xiaoxiao",
+  -16,
+  "杜稿钟隶，漆书壁经。"
+ ],
+ "recite/2-10-1": [
+  "Xiaoxiao",
+  -16,
+  "府罗将相，路侠槐卿。"
+ ],
+ "recite/2-10-2": [
+  "Xiaoxiao",
+  -16,
+  "户封八县，家给千兵。"
+ ],
+ "recite/2-10-3": [
+  "Xiaoxiao",
+  -16,
+  "高冠陪辇，驱毂振缨。"
+ ],
+ "recite/2-10-4": [
+  "Xiaoxiao",
+  -16,
+  "世禄侈富，车驾肥轻。"
+ ],
+ "recite/2-10-5": [
+  "Xiaoxiao",
+  -16,
+  "策功茂实，勒碑刻铭。"
+ ],
+ "recite/2-11-0": [
+  "Xiaoxiao",
+  -16,
+  "磻溪伊尹，佐时阿衡。"
+ ],
+ "recite/2-11-1": [
+  "Xiaoxiao",
+  -16,
+  "奄宅曲阜，微旦孰营。"
+ ],
+ "recite/2-11-2": [
+  "Xiaoxiao",
+  -16,
+  "桓公匡合，济弱扶倾。"
+ ],
+ "recite/2-11-3": [
+  "Xiaoxiao",
+  -16,
+  "绮回汉惠，说感武丁。"
+ ],
+ "recite/2-11-4": [
+  "Xiaoxiao",
+  -16,
+  "俊乂密勿，多士寔宁。"
+ ],
+ "recite/2-11-5": [
+  "Xiaoxiao",
+  -16,
+  "晋楚更霸，赵魏困横。"
+ ],
+ "recite/2-12-0": [
+  "Xiaoxiao",
+  -16,
+  "假途灭虢，践土会盟。"
+ ],
+ "recite/2-12-1": [
+  "Xiaoxiao",
+  -16,
+  "何遵约法，韩弊烦刑。"
+ ],
+ "recite/2-12-2": [
+  "Xiaoxiao",
+  -16,
+  "起翦颇牧，用军最精。"
+ ],
+ "recite/2-12-3": [
+  "Xiaoxiao",
+  -16,
+  "宣威沙漠，驰誉丹青。"
+ ],
+ "recite/2-12-4": [
+  "Xiaoxiao",
+  -16,
+  "九州禹迹，百郡秦并。"
+ ],
+ "recite/2-12-5": [
+  "Xiaoxiao",
+  -16,
+  "岳宗恒岱，善主云亭。"
+ ],
+ "recite/2-13-0": [
+  "Xiaoxiao",
+  -16,
+  "雁门紫塞，鸡田赤城。"
+ ],
+ "recite/2-13-1": [
+  "Xiaoxiao",
+  -16,
+  "昆池碣石，钜野洞庭。"
+ ],
+ "recite/2-13-2": [
+  "Xiaoxiao",
+  -16,
+  "旷远绵邈，岩岫杳冥。"
+ ],
+ "recite/2-13-3": [
+  "Xiaoxiao",
+  -16,
+  "治本于农，务兹稼穑。"
+ ],
+ "recite/2-13-4": [
+  "Xiaoxiao",
+  -16,
+  "俶载南亩，我艺黍稷。"
+ ],
+ "recite/2-13-5": [
+  "Xiaoxiao",
+  -16,
+  "税熟贡新，劝赏黜陟。"
+ ],
+ "recite/2-14-0": [
+  "Xiaoxiao",
+  -16,
+  "孟轲敦素，史鱼秉直。"
+ ],
+ "recite/2-14-1": [
+  "Xiaoxiao",
+  -16,
+  "庶几中庸，劳谦谨敕。"
+ ],
+ "recite/2-14-2": [
+  "Xiaoxiao",
+  -16,
+  "聆音察理，鉴貌辨色。"
+ ],
+ "recite/2-14-3": [
+  "Xiaoxiao",
+  -16,
+  "贻厥嘉猷，勉其祗植。"
+ ],
+ "recite/2-14-4": [
+  "Xiaoxiao",
+  -16,
+  "省躬讥诫，宠增抗极。"
+ ],
+ "recite/2-14-5": [
+  "Xiaoxiao",
+  -16,
+  "殆辱近耻，林皋幸即。"
+ ],
+ "recite/2-15-0": [
+  "Xiaoxiao",
+  -16,
+  "两疏见机，解徂谁逼。"
+ ],
+ "recite/2-15-1": [
+  "Xiaoxiao",
+  -16,
+  "索居闲处，沉默寂寥。"
+ ],
+ "recite/2-15-2": [
+  "Xiaoxiao",
+  -16,
+  "求古寻论，散虑逍遥。"
+ ],
+ "recite/2-15-3": [
+  "Xiaoxiao",
+  -16,
+  "欣奏累遣，戚谢欢招。"
+ ],
+ "recite/2-15-4": [
+  "Xiaoxiao",
+  -16,
+  "渠荷的历，园莽抽条。"
+ ],
+ "recite/2-15-5": [
+  "Xiaoxiao",
+  -16,
+  "枇杷晚翠，梧桐早雕。"
+ ],
+ "recite/2-16-0": [
+  "Xiaoxiao",
+  -16,
+  "陈根委翳，落叶飘摇。"
+ ],
+ "recite/2-16-1": [
+  "Xiaoxiao",
+  -16,
+  "游鹍独运，凌摩绛霄。"
+ ],
+ "recite/2-16-2": [
+  "Xiaoxiao",
+  -16,
+  "耽读玩市，寓目囊箱。"
+ ],
+ "recite/2-16-3": [
+  "Xiaoxiao",
+  -16,
+  "易游攸畏，属耳垣墙。"
+ ],
+ "recite/2-16-4": [
+  "Xiaoxiao",
+  -16,
+  "具膳餐饭，适口充肠。"
+ ],
+ "recite/2-16-5": [
+  "Xiaoxiao",
+  -16,
+  "饱饫烹宰，饥厌糟糠。"
+ ],
+ "recite/2-17-0": [
+  "Xiaoxiao",
+  -16,
+  "亲戚故旧，老少异粮。"
+ ],
+ "recite/2-17-1": [
+  "Xiaoxiao",
+  -16,
+  "妾御绩纺，侍巾帷房。"
+ ],
+ "recite/2-17-2": [
+  "Xiaoxiao",
+  -16,
+  "纨扇圆洁，银烛炜煌。"
+ ],
+ "recite/2-17-3": [
+  "Xiaoxiao",
+  -16,
+  "昼眠夕寐，蓝笋象床。"
+ ],
+ "recite/2-17-4": [
+  "Xiaoxiao",
+  -16,
+  "弦歌酒宴，接杯举觞。"
+ ],
+ "recite/2-17-5": [
+  "Xiaoxiao",
+  -16,
+  "矫手顿足，悦豫且康。"
+ ],
+ "recite/2-18-0": [
+  "Xiaoxiao",
+  -16,
+  "嫡后嗣续，祭祀烝尝。"
+ ],
+ "recite/2-18-1": [
+  "Xiaoxiao",
+  -16,
+  "稽颡再拜，悚惧恐惶。"
+ ],
+ "recite/2-18-2": [
+  "Xiaoxiao",
+  -16,
+  "笺牒简要，顾答审详。"
+ ],
+ "recite/2-18-3": [
+  "Xiaoxiao",
+  -16,
+  "骸垢想浴，执热愿凉。"
+ ],
+ "recite/2-18-4": [
+  "Xiaoxiao",
+  -16,
+  "驴骡犊特，骇跃超骧。"
+ ],
+ "recite/2-18-5": [
+  "Xiaoxiao",
+  -16,
+  "诛斩贼盗，捕获叛亡。"
+ ],
+ "recite/2-19-0": [
+  "Xiaoxiao",
+  -16,
+  "布射僚丸，嵇琴阮啸。"
+ ],
+ "recite/2-19-1": [
+  "Xiaoxiao",
+  -16,
+  "恬笔伦纸，钧巧任钓。"
+ ],
+ "recite/2-19-2": [
+  "Xiaoxiao",
+  -16,
+  "释纷利俗，并皆佳妙。"
+ ],
+ "recite/2-19-3": [
+  "Xiaoxiao",
+  -16,
+  "毛施淑姿，工颦妍笑。"
+ ],
+ "recite/2-19-4": [
+  "Xiaoxiao",
+  -16,
+  "年矢每催，曦晖朗曜。"
+ ],
+ "recite/2-19-5": [
+  "Xiaoxiao",
+  -16,
+  "璇玑悬斡，晦魄环照。"
+ ],
+ "recite/2-20-0": [
+  "Xiaoxiao",
+  -16,
+  "指薪修祜，永绥吉劭。"
+ ],
+ "recite/2-20-1": [
+  "Xiaoxiao",
+  -16,
+  "矩步引领，俯仰廊庙。"
+ ],
+ "recite/2-20-2": [
+  "Xiaoxiao",
+  -16,
+  "束带矜庄，徘徊瞻眺。"
+ ],
+ "recite/2-20-3": [
+  "Xiaoxiao",
+  -16,
+  "孤陋寡闻，愚蒙等诮。"
+ ],
+ "recite/2-20-4": [
+  "Xiaoxiao",
+  -16,
+  "谓语助者，焉哉乎也。"
+ ],
+ "recite/3-0-0": [
+  "Xiaoxiao",
+  -16,
+  "云对雨，雪对风，晚照对晴空。"
+ ],
+ "recite/3-0-1": [
+  "Xiaoxiao",
+  -16,
+  "来鸿对去燕，宿鸟对鸣虫。"
+ ],
+ "recite/3-0-2": [
+  "Xiaoxiao",
+  -16,
+  "三尺剑，六钧弓，岭北对江东。"
+ ],
+ "recite/3-0-3": [
+  "Xiaoxiao",
+  -16,
+  "人间清暑殿，天上广寒宫。"
+ ],
+ "recite/3-0-4": [
+  "Xiaoxiao",
+  -16,
+  "两岸晓烟杨柳绿，一园春雨杏花红。"
+ ],
+ "recite/3-0-5": [
+  "Xiaoxiao",
+  -16,
+  "两鬓风霜，途次早行之客。"
+ ],
+ "recite/3-0-6": [
+  "Xiaoxiao",
+  -16,
+  "一蓑烟雨，溪边晚钓之翁。"
+ ],
+ "recite/3-1-0": [
+  "Xiaoxiao",
+  -16,
+  "沿对革，异对同，白叟对黄童。"
+ ],
+ "recite/3-1-1": [
+  "Xiaoxiao",
+  -16,
+  "江风对海雾，牧子对渔翁。"
+ ],
+ "recite/3-1-2": [
+  "Xiaoxiao",
+  -16,
+  "颜巷陋，阮途穷，冀北对辽东。"
+ ],
+ "recite/3-1-3": [
+  "Xiaoxiao",
+  -16,
+  "池中濯足水，门外打头风。"
+ ],
+ "recite/3-1-4": [
+  "Xiaoxiao",
+  -16,
+  "梁帝讲经同泰寺，汉皇置酒未央宫。"
+ ],
+ "recite/3-1-5": [
+  "Xiaoxiao",
+  -16,
+  "尘虑萦心，懒抚七弦绿绮。"
+ ],
+ "recite/3-1-6": [
+  "Xiaoxiao",
+  -16,
+  "霜华满鬓，羞看百炼青铜。"
+ ],
+ "recite/3-2-0": [
+  "Xiaoxiao",
+  -16,
+  "贫对富，塞对通，野叟对溪童。"
+ ],
+ "recite/3-2-1": [
+  "Xiaoxiao",
+  -16,
+  "鬓皤对眉绿，齿皓对唇红。"
+ ],
+ "recite/3-2-2": [
+  "Xiaoxiao",
+  -16,
+  "天浩浩，日融融，佩剑对弯弓。"
+ ],
+ "recite/3-2-3": [
+  "Xiaoxiao",
+  -16,
+  "半溪流水绿，千树落花红。"
+ ],
+ "recite/3-2-4": [
+  "Xiaoxiao",
+  -16,
+  "野渡燕穿杨柳雨，芳池鱼戏芰荷风。"
+ ],
+ "recite/3-2-5": [
+  "Xiaoxiao",
+  -16,
+  "女子眉纤，额下现一弯新月。"
+ ],
+ "recite/3-2-6": [
+  "Xiaoxiao",
+  -16,
+  "男儿气壮，胸中吐万丈长虹。"
+ ],
+ "recite/3-3-0": [
+  "Xiaoxiao",
+  -16,
+  "春对夏，秋对冬，暮鼓对晨钟。"
+ ],
+ "recite/3-3-1": [
+  "Xiaoxiao",
+  -16,
+  "观山对玩水，绿竹对苍松。"
+ ],
+ "recite/3-3-2": [
+  "Xiaoxiao",
+  -16,
+  "冯妇虎，叶公龙，舞蝶对鸣蛩。"
+ ],
+ "recite/3-3-3": [
+  "Xiaoxiao",
+  -16,
+  "衔泥双紫燕，课蜜几黄蜂。"
+ ],
+ "recite/3-3-4": [
+  "Xiaoxiao",
+  -16,
+  "春日园中莺恰恰，秋天塞外雁雍雍。"
+ ],
+ "recite/3-3-5": [
+  "Xiaoxiao",
+  -16,
+  "秦岭云横，迢递八千远路。"
+ ],
+ "recite/3-3-6": [
+  "Xiaoxiao",
+  -16,
+  "巫山雨洗，嵯峨十二危峰。"
+ ],
+ "recite/3-4-0": [
+  "Xiaoxiao",
+  -16,
+  "明对暗，淡对浓，上智对中庸。"
+ ],
+ "recite/3-4-1": [
+  "Xiaoxiao",
+  -16,
+  "镜奁对衣笥，野杵对村舂。"
+ ],
+ "recite/3-4-2": [
+  "Xiaoxiao",
+  -16,
+  "花灼烁，草蒙茸，九夏对三冬。"
+ ],
+ "recite/3-4-3": [
+  "Xiaoxiao",
+  -16,
+  "台高名戏马，斋小号蟠龙。"
+ ],
+ "recite/3-4-4": [
+  "Xiaoxiao",
+  -16,
+  "手擘蟹螯从毕卓，身披鹤氅自王恭。"
+ ],
+ "recite/3-4-5": [
+  "Xiaoxiao",
+  -16,
+  "五老峰高，秀插云霄如玉笔。"
+ ],
+ "recite/3-4-6": [
+  "Xiaoxiao",
+  -16,
+  "三姑石大，响传风雨若金镛。"
+ ],
+ "recite/3-5-0": [
+  "Xiaoxiao",
+  -16,
+  "仁对义，让对恭，禹舜对羲农。"
+ ],
+ "recite/3-5-1": [
+  "Xiaoxiao",
+  -16,
+  "雪花对云叶，芍药对芙蓉。"
+ ],
+ "recite/3-5-2": [
+  "Xiaoxiao",
+  -16,
+  "陈后主，汉中宗，绣虎对雕龙。"
+ ],
+ "recite/3-5-3": [
+  "Xiaoxiao",
+  -16,
+  "柳塘风淡淡，花圃月浓浓。"
+ ],
+ "recite/3-5-4": [
+  "Xiaoxiao",
+  -16,
+  "春日正宜朝看蝶，秋风那更夜闻蛩。"
+ ],
+ "recite/3-5-5": [
+  "Xiaoxiao",
+  -16,
+  "战士邀功，必借干戈成勇武。"
+ ],
+ "recite/3-5-6": [
+  "Xiaoxiao",
+  -16,
+  "逸民适志，须凭诗酒养疏慵。"
+ ],
+ "recite/3-6-0": [
+  "Xiaoxiao",
+  -16,
+  "楼对阁，户对窗，巨海对长江。"
+ ],
+ "recite/3-6-1": [
+  "Xiaoxiao",
+  -16,
+  "蓉裳对蕙帐，玉斝对银釭。"
+ ],
+ "recite/3-6-2": [
+  "Xiaoxiao",
+  -16,
+  "青布幔，碧油幢，宝剑对金缸。"
+ ],
+ "recite/3-6-3": [
+  "Xiaoxiao",
+  -16,
+  "忠心安社稷，利口覆家邦。"
+ ],
+ "recite/3-6-4": [
+  "Xiaoxiao",
+  -16,
+  "世祖中兴延马武，桀王失道杀龙逄。"
+ ],
+ "recite/3-6-5": [
+  "Xiaoxiao",
+  -16,
+  "秋雨潇潇，漫烂黄花都满径。"
+ ],
+ "recite/3-6-6": [
+  "Xiaoxiao",
+  -16,
+  "春风袅袅，扶疏绿竹正盈窗。"
+ ],
+ "recite/3-7-0": [
+  "Xiaoxiao",
+  -16,
+  "旌对旆，盖对幢，故国对他邦。"
+ ],
+ "recite/3-7-1": [
+  "Xiaoxiao",
+  -16,
+  "千山对万水，九泽对三江。"
+ ],
+ "recite/3-7-2": [
+  "Xiaoxiao",
+  -16,
+  "山岌岌，水淙淙，鼓振对钟撞。"
+ ],
+ "recite/3-7-3": [
+  "Xiaoxiao",
+  -16,
+  "清风生酒舍，皓月照书窗。"
+ ],
+ "recite/3-7-4": [
+  "Xiaoxiao",
+  -16,
+  "阵上倒戈辛纣战，道旁系剑子婴降。"
+ ],
+ "recite/3-7-5": [
+  "Xiaoxiao",
+  -16,
+  "夏日池塘，出没浴波鸥对对。"
+ ],
+ "recite/3-7-6": [
+  "Xiaoxiao",
+  -16,
+  "春风帘幕，往来营垒燕双双。"
+ ],
+ "recite/3-8-0": [
+  "Xiaoxiao",
+  -16,
+  "铢对两，只对双，华岳对湘江。"
+ ],
+ "recite/3-8-1": [
+  "Xiaoxiao",
+  -16,
+  "朝车对禁鼓，宿火对寒缸。"
+ ],
+ "recite/3-8-2": [
+  "Xiaoxiao",
+  -16,
+  "青琐闼，碧纱窗，汉社对周邦。"
+ ],
+ "recite/3-8-3": [
+  "Xiaoxiao",
+  -16,
+  "笙箫鸣细细，钟鼓响摐摐。"
+ ],
+ "recite/3-8-4": [
+  "Xiaoxiao",
+  -16,
+  "主簿栖鸾名有览，治中展骥姓惟庞。"
+ ],
+ "recite/3-8-5": [
+  "Xiaoxiao",
+  -16,
+  "苏武牧羊，雪屡餐于北海。"
+ ],
+ "recite/3-8-6": [
+  "Xiaoxiao",
+  -16,
+  "庄周活鲋，水必决于西江。"
+ ],
+ "recite/3-9-0": [
+  "Xiaoxiao",
+  -16,
+  "茶对酒，赋对诗，燕子对莺儿。"
+ ],
+ "recite/3-9-1": [
+  "Xiaoxiao",
+  -16,
+  "栽花对种竹，落絮对游丝。"
+ ],
+ "recite/3-9-2": [
+  "Xiaoxiao",
+  -16,
+  "四目颉，一足夔，鸲鹆对鹭鸶。"
+ ],
+ "recite/3-9-3": [
+  "Xiaoxiao",
+  -16,
+  "半池红菡萏，一架白荼蘼。"
+ ],
+ "recite/3-9-4": [
+  "Xiaoxiao",
+  -16,
+  "几阵秋风能应候，一犁春雨甚知时。"
+ ],
+ "recite/3-9-5": [
+  "Xiaoxiao",
+  -16,
+  "智伯恩深，国士吞变形之炭。"
+ ],
+ "recite/3-9-6": [
+  "Xiaoxiao",
+  -16,
+  "羊公德大，邑人竖堕泪之碑。"
+ ],
+ "recite/3-10-0": [
+  "Xiaoxiao",
+  -16,
+  "行对止，速对迟，舞剑对围棋。"
+ ],
+ "recite/3-10-1": [
+  "Xiaoxiao",
+  -16,
+  "花笺对草字，竹简对毛锥。"
+ ],
+ "recite/3-10-2": [
+  "Xiaoxiao",
+  -16,
+  "汾水鼎，岘山碑，虎豹对熊罴。"
+ ],
+ "recite/3-10-3": [
+  "Xiaoxiao",
+  -16,
+  "花开红锦绣，水漾碧琉璃。"
+ ],
+ "recite/3-10-4": [
+  "Xiaoxiao",
+  -16,
+  "去妇因探邻舍枣，出妻为种后园葵。"
+ ],
+ "recite/3-10-5": [
+  "Xiaoxiao",
+  -16,
+  "笛韵和谐，仙管恰从云里降。"
+ ],
+ "recite/3-10-6": [
+  "Xiaoxiao",
+  -16,
+  "橹声咿轧，渔舟正向雪中移。"
+ ],
+ "recite/3-11-0": [
+  "Xiaoxiao",
+  -16,
+  "戈对甲，鼓对旗，紫燕对黄鹂。"
+ ],
+ "recite/3-11-1": [
+  "Xiaoxiao",
+  -16,
+  "梅酸对李苦，青眼对白眉。"
+ ],
+ "recite/3-11-2": [
+  "Xiaoxiao",
+  -16,
+  "三弄笛，一围棋，雨打对风吹。"
+ ],
+ "recite/3-11-3": [
+  "Xiaoxiao",
+  -16,
+  "海棠春睡早，杨柳昼眠迟。"
+ ],
+ "recite/3-11-4": [
+  "Xiaoxiao",
+  -16,
+  "张骏曾为槐树赋，杜陵不作海棠诗。"
+ ],
+ "recite/3-11-5": [
+  "Xiaoxiao",
+  -16,
+  "晋士特奇，可比一斑之豹。"
+ ],
+ "recite/3-11-6": [
+  "Xiaoxiao",
+  -16,
+  "唐儒博识，堪为五总之龟。"
+ ],
+ "recite/3-12-0": [
+  "Xiaoxiao",
+  -16,
+  "来对往，密对稀，燕舞对莺飞。"
+ ],
+ "recite/3-12-1": [
+  "Xiaoxiao",
+  -16,
+  "风清对月朗，露重对烟微。"
+ ],
+ "recite/3-12-2": [
+  "Xiaoxiao",
+  -16,
+  "霜菊瘦，雨梅肥，客路对渔矶。"
+ ],
+ "recite/3-12-3": [
+  "Xiaoxiao",
+  -16,
+  "晚霞舒锦绣，招露缀珠玑。"
+ ],
+ "recite/3-12-4": [
+  "Xiaoxiao",
+  -16,
+  "夏暑客思欹石枕，秋寒妇念寄边衣。"
+ ],
+ "recite/3-12-5": [
+  "Xiaoxiao",
+  -16,
+  "春水才深，青草岸边渔父去。"
+ ],
+ "recite/3-12-6": [
+  "Xiaoxiao",
+  -16,
+  "夕阳半落，绿莎原上牧童归。"
+ ],
+ "recite/3-13-0": [
+  "Xiaoxiao",
+  -16,
+  "宽对猛，是对非，服美对乘肥。"
+ ],
+ "recite/3-13-1": [
+  "Xiaoxiao",
+  -16,
+  "珊瑚对玳瑁，锦绣对珠玑。"
+ ],
+ "recite/3-13-2": [
+  "Xiaoxiao",
+  -16,
+  "桃灼灼，柳依依，绿暗对红稀。"
+ ],
+ "recite/3-13-3": [
+  "Xiaoxiao",
+  -16,
+  "窗前莺并语，帘外燕双飞。"
+ ],
+ "recite/3-13-4": [
+  "Xiaoxiao",
+  -16,
+  "汉致太平三尺剑，周臻大定一戎衣。"
+ ],
+ "recite/3-13-5": [
+  "Xiaoxiao",
+  -16,
+  "吟成赏月之诗，只愁月堕。"
+ ],
+ "recite/3-13-6": [
+  "Xiaoxiao",
+  -16,
+  "斟满送春之酒，惟憾春归。"
+ ],
+ "recite/3-14-0": [
+  "Xiaoxiao",
+  -16,
+  "声对色，饱对饥，虎节对龙旗。"
+ ],
+ "recite/3-14-1": [
+  "Xiaoxiao",
+  -16,
+  "杨花对桂叶，白简对朱衣。"
+ ],
+ "recite/3-14-2": [
+  "Xiaoxiao",
+  -16,
+  "尨也吠，燕于飞，荡荡对巍巍。"
+ ],
+ "recite/3-14-3": [
+  "Xiaoxiao",
+  -16,
+  "春暄资日气，秋冷借霜威。"
+ ],
+ "recite/3-14-4": [
+  "Xiaoxiao",
+  -16,
+  "出使振威冯奉世，治民异等尹翁归。"
+ ],
+ "recite/3-14-5": [
+  "Xiaoxiao",
+  -16,
+  "燕我弟兄，载咏棣棠伟伟。"
+ ],
+ "recite/3-14-6": [
+  "Xiaoxiao",
+  -16,
+  "命伊将帅，为歌杨柳依依。"
+ ],
+ "recite/3-15-0": [
+  "Xiaoxiao",
+  -16,
+  "无对有，实对虚，作赋对观书。"
+ ],
+ "recite/3-15-1": [
+  "Xiaoxiao",
+  -16,
+  "绿窗对朱户，宝马对香车。"
+ ],
+ "recite/3-15-2": [
+  "Xiaoxiao",
+  -16,
+  "伯乐马，浩然驴，弋雁对求鱼。"
+ ],
+ "recite/3-15-3": [
+  "Xiaoxiao",
+  -16,
+  "分金齐鲍叔，奉璧蔺相如。"
+ ],
+ "recite/3-15-4": [
+  "Xiaoxiao",
+  -16,
+  "掷地金声孙绰赋，回文锦字窦滔书。"
+ ],
+ "recite/3-15-5": [
+  "Xiaoxiao",
+  -16,
+  "未遇殷宗，胥靡困傅岩之筑。"
+ ],
+ "recite/3-15-6": [
+  "Xiaoxiao",
+  -16,
+  "既逢周后，太公舍渭水之渔。"
+ ],
+ "recite/3-16-0": [
+  "Xiaoxiao",
+  -16,
+  "终对始，疾对徐，短褐对华裾。"
+ ],
+ "recite/3-16-1": [
+  "Xiaoxiao",
+  -16,
+  "六朝对三国，天禄对石渠。"
+ ],
+ "recite/3-16-2": [
+  "Xiaoxiao",
+  -16,
+  "千字策，八行书，有若对相如。"
+ ],
+ "recite/3-16-3": [
+  "Xiaoxiao",
+  -16,
+  "花残无戏蝶，藻密有潜鱼。"
+ ],
+ "recite/3-16-4": [
+  "Xiaoxiao",
+  -16,
+  "落叶舞风高复下，小荷浮水卷还舒。"
+ ],
+ "recite/3-16-5": [
+  "Xiaoxiao",
+  -16,
+  "爱见人长，共服宣尼休假盖。"
+ ],
+ "recite/3-16-6": [
+  "Xiaoxiao",
+  -16,
+  "恐彰己吝，谁知阮裕竟焚车。"
+ ],
+ "recite/3-17-0": [
+  "Xiaoxiao",
+  -16,
+  "麟对凤，鳖对鱼，内史对中书。"
+ ],
+ "recite/3-17-1": [
+  "Xiaoxiao",
+  -16,
+  "犁锄对耒耜，畎浍对郊墟。"
+ ],
+ "recite/3-17-2": [
+  "Xiaoxiao",
+  -16,
+  "犀角带，象牙梳，驷马对安车。"
+ ],
+ "recite/3-17-3": [
+  "Xiaoxiao",
+  -16,
+  "青衣能报赦，黄耳解传书。"
+ ],
+ "recite/3-17-4": [
+  "Xiaoxiao",
+  -16,
+  "庭畔有人持短剑，门前无客曳长裾。"
+ ],
+ "recite/3-17-5": [
+  "Xiaoxiao",
+  -16,
+  "波浪拍船，骇舟人之水宿。"
+ ],
+ "recite/3-17-6": [
+  "Xiaoxiao",
+  -16,
+  "峰峦绕舍，乐隐者之山居。"
+ ],
+ "recite/3-18-0": [
+  "Xiaoxiao",
+  -16,
+  "金对玉，宝对珠，玉兔对金乌。"
+ ],
+ "recite/3-18-1": [
+  "Xiaoxiao",
+  -16,
+  "孤舟对短棹，一雁对双凫。"
+ ],
+ "recite/3-18-2": [
+  "Xiaoxiao",
+  -16,
+  "横醉眼，捻吟须，李白对杨朱。"
+ ],
+ "recite/3-18-3": [
+  "Xiaoxiao",
+  -16,
+  "秋霜多过雁，夜月有啼乌。"
+ ],
+ "recite/3-18-4": [
+  "Xiaoxiao",
+  -16,
+  "日暧园林花易赏，雪寒村舍酒难沽。"
+ ],
+ "recite/3-18-5": [
+  "Xiaoxiao",
+  -16,
+  "人处岭南，善探巨象口中齿。"
+ ],
+ "recite/3-18-6": [
+  "Xiaoxiao",
+  -16,
+  "客居江右，偶夺骊龙颔下珠。"
+ ],
+ "recite/3-19-0": [
+  "Xiaoxiao",
+  -16,
+  "贤对圣，智对愚，傅粉对施朱。"
+ ],
+ "recite/3-19-1": [
+  "Xiaoxiao",
+  -16,
+  "名缰对利锁，挈榼对提壶。"
+ ],
+ "recite/3-19-2": [
+  "Xiaoxiao",
+  -16,
+  "鸠哺子，燕调雏，石帐对郇厨。"
+ ],
+ "recite/3-19-3": [
+  "Xiaoxiao",
+  -16,
+  "烟轻笼岸柳，风急撼庭梧。"
+ ],
+ "recite/3-19-4": [
+  "Xiaoxiao",
+  -16,
+  "鸜眼一方端石砚，龙涎三炷博山垆。"
+ ],
+ "recite/3-19-5": [
+  "Xiaoxiao",
+  -16,
+  "曲沼鱼多，可使渔人结网。"
+ ],
+ "recite/3-19-6": [
+  "Xiaoxiao",
+  -16,
+  "平田兔少，漫劳耕者守株。"
+ ],
+ "recite/3-20-0": [
+  "Xiaoxiao",
+  -16,
+  "秦对赵，越对吴，钓客对耕夫。"
+ ],
+ "recite/3-20-1": [
+  "Xiaoxiao",
+  -16,
+  "箕裘对杖履，杞梓对桑榆。"
+ ],
+ "recite/3-20-2": [
+  "Xiaoxiao",
+  -16,
+  "天欲晓，日将晡，狡兔对妖狐。"
+ ],
+ "recite/3-20-3": [
+  "Xiaoxiao",
+  -16,
+  "读书甘刺股，煮粥惜焚须。"
+ ],
+ "recite/3-20-4": [
+  "Xiaoxiao",
+  -16,
+  "韩信武能平四海，左思文足赋三都。"
+ ],
+ "recite/3-20-5": [
+  "Xiaoxiao",
+  -16,
+  "嘉遁幽人，适志竹篱茅舍。"
+ ],
+ "recite/3-20-6": [
+  "Xiaoxiao",
+  -16,
+  "胜游公子，玩情柳陌花衢。"
+ ],
+ "recite/3-21-0": [
+  "Xiaoxiao",
+  -16,
+  "岩对岫，涧对溪，远岸对危堤。"
+ ],
+ "recite/3-21-1": [
+  "Xiaoxiao",
+  -16,
+  "鹤长对凫短，水雁对山鸡。"
+ ],
+ "recite/3-21-2": [
+  "Xiaoxiao",
+  -16,
+  "星拱北，月流西，汉露对汤霓。"
+ ],
+ "recite/3-21-3": [
+  "Xiaoxiao",
+  -16,
+  "桃林牛已放，虞坂马长嘶。"
+ ],
+ "recite/3-21-4": [
+  "Xiaoxiao",
+  -16,
+  "叔侄去官闻广受，弟兄让国有夷齐。"
+ ],
+ "recite/3-21-5": [
+  "Xiaoxiao",
+  -16,
+  "三月春浓，芍药丛中蝴蝶舞。"
+ ],
+ "recite/3-21-6": [
+  "Xiaoxiao",
+  -16,
+  "五更天晓，海棠枝上子规啼。"
+ ],
+ "recite/3-22-0": [
+  "Xiaoxiao",
+  -16,
+  "云对雨，水对泥，白璧对玄圭。"
+ ],
+ "recite/3-22-1": [
+  "Xiaoxiao",
+  -16,
+  "献瓜对投李，禁鼓对征鼙。"
+ ],
+ "recite/3-22-2": [
+  "Xiaoxiao",
+  -16,
+  "徐稚榻，鲁班梯，凤翥对鸾栖。"
+ ],
+ "recite/3-22-3": [
+  "Xiaoxiao",
+  -16,
+  "有官清似水，无客醉如泥。"
+ ],
+ "recite/3-22-4": [
+  "Xiaoxiao",
+  -16,
+  "截发惟闻陶侃母，断机只有乐羊妻。"
+ ],
+ "recite/3-22-5": [
+  "Xiaoxiao",
+  -16,
+  "秋望佳人，目送楼头千里雁。"
+ ],
+ "recite/3-22-6": [
+  "Xiaoxiao",
+  -16,
+  "早行远客，梦惊枕上五更鸡。"
+ ],
+ "recite/3-23-0": [
+  "Xiaoxiao",
+  -16,
+  "熊对虎，象对犀，霹雳对虹霓。"
+ ],
+ "recite/3-23-1": [
+  "Xiaoxiao",
+  -16,
+  "杜鹃对孔雀，桂岭对梅溪。"
+ ],
+ "recite/3-23-2": [
+  "Xiaoxiao",
+  -16,
+  "萧史凤，宋宗鸡，远近对高低。"
+ ],
+ "recite/3-23-3": [
+  "Xiaoxiao",
+  -16,
+  "水寒鱼不跃，林茂鸟频栖。"
+ ],
+ "recite/3-23-4": [
+  "Xiaoxiao",
+  -16,
+  "杨柳和烟彭泽县，桃花流水武陵溪。"
+ ],
+ "recite/3-23-5": [
+  "Xiaoxiao",
+  -16,
+  "公子追欢，闲骤玉骢游绮陌。"
+ ],
+ "recite/3-23-6": [
+  "Xiaoxiao",
+  -16,
+  "佳人倦绣，闷欹珊枕掩香闺。"
+ ],
+ "recite/3-24-0": [
+  "Xiaoxiao",
+  -16,
+  "河对海，汉对淮，赤岸对朱崖。"
+ ],
+ "recite/3-24-1": [
+  "Xiaoxiao",
+  -16,
+  "鹭飞对鱼跃，宝钿对金钗。"
+ ],
+ "recite/3-24-2": [
+  "Xiaoxiao",
+  -16,
+  "鱼圉圉，鸟喈喈，草履对芒鞋。"
+ ],
+ "recite/3-24-3": [
+  "Xiaoxiao",
+  -16,
+  "古贤尝笃厚，时辈喜诙谐。"
+ ],
+ "recite/3-24-4": [
+  "Xiaoxiao",
+  -16,
+  "孟训文公谈性善，颜师孔子问心斋。"
+ ],
+ "recite/3-24-5": [
+  "Xiaoxiao",
+  -16,
+  "缓抚琴弦，像流莺而并语。"
+ ],
+ "recite/3-24-6": [
+  "Xiaoxiao",
+  -16,
+  "斜排筝柱，类过雁之相挨。"
+ ],
+ "recite/3-25-0": [
+  "Xiaoxiao",
+  -16,
+  "丰对俭，等对差，布袄对荆钗。"
+ ],
+ "recite/3-25-1": [
+  "Xiaoxiao",
+  -16,
+  "雁行对鱼阵，榆塞对兰崖。"
+ ],
+ "recite/3-25-2": [
+  "Xiaoxiao",
+  -16,
+  "挑荠女，采莲娃，菊径对苔阶。"
+ ],
+ "recite/3-25-3": [
+  "Xiaoxiao",
+  -16,
+  "诗成六义备，乐奏八音谐。"
+ ],
+ "recite/3-25-4": [
+  "Xiaoxiao",
+  -16,
+  "造律吏哀秦法酷，知音人说郑声哇。"
+ ],
+ "recite/3-25-5": [
+  "Xiaoxiao",
+  -16,
+  "天欲飞霜，塞上有鸿行已过。"
+ ],
+ "recite/3-25-6": [
+  "Xiaoxiao",
+  -16,
+  "云将作雨，庭前多蚁阵先排。"
+ ],
+ "recite/3-26-0": [
+  "Xiaoxiao",
+  -16,
+  "城对市，巷对街，破屋对空阶。"
+ ],
+ "recite/3-26-1": [
+  "Xiaoxiao",
+  -16,
+  "桃枝对桂叶，砌蚓对墙蜗。"
+ ],
+ "recite/3-26-2": [
+  "Xiaoxiao",
+  -16,
+  "梅可望，橘堪怀，季路对高柴。"
+ ],
+ "recite/3-26-3": [
+  "Xiaoxiao",
+  -16,
+  "花藏沽酒市，竹映读书斋。"
+ ],
+ "recite/3-26-4": [
+  "Xiaoxiao",
+  -16,
+  "马首不容孤竹扣，车轮终就洛阳埋。"
+ ],
+ "recite/3-26-5": [
+  "Xiaoxiao",
+  -16,
+  "朝宰锦衣，贵束乌犀之带。"
+ ],
+ "recite/3-26-6": [
+  "Xiaoxiao",
+  -16,
+  "宫人宝髻，宜簪白燕之钗。"
+ ],
+ "recite/3-27-0": [
+  "Xiaoxiao",
+  -16,
+  "增对损，闭对开，碧草对苍苔。"
+ ],
+ "recite/3-27-1": [
+  "Xiaoxiao",
+  -16,
+  "书签对笔架，两曜对三台。"
+ ],
+ "recite/3-27-2": [
+  "Xiaoxiao",
+  -16,
+  "周召虎，宋桓魋，阆苑对蓬莱。"
+ ],
+ "recite/3-27-3": [
+  "Xiaoxiao",
+  -16,
+  "薰风生殿阁，皓月照楼台。"
+ ],
+ "recite/3-27-4": [
+  "Xiaoxiao",
+  -16,
+  "却马汉文思罢献，吞蝗唐太冀移灾。"
+ ],
+ "recite/3-27-5": [
+  "Xiaoxiao",
+  -16,
+  "照耀八荒，赫赫丽天秋日。"
+ ],
+ "recite/3-27-6": [
+  "Xiaoxiao",
+  -16,
+  "震惊百里，轰轰出地春雷。"
+ ],
+ "recite/3-28-0": [
+  "Xiaoxiao",
+  -16,
+  "沙对水，火对灰，雨雪对风雷。"
+ ],
+ "recite/3-28-1": [
+  "Xiaoxiao",
+  -16,
+  "书淫对传癖，水浒对岩隈。"
+ ],
+ "recite/3-28-2": [
+  "Xiaoxiao",
+  -16,
+  "歌旧曲，酿新醅，舞馆对歌台。"
+ ],
+ "recite/3-28-3": [
+  "Xiaoxiao",
+  -16,
+  "春棠经雨放，秋菊傲霜开。"
+ ],
+ "recite/3-28-4": [
+  "Xiaoxiao",
+  -16,
+  "作酒固难忘麹蘖，调羹必要用盐梅。"
+ ],
+ "recite/3-28-5": [
+  "Xiaoxiao",
+  -16,
+  "月满庾楼，据胡床而可玩。"
+ ],
+ "recite/3-28-6": [
+  "Xiaoxiao",
+  -16,
+  "花开唐苑，轰羯鼓以奚催。"
+ ],
+ "recite/3-29-0": [
+  "Xiaoxiao",
+  -16,
+  "休对咎，福对灾，象箸对犀杯。"
+ ],
+ "recite/3-29-1": [
+  "Xiaoxiao",
+  -16,
+  "宫花对御柳，峻阁对高台。"
+ ],
+ "recite/3-29-2": [
+  "Xiaoxiao",
+  -16,
+  "花蓓蕾，草根荄，剔藓对剜苔。"
+ ],
+ "recite/3-29-3": [
+  "Xiaoxiao",
+  -16,
+  "雨前庭蚁闹，霜后阵鸿哀。"
+ ],
+ "recite/3-29-4": [
+  "Xiaoxiao",
+  -16,
+  "元亮南窗今日傲，孙弘东阁几时开。"
+ ],
+ "recite/3-29-5": [
+  "Xiaoxiao",
+  -16,
+  "平展青茵，野外茸茸软草。"
+ ],
+ "recite/3-29-6": [
+  "Xiaoxiao",
+  -16,
+  "高张翠幄，庭前郁郁凉槐。"
+ ],
+ "recite/3-30-0": [
+  "Xiaoxiao",
+  -16,
+  "邪对正，假对真，獬豸对麒麟。"
+ ],
+ "recite/3-30-1": [
+  "Xiaoxiao",
+  -16,
+  "韩卢对苏雁，陆橘对庄椿。"
+ ],
+ "recite/3-30-2": [
+  "Xiaoxiao",
+  -16,
+  "韩五鬼，李三人，北魏对西秦。"
+ ],
+ "recite/3-30-3": [
+  "Xiaoxiao",
+  -16,
+  "蝉鸣哀暮夏，莺啭怨残春。"
+ ],
+ "recite/3-30-4": [
+  "Xiaoxiao",
+  -16,
+  "野烧焰腾红烁烁，溪流波皱碧粼粼。"
+ ],
+ "recite/3-30-5": [
+  "Xiaoxiao",
+  -16,
+  "行无踪，居无庐，颂成酒德。"
+ ],
+ "recite/3-30-6": [
+  "Xiaoxiao",
+  -16,
+  "动有时，藏有节，论著钱神。"
+ ],
+ "recite/3-31-0": [
+  "Xiaoxiao",
+  -16,
+  "哀对乐，富对贫，好友对嘉宾。"
+ ],
+ "recite/3-31-1": [
+  "Xiaoxiao",
+  -16,
+  "弹冠对结绶，白日对青春。"
+ ],
+ "recite/3-31-2": [
+  "Xiaoxiao",
+  -16,
+  "金翡翠，玉麒麟，虎爪对龙麟。"
+ ],
+ "recite/3-31-3": [
+  "Xiaoxiao",
+  -16,
+  "柳塘生细浪，花径起香尘。"
+ ],
+ "recite/3-31-4": [
+  "Xiaoxiao",
+  -16,
+  "闲爱登山穿谢屐，醉思漉酒脱陶巾。"
+ ],
+ "recite/3-31-5": [
+  "Xiaoxiao",
+  -16,
+  "雪冷霜严，倚槛松筠同傲岁。"
+ ],
+ "recite/3-31-6": [
+  "Xiaoxiao",
+  -16,
+  "日迟风暖，满园花柳各争春。"
+ ],
+ "recite/3-32-0": [
+  "Xiaoxiao",
+  -16,
+  "香对火，炭对薪，日观对天津。"
+ ],
+ "recite/3-32-1": [
+  "Xiaoxiao",
+  -16,
+  "禅心对道眼，野妇对宫嫔。"
+ ],
+ "recite/3-32-2": [
+  "Xiaoxiao",
+  -16,
+  "仁无敌，德有邻，万石对千钧。"
+ ],
+ "recite/3-32-3": [
+  "Xiaoxiao",
+  -16,
+  "滔滔三峡水，冉冉一溪冰。"
+ ],
+ "recite/3-32-4": [
+  "Xiaoxiao",
+  -16,
+  "充国功名当画阁，子张言行贵书绅。"
+ ],
+ "recite/3-32-5": [
+  "Xiaoxiao",
+  -16,
+  "笃志诗书，思入圣贤绝域。"
+ ],
+ "recite/3-32-6": [
+  "Xiaoxiao",
+  -16,
+  "忘情官爵，羞沾名利纤尘。"
+ ],
+ "recite/3-33-0": [
+  "Xiaoxiao",
+  -16,
+  "家对国，武对文，四辅对三军。"
+ ],
+ "recite/3-33-1": [
+  "Xiaoxiao",
+  -16,
+  "九经对三史，菊馥对兰芬。"
+ ],
+ "recite/3-33-2": [
+  "Xiaoxiao",
+  -16,
+  "歌北鄙，咏南薰，迩听对遥闻。"
+ ],
+ "recite/3-33-3": [
+  "Xiaoxiao",
+  -16,
+  "召公周太保，李广汉将军。"
+ ],
+ "recite/3-33-4": [
+  "Xiaoxiao",
+  -16,
+  "闻化蜀民皆草偃，争权晋土已瓜分。"
+ ],
+ "recite/3-33-5": [
+  "Xiaoxiao",
+  -16,
+  "巫峡夜深，猿啸苦哀巴地月。"
+ ],
+ "recite/3-33-6": [
+  "Xiaoxiao",
+  -16,
+  "衡峰秋早，雁飞高贴楚天云。"
+ ],
+ "recite/3-34-0": [
+  "Xiaoxiao",
+  -16,
+  "欹对正，见对闻，偃武对修文。"
+ ],
+ "recite/3-34-1": [
+  "Xiaoxiao",
+  -16,
+  "羊车对鹤驾，朝旭对晚曛。"
+ ],
+ "recite/3-34-2": [
+  "Xiaoxiao",
+  -16,
+  "花有艳，竹成文，马燧对羊欣。"
+ ],
+ "recite/3-34-3": [
+  "Xiaoxiao",
+  -16,
+  "山中梁宰相，树下汉将军。"
+ ],
+ "recite/3-34-4": [
+  "Xiaoxiao",
+  -16,
+  "施帐解围嘉道韫，当垆沽酒叹文君。"
+ ],
+ "recite/3-34-5": [
+  "Xiaoxiao",
+  -16,
+  "好景有期，北岭几枝梅似雪。"
+ ],
+ "recite/3-34-6": [
+  "Xiaoxiao",
+  -16,
+  "丰年先兆，西郊千顷稼如云。"
+ ],
+ "recite/3-35-0": [
+  "Xiaoxiao",
+  -16,
+  "尧对舜，夏对殷，蔡惠对刘蕡。"
+ ],
+ "recite/3-35-1": [
+  "Xiaoxiao",
+  -16,
+  "山明对水秀，五典对三坟。"
+ ],
+ "recite/3-35-2": [
+  "Xiaoxiao",
+  -16,
+  "唐李杜，晋机云，事父对忠君。"
+ ],
+ "recite/3-35-3": [
+  "Xiaoxiao",
+  -16,
+  "雨晴鸠唤妇，霜冷雁呼群。"
+ ],
+ "recite/3-35-4": [
+  "Xiaoxiao",
+  -16,
+  "酒量洪深周仆射，诗才俊逸鲍参军。"
+ ],
+ "recite/3-35-5": [
+  "Xiaoxiao",
+  -16,
+  "鸟翼长随，凤兮洵众禽长。"
+ ],
+ "recite/3-35-6": [
+  "Xiaoxiao",
+  -16,
+  "狐威不假，虎也真百兽尊。"
+ ],
+ "recite/3-36-0": [
+  "Xiaoxiao",
+  -16,
+  "幽对显，寂对喧，柳岸对桃源。"
+ ],
+ "recite/3-36-1": [
+  "Xiaoxiao",
+  -16,
+  "莺朋对燕友，早暮对寒暄。"
+ ],
+ "recite/3-36-2": [
+  "Xiaoxiao",
+  -16,
+  "鱼跃沼，鹤乘轩，醉胆对吟魂。"
+ ],
+ "recite/3-36-3": [
+  "Xiaoxiao",
+  -16,
+  "轻尘生范甑，积雪拥袁门。"
+ ],
+ "recite/3-36-4": [
+  "Xiaoxiao",
+  -16,
+  "缕缕轻烟芳草渡，丝丝微雨杏花村。"
+ ],
+ "recite/3-36-5": [
+  "Xiaoxiao",
+  -16,
+  "诣阙王通，献太平十二策。"
+ ],
+ "recite/3-36-6": [
+  "Xiaoxiao",
+  -16,
+  "出关老子，着道德五千言。"
+ ],
+ "recite/3-37-0": [
+  "Xiaoxiao",
+  -16,
+  "儿对女，子对孙，药圃对花村。"
+ ],
+ "recite/3-37-1": [
+  "Xiaoxiao",
+  -16,
+  "高楼对邃阁，赤豹对玄猿。"
+ ],
+ "recite/3-37-2": [
+  "Xiaoxiao",
+  -16,
+  "妃子骑，夫人轩，旷野对平原。"
+ ],
+ "recite/3-37-3": [
+  "Xiaoxiao",
+  -16,
+  "匏巴能鼓瑟，伯氏善吹埙。"
+ ],
+ "recite/3-37-4": [
+  "Xiaoxiao",
+  -16,
+  "馥馥早梅思驿使，萋萋芳草怨王孙。"
+ ],
+ "recite/3-37-5": [
+  "Xiaoxiao",
+  -16,
+  "秋夕月明，苏子黄岗游绝壁。"
+ ],
+ "recite/3-37-6": [
+  "Xiaoxiao",
+  -16,
+  "春朝花发，石家金谷启芳园。"
+ ],
+ "recite/3-38-0": [
+  "Xiaoxiao",
+  -16,
+  "歌对舞，德对恩，犬马对鸡豚。"
+ ],
+ "recite/3-38-1": [
+  "Xiaoxiao",
+  -16,
+  "龙池对凤沼，雨骤对云屯。"
+ ],
+ "recite/3-38-2": [
+  "Xiaoxiao",
+  -16,
+  "刘向阁，李膺门，唳鹤对啼猿。"
+ ],
+ "recite/3-38-3": [
+  "Xiaoxiao",
+  -16,
+  "柳摇春白昼，梅弄月黄昏。"
+ ],
+ "recite/3-38-4": [
+  "Xiaoxiao",
+  -16,
+  "岁冷松筠皆有节，春喧桃李本无言。"
+ ],
+ "recite/3-38-5": [
+  "Xiaoxiao",
+  -16,
+  "噪晚齐蝉，岁岁秋来泣恨。"
+ ],
+ "recite/3-38-6": [
+  "Xiaoxiao",
+  -16,
+  "啼宵蜀鸟，年年春去伤魂。"
+ ],
+ "recite/3-39-0": [
+  "Xiaoxiao",
+  -16,
+  "多对少，易对难，虎踞对龙蟠。"
+ ],
+ "recite/3-39-1": [
+  "Xiaoxiao",
+  -16,
+  "龙舟对凤辇，白鹤对青鸾。"
+ ],
+ "recite/3-39-2": [
+  "Xiaoxiao",
+  -16,
+  "风淅淅，露漙漙，绣毂对雕鞍。"
+ ],
+ "recite/3-39-3": [
+  "Xiaoxiao",
+  -16,
+  "鱼游荷叶沼，鹭立蓼花滩。"
+ ],
+ "recite/3-39-4": [
+  "Xiaoxiao",
+  -16,
+  "有酒阮貂奚用解，无鱼冯铗必须弹。"
+ ],
+ "recite/3-39-5": [
+  "Xiaoxiao",
+  -16,
+  "丁固梦松，柯叶忽然生腹上。"
+ ],
+ "recite/3-39-6": [
+  "Xiaoxiao",
+  -16,
+  "文郎画竹，枝梢倏尔长毫端。"
+ ],
+ "recite/3-40-0": [
+  "Xiaoxiao",
+  -16,
+  "寒对暑，湿对干，鲁隐对齐桓。"
+ ],
+ "recite/3-40-1": [
+  "Xiaoxiao",
+  -16,
+  "寒毡对暖席，夜饮对晨餐。"
+ ],
+ "recite/3-40-2": [
+  "Xiaoxiao",
+  -16,
+  "叔子带，仲由冠，郏鄏对邯郸。"
+ ],
+ "recite/3-40-3": [
+  "Xiaoxiao",
+  -16,
+  "嘉禾忧夏旱，衰柳耐秋寒。"
+ ],
+ "recite/3-40-4": [
+  "Xiaoxiao",
+  -16,
+  "杨柳绿遮元亮宅，杏花红映仲尼坛。"
+ ],
+ "recite/3-40-5": [
+  "Xiaoxiao",
+  -16,
+  "江水流长，环绕似青罗带。"
+ ],
+ "recite/3-40-6": [
+  "Xiaoxiao",
+  -16,
+  "海蟾轮满，澄明如白玉盘。"
+ ],
+ "recite/3-41-0": [
+  "Xiaoxiao",
+  -16,
+  "横对竖，窄对宽，黑痣对弹丸。"
+ ],
+ "recite/3-41-1": [
+  "Xiaoxiao",
+  -16,
+  "朱帘对画栋，彩槛对雕栏。"
+ ],
+ "recite/3-41-2": [
+  "Xiaoxiao",
+  -16,
+  "春既老，夜将阑，百辟对千官。"
+ ],
+ "recite/3-41-3": [
+  "Xiaoxiao",
+  -16,
+  "怀仁称足足，抱义美般般。"
+ ],
+ "recite/3-41-4": [
+  "Xiaoxiao",
+  -16,
+  "好马君王曾市骨，食猪处士仅思肝。"
+ ],
+ "recite/3-41-5": [
+  "Xiaoxiao",
+  -16,
+  "世仰双仙，元礼舟中携郭泰。"
+ ],
+ "recite/3-41-6": [
+  "Xiaoxiao",
+  -16,
+  "人称连壁，夏侯车上并潘安。"
+ ],
+ "recite/3-42-0": [
+  "Xiaoxiao",
+  -16,
+  "兴对废，附对攀，露草对霜菅。"
+ ],
+ "recite/3-42-1": [
+  "Xiaoxiao",
+  -16,
+  "歌廉对借寇，习孔对希颜。"
+ ],
+ "recite/3-42-2": [
+  "Xiaoxiao",
+  -16,
+  "山垒垒，水潺潺，奉壁对探镮。"
+ ],
+ "recite/3-42-3": [
+  "Xiaoxiao",
+  -16,
+  "礼由公旦作，诗本仲尼删。"
+ ],
+ "recite/3-42-4": [
+  "Xiaoxiao",
+  -16,
+  "驴困客方经灞水，鸡鸣人已出函关。"
+ ],
+ "recite/3-42-5": [
+  "Xiaoxiao",
+  -16,
+  "几夜霜飞，已有苍鸿辞北塞。"
+ ],
+ "recite/3-42-6": [
+  "Xiaoxiao",
+  -16,
+  "数朝雾暗，岂无玄豹隐南山。"
+ ],
+ "recite/3-43-0": [
+  "Xiaoxiao",
+  -16,
+  "犹对尚，侈对悭，雾髻对烟鬟。"
+ ],
+ "recite/3-43-1": [
+  "Xiaoxiao",
+  -16,
+  "莺啼对鹊噪，独鹤对双鹇。"
+ ],
+ "recite/3-43-2": [
+  "Xiaoxiao",
+  -16,
+  "黄牛峡，金马山，结草对衔环。"
+ ],
+ "recite/3-43-3": [
+  "Xiaoxiao",
+  -16,
+  "昆山惟玉集，合浦有珠还。"
+ ],
+ "recite/3-43-4": [
+  "Xiaoxiao",
+  -16,
+  "阮籍旧能为眼白，老莱新爱着衣斑。"
+ ],
+ "recite/3-43-5": [
+  "Xiaoxiao",
+  -16,
+  "栖迟避世人，草衣木食。"
+ ],
+ "recite/3-43-6": [
+  "Xiaoxiao",
+  -16,
+  "窈窕倾城女，云鬓花颜。"
+ ],
+ "recite/3-44-0": [
+  "Xiaoxiao",
+  -16,
+  "姚对宋，柳对颜，赏善对惩奸。"
+ ],
+ "recite/3-44-1": [
+  "Xiaoxiao",
+  -16,
+  "愁中对梦里，巧慧对痴顽。"
+ ],
+ "recite/3-44-2": [
+  "Xiaoxiao",
+  -16,
+  "孔北海，谢东山，使越对征蛮。"
+ ],
+ "recite/3-44-3": [
+  "Xiaoxiao",
+  -16,
+  "淫声闻濮上，离曲听阳关。"
+ ],
+ "recite/3-44-4": [
+  "Xiaoxiao",
+  -16,
+  "骁将袍披仁贵白，小儿衣着老莱斑。"
+ ],
+ "recite/3-44-5": [
+  "Xiaoxiao",
+  -16,
+  "茅舍无人，难却尘埃生榻上。"
+ ],
+ "recite/3-44-6": [
+  "Xiaoxiao",
+  -16,
+  "竹亭有客，尚留风月在窗间。"
+ ],
+ "recite/3-45-0": [
+  "Xiaoxiao",
+  -16,
+  "晴对雨，地对天，天地对山川。"
+ ],
+ "recite/3-45-1": [
+  "Xiaoxiao",
+  -16,
+  "山川对草木，赤壁对青田。"
+ ],
+ "recite/3-45-2": [
+  "Xiaoxiao",
+  -16,
+  "郏鄏鼎，武城弦，木笔对苔钱。"
+ ],
+ "recite/3-45-3": [
+  "Xiaoxiao",
+  -16,
+  "金城三月柳，玉井九秋莲。"
+ ],
+ "recite/3-45-4": [
+  "Xiaoxiao",
+  -16,
+  "何处春朝风景好，谁家秋夜月华圆。"
+ ],
+ "recite/3-45-5": [
+  "Xiaoxiao",
+  -16,
+  "珠缀花梢，千点蔷薇香露。"
+ ],
+ "recite/3-45-6": [
+  "Xiaoxiao",
+  -16,
+  "练横树杪，几丝杨柳残烟。"
+ ],
+ "recite/3-46-0": [
+  "Xiaoxiao",
+  -16,
+  "前对后，后对先，众丑对孤妍。"
+ ],
+ "recite/3-46-1": [
+  "Xiaoxiao",
+  -16,
+  "莺簧对蝶板，虎穴对龙渊。"
+ ],
+ "recite/3-46-2": [
+  "Xiaoxiao",
+  -16,
+  "击石磬，观韦编，鼠目对鸢肩。"
+ ],
+ "recite/3-46-3": [
+  "Xiaoxiao",
+  -16,
+  "春园花柳地，秋沼芰荷天。"
+ ],
+ "recite/3-46-4": [
+  "Xiaoxiao",
+  -16,
+  "白羽频挥闲客坐，乌纱半坠醉翁眠。"
+ ],
+ "recite/3-46-5": [
+  "Xiaoxiao",
+  -16,
+  "野店几家，羊角风摇沽酒旆。"
+ ],
+ "recite/3-46-6": [
+  "Xiaoxiao",
+  -16,
+  "长川一带，鸭头波泛卖鱼船。"
+ ],
+ "recite/3-47-0": [
+  "Xiaoxiao",
+  -16,
+  "离对坎，震对乾，一日对千年。"
+ ],
+ "recite/3-47-1": [
+  "Xiaoxiao",
+  -16,
+  "尧天对舜日，蜀水对秦川。"
+ ],
+ "recite/3-47-2": [
+  "Xiaoxiao",
+  -16,
+  "苏武节，郑虔毡，涧壑对林泉。"
+ ],
+ "recite/3-47-3": [
+  "Xiaoxiao",
+  -16,
+  "挥戈能退日，持管莫窥天。"
+ ],
+ "recite/3-47-4": [
+  "Xiaoxiao",
+  -16,
+  "寒食芳辰花烂熳，中秋佳节月婵娟。"
+ ],
+ "recite/3-47-5": [
+  "Xiaoxiao",
+  -16,
+  "梦里荣华，飘忽枕中之客。"
+ ],
+ "recite/3-47-6": [
+  "Xiaoxiao",
+  -16,
+  "壶中日月，安闲市上之仙。"
+ ],
+ "recite/3-48-0": [
+  "Xiaoxiao",
+  -16,
+  "恭对慢，吝对骄，水远对山遥。"
+ ],
+ "recite/3-48-1": [
+  "Xiaoxiao",
+  -16,
+  "松轩对竹槛，雪赋对风谣。"
+ ],
+ "recite/3-48-2": [
+  "Xiaoxiao",
+  -16,
+  "乘五马，贯双鵰，烛灭对香消。"
+ ],
+ "recite/3-48-3": [
+  "Xiaoxiao",
+  -16,
+  "明蟾常彻夜，骤雨不终朝。"
+ ],
+ "recite/3-48-4": [
+  "Xiaoxiao",
+  -16,
+  "楼阁天凉风飒飒，关河地隔雨潇潇。"
+ ],
+ "recite/3-48-5": [
+  "Xiaoxiao",
+  -16,
+  "几点鹭鸶，日暮常飞红蓼岸。"
+ ],
+ "recite/3-48-6": [
+  "Xiaoxiao",
+  -16,
+  "一双㶉鶒，春朝频泛绿杨桥。"
+ ],
+ "recite/3-49-0": [
+  "Xiaoxiao",
+  -16,
+  "开对落，暗对昭，赵瑟对虞韶。"
+ ],
+ "recite/3-49-1": [
+  "Xiaoxiao",
+  -16,
+  "轺车对驿骑，锦绣对琼瑶。"
+ ],
+ "recite/3-49-2": [
+  "Xiaoxiao",
+  -16,
+  "羞攘臂，懒折腰，范甑对颜瓢。"
+ ],
+ "recite/3-49-3": [
+  "Xiaoxiao",
+  -16,
+  "寒天鸳帐酒，夜月凤台箫。"
+ ],
+ "recite/3-49-4": [
+  "Xiaoxiao",
+  -16,
+  "舞女腰肢杨柳软，佳人颜貌海棠娇。"
+ ],
+ "recite/3-49-5": [
+  "Xiaoxiao",
+  -16,
+  "豪客寻春，南陌草青香阵阵。"
+ ],
+ "recite/3-49-6": [
+  "Xiaoxiao",
+  -16,
+  "闲人避暑，东堂蕉绿影摇摇。"
+ ],
+ "recite/3-50-0": [
+  "Xiaoxiao",
+  -16,
+  "班对马，董对晁，夏昼对春宵。"
+ ],
+ "recite/3-50-1": [
+  "Xiaoxiao",
+  -16,
+  "雷声对电影，麦穗对禾苗。"
+ ],
+ "recite/3-50-2": [
+  "Xiaoxiao",
+  -16,
+  "八千路，廿四桥，总角对垂髫。"
+ ],
+ "recite/3-50-3": [
+  "Xiaoxiao",
+  -16,
+  "露桃匀嫩脸，风柳舞纤腰。"
+ ],
+ "recite/3-50-4": [
+  "Xiaoxiao",
+  -16,
+  "贾谊赋成伤鵩鸟，周公诗就托鸱鸮。"
+ ],
+ "recite/3-50-5": [
+  "Xiaoxiao",
+  -16,
+  "幽寺寻僧，逸兴岂知俄尔尽。"
+ ],
+ "recite/3-50-6": [
+  "Xiaoxiao",
+  -16,
+  "长亭送客，离魂不觉黯然消。"
+ ],
+ "recite/3-51-0": [
+  "Xiaoxiao",
+  -16,
+  "风对雅，象对爻，巨蟒对长蛟。"
+ ],
+ "recite/3-51-1": [
+  "Xiaoxiao",
+  -16,
+  "天文对地理，蟋蟀对螵蛸。"
+ ],
+ "recite/3-51-2": [
+  "Xiaoxiao",
+  -16,
+  "龙生矫，虎咆哮，北学对东胶。"
+ ],
+ "recite/3-51-3": [
+  "Xiaoxiao",
+  -16,
+  "筑台须垒土，成屋必诛茅。"
+ ],
+ "recite/3-51-4": [
+  "Xiaoxiao",
+  -16,
+  "潘岳不忘秋兴赋，边韶常被昼眠嘲。"
+ ],
+ "recite/3-51-5": [
+  "Xiaoxiao",
+  -16,
+  "抚养群黎，已见国家隆治。"
+ ],
+ "recite/3-51-6": [
+  "Xiaoxiao",
+  -16,
+  "滋生万物，方知天地泰交。"
+ ],
+ "recite/3-52-0": [
+  "Xiaoxiao",
+  -16,
+  "蛇对虺，蜃对蛟，麟薮对鹊巢。"
+ ],
+ "recite/3-52-1": [
+  "Xiaoxiao",
+  -16,
+  "风声对月色，麦穗对桑苞。"
+ ],
+ "recite/3-52-2": [
+  "Xiaoxiao",
+  -16,
+  "何妥难，子云嘲，楚甸对商郊。"
+ ],
+ "recite/3-52-3": [
+  "Xiaoxiao",
+  -16,
+  "五音惟耳听，万虑在心包。"
+ ],
+ "recite/3-52-4": [
+  "Xiaoxiao",
+  -16,
+  "葛被汤征因仇饷，楚遭齐伐责包茅。"
+ ],
+ "recite/3-52-5": [
+  "Xiaoxiao",
+  -16,
+  "高矣若天，洵是圣人大道。"
+ ],
+ "recite/3-52-6": [
+  "Xiaoxiao",
+  -16,
+  "淡而如水，实为君子神交。"
+ ],
+ "recite/3-53-0": [
+  "Xiaoxiao",
+  -16,
+  "牛对马，犬对猫，旨酒对嘉肴。"
+ ],
+ "recite/3-53-1": [
+  "Xiaoxiao",
+  -16,
+  "桃红对柳绿，竹叶对松梢。"
+ ],
+ "recite/3-53-2": [
+  "Xiaoxiao",
+  -16,
+  "藜杖叟，布衣樵，北野对东郊。"
+ ],
+ "recite/3-53-3": [
+  "Xiaoxiao",
+  -16,
+  "白驹形皎皎，黄鸟语交交。"
+ ],
+ "recite/3-53-4": [
+  "Xiaoxiao",
+  -16,
+  "花圃春残无客到，柴门夜永有僧敲。"
+ ],
+ "recite/3-53-5": [
+  "Xiaoxiao",
+  -16,
+  "墙畔佳人，飘扬竞把秋千舞。"
+ ],
+ "recite/3-53-6": [
+  "Xiaoxiao",
+  -16,
+  "楼前公子，笑语争将蹴踘抛。"
+ ],
+ "recite/3-54-0": [
+  "Xiaoxiao",
+  -16,
+  "琴对瑟，剑对刀，地迥对天高。"
+ ],
+ "recite/3-54-1": [
+  "Xiaoxiao",
+  -16,
+  "峨冠对博带，紫绶对绯袍。"
+ ],
+ "recite/3-54-2": [
+  "Xiaoxiao",
+  -16,
+  "煎异茗，酌香醪，虎兕对猿猱。"
+ ],
+ "recite/3-54-3": [
+  "Xiaoxiao",
+  -16,
+  "武夫攻骑射，野妇务蚕缫。"
+ ],
+ "recite/3-54-4": [
+  "Xiaoxiao",
+  -16,
+  "秋雨一川淇澳竹，春风两岸武陵桃。"
+ ],
+ "recite/3-54-5": [
+  "Xiaoxiao",
+  -16,
+  "螺髻青浓，楼外晚山千仞。"
+ ],
+ "recite/3-54-6": [
+  "Xiaoxiao",
+  -16,
+  "鸭头绿腻，溪中春水半篙。"
+ ],
+ "recite/3-55-0": [
+  "Xiaoxiao",
+  -16,
+  "刑对赏，贬对褒，破斧对征袍。"
+ ],
+ "recite/3-55-1": [
+  "Xiaoxiao",
+  -16,
+  "梧桐对橘柚，枳棘对蓬蒿。"
+ ],
+ "recite/3-55-2": [
+  "Xiaoxiao",
+  -16,
+  "雷焕剑，吕虔刀，橄榄对葡萄。"
+ ],
+ "recite/3-55-3": [
+  "Xiaoxiao",
+  -16,
+  "一椽书舍小，百尺酒楼高。"
+ ],
+ "recite/3-55-4": [
+  "Xiaoxiao",
+  -16,
+  "李白能诗时秉笔，刘伶爱酒每馎糟。"
+ ],
+ "recite/3-55-5": [
+  "Xiaoxiao",
+  -16,
+  "礼别尊卑，拱北众星常灿灿。"
+ ],
+ "recite/3-55-6": [
+  "Xiaoxiao",
+  -16,
+  "势分高下，朝东万水自滔滔。"
+ ],
+ "recite/3-56-0": [
+  "Xiaoxiao",
+  -16,
+  "瓜对果，李对桃，犬子对羊羔。"
+ ],
+ "recite/3-56-1": [
+  "Xiaoxiao",
+  -16,
+  "春分对夏至，谷水对山涛。"
+ ],
+ "recite/3-56-2": [
+  "Xiaoxiao",
+  -16,
+  "双凤翼，九牛毛，主逸对臣劳。"
+ ],
+ "recite/3-56-3": [
+  "Xiaoxiao",
+  -16,
+  "水流无限阔，山耸有余高。"
+ ],
+ "recite/3-56-4": [
+  "Xiaoxiao",
+  -16,
+  "雨打村童新牧笠，尘生边将旧征袍。"
+ ],
+ "recite/3-56-5": [
+  "Xiaoxiao",
+  -16,
+  "俊士居官，荣引鹓鸿之序。"
+ ],
+ "recite/3-56-6": [
+  "Xiaoxiao",
+  -16,
+  "忠臣报国，誓殚犬马之劳。"
+ ],
+ "recite/3-57-0": [
+  "Xiaoxiao",
+  -16,
+  "山对水，海对河，雪竹对烟萝。"
+ ],
+ "recite/3-57-1": [
+  "Xiaoxiao",
+  -16,
+  "新欢对旧恨，痛饮对高歌。"
+ ],
+ "recite/3-57-2": [
+  "Xiaoxiao",
+  -16,
+  "琴再抚，剑重磨，媚柳对枯荷。"
+ ],
+ "recite/3-57-3": [
+  "Xiaoxiao",
+  -16,
+  "荷盘从雨洗，柳线任风搓。"
+ ],
+ "recite/3-57-4": [
+  "Xiaoxiao",
+  -16,
+  "饮酒岂知欹醉帽，观棋不觉烂樵柯。"
+ ],
+ "recite/3-57-5": [
+  "Xiaoxiao",
+  -16,
+  "山寺清幽，直踞千寻云岭。"
+ ],
+ "recite/3-57-6": [
+  "Xiaoxiao",
+  -16,
+  "江楼宏敞，遥临万顷烟波。"
+ ],
+ "recite/3-58-0": [
+  "Xiaoxiao",
+  -16,
+  "繁对简，少对多，里咏对途歌。"
+ ],
+ "recite/3-58-1": [
+  "Xiaoxiao",
+  -16,
+  "宦情对旅况，银鹿对铜驼。"
+ ],
+ "recite/3-58-2": [
+  "Xiaoxiao",
+  -16,
+  "刺史鸭，将军鹅，玉律对金科。"
+ ],
+ "recite/3-58-3": [
+  "Xiaoxiao",
+  -16,
+  "古堤垂亸柳，曲沼长新荷。"
+ ],
+ "recite/3-58-4": [
+  "Xiaoxiao",
+  -16,
+  "命驾吕因思叔夜，引车蔺为避廉颇。"
+ ],
+ "recite/3-58-5": [
+  "Xiaoxiao",
+  -16,
+  "千尺水帘，今古无人能手卷。"
+ ],
+ "recite/3-58-6": [
+  "Xiaoxiao",
+  -16,
+  "一轮月镜，乾坤何匠用功磨。"
+ ],
+ "recite/3-59-0": [
+  "Xiaoxiao",
+  -16,
+  "霜对露，浪对波，径菊对池荷。"
+ ],
+ "recite/3-59-1": [
+  "Xiaoxiao",
+  -16,
+  "酒阑对歌罢，日暖对风和。"
+ ],
+ "recite/3-59-2": [
+  "Xiaoxiao",
+  -16,
+  "梁父咏，楚狂歌，放鹤对观鹅。"
+ ],
+ "recite/3-59-3": [
+  "Xiaoxiao",
+  -16,
+  "史才推永叔，刀笔仰萧何。"
+ ],
+ "recite/3-59-4": [
+  "Xiaoxiao",
+  -16,
+  "种橘犹嫌千树少，寄梅谁信一枝多。"
+ ],
+ "recite/3-59-5": [
+  "Xiaoxiao",
+  -16,
+  "林下风生，黄发村童推牧笠。"
+ ],
+ "recite/3-59-6": [
+  "Xiaoxiao",
+  -16,
+  "江头日出，皓眉溪叟晒渔蓑。"
+ ],
+ "recite/3-60-0": [
+  "Xiaoxiao",
+  -16,
+  "松对柏，缕对麻，蚁阵对蜂衙。"
+ ],
+ "recite/3-60-1": [
+  "Xiaoxiao",
+  -16,
+  "頳鳞对白鹭，冻雀对昏鸦。"
+ ],
+ "recite/3-60-2": [
+  "Xiaoxiao",
+  -16,
+  "白堕酒，碧沉茶，品笛对吹笳。"
+ ],
+ "recite/3-60-3": [
+  "Xiaoxiao",
+  -16,
+  "秋凉梧堕叶，春暖杏开花。"
+ ],
+ "recite/3-60-4": [
+  "Xiaoxiao",
+  -16,
+  "雨长苔痕侵壁砌，月移梅影上窗纱。"
+ ],
+ "recite/3-60-5": [
+  "Xiaoxiao",
+  -16,
+  "飒飒秋风，度城头之筚篥。"
+ ],
+ "recite/3-60-6": [
+  "Xiaoxiao",
+  -16,
+  "迟迟晚照，动江上之琵琶。"
+ ],
+ "recite/3-61-0": [
+  "Xiaoxiao",
+  -16,
+  "优对劣，凸对凹，翠竹对黄花。"
+ ],
+ "recite/3-61-1": [
+  "Xiaoxiao",
+  -16,
+  "松杉对杞梓，菽麦对桑麻。"
+ ],
+ "recite/3-61-2": [
+  "Xiaoxiao",
+  -16,
+  "山不断，水无涯，煮酒对烹茶。"
+ ],
+ "recite/3-61-3": [
+  "Xiaoxiao",
+  -16,
+  "鱼游池面水，鹭立岸头沙。"
+ ],
+ "recite/3-61-4": [
+  "Xiaoxiao",
+  -16,
+  "百亩风翻陶令秫，一畦雨熟邵平瓜。"
+ ],
+ "recite/3-61-5": [
+  "Xiaoxiao",
+  -16,
+  "闲捧竹根，饮李白一壶之酒。"
+ ],
+ "recite/3-61-6": [
+  "Xiaoxiao",
+  -16,
+  "偶擎桐叶，啜卢仝七碗之茶。"
+ ],
+ "recite/3-62-0": [
+  "Xiaoxiao",
+  -16,
+  "吴对楚，蜀对巴，落日对流霞。"
+ ],
+ "recite/3-62-1": [
+  "Xiaoxiao",
+  -16,
+  "酒钱对诗债，柏叶对松花。"
+ ],
+ "recite/3-62-2": [
+  "Xiaoxiao",
+  -16,
+  "驰驿骑，泛仙槎，碧玉对丹砂。"
+ ],
+ "recite/3-62-3": [
+  "Xiaoxiao",
+  -16,
+  "设桥偏送笋，开道竟还瓜。"
+ ],
+ "recite/3-62-4": [
+  "Xiaoxiao",
+  -16,
+  "楚国大夫沉汨水，洛阳才子谪长沙。"
+ ],
+ "recite/3-62-5": [
+  "Xiaoxiao",
+  -16,
+  "书箧琴囊，乃士流活计。"
+ ],
+ "recite/3-62-6": [
+  "Xiaoxiao",
+  -16,
+  "药炉茶鼎，实闲客生涯。"
+ ],
+ "recite/3-63-0": [
+  "Xiaoxiao",
+  -16,
+  "高对下，短对长，柳影对花香。"
+ ],
+ "recite/3-63-1": [
+  "Xiaoxiao",
+  -16,
+  "词人对赋客，五帝对三王。"
+ ],
+ "recite/3-63-2": [
+  "Xiaoxiao",
+  -16,
+  "深院落，小池塘，晚眺对晨妆。"
+ ],
+ "recite/3-63-3": [
+  "Xiaoxiao",
+  -16,
+  "绛霄唐帝殿，绿野晋公堂。"
+ ],
+ "recite/3-63-4": [
+  "Xiaoxiao",
+  -16,
+  "寒集谢庄衣上雪，秋添潘岳鬓边霜。"
+ ],
+ "recite/3-63-5": [
+  "Xiaoxiao",
+  -16,
+  "人浴兰汤，事不忘于端午。"
+ ],
+ "recite/3-63-6": [
+  "Xiaoxiao",
+  -16,
+  "客斟菊酒，兴常记于重阳。"
+ ],
+ "recite/3-64-0": [
+  "Xiaoxiao",
+  -16,
+  "尧对舜，禹对汤，晋宋对隋唐。"
+ ],
+ "recite/3-64-1": [
+  "Xiaoxiao",
+  -16,
+  "奇花对异卉，夏日对秋霜。"
+ ],
+ "recite/3-64-2": [
+  "Xiaoxiao",
+  -16,
+  "八叉手，九回肠，地久对天长。"
+ ],
+ "recite/3-64-3": [
+  "Xiaoxiao",
+  -16,
+  "一堤杨柳绿，三径菊花黄。"
+ ],
+ "recite/3-64-4": [
+  "Xiaoxiao",
+  -16,
+  "闻鼓塞兵方战斗，听钟宫女正梳妆。"
+ ],
+ "recite/3-64-5": [
+  "Xiaoxiao",
+  -16,
+  "春饮方归，纱帽半淹邻舍酒。"
+ ],
+ "recite/3-64-6": [
+  "Xiaoxiao",
+  -16,
+  "早朝初退，衮衣微惹御炉香。"
+ ],
+ "recite/3-65-0": [
+  "Xiaoxiao",
+  -16,
+  "荀对孟，老对庄，亸柳对垂杨。"
+ ],
+ "recite/3-65-1": [
+  "Xiaoxiao",
+  -16,
+  "仙宫对梵宇，小阁对长廊。"
+ ],
+ "recite/3-65-2": [
+  "Xiaoxiao",
+  -16,
+  "风月窟，水云乡，蟋蟀对螳螂。"
+ ],
+ "recite/3-65-3": [
+  "Xiaoxiao",
+  -16,
+  "暖烟香霭霭，寒烛影煌煌。"
+ ],
+ "recite/3-65-4": [
+  "Xiaoxiao",
+  -16,
+  "伍子欲酬渔父剑，韩生尝窃贾公香。"
+ ],
+ "recite/3-65-5": [
+  "Xiaoxiao",
+  -16,
+  "三月韶光，常忆花明柳媚。"
+ ],
+ "recite/3-65-6": [
+  "Xiaoxiao",
+  -16,
+  "一年好景，难忘橘绿橙黄。"
+ ],
+ "recite/3-66-0": [
+  "Xiaoxiao",
+  -16,
+  "深对浅，重对轻，有影对无声。"
+ ],
+ "recite/3-66-1": [
+  "Xiaoxiao",
+  -16,
+  "蜂腰对蝶翅，宿醉对余酲。"
+ ],
+ "recite/3-66-2": [
+  "Xiaoxiao",
+  -16,
+  "天北缺，日东生，独卧对同行。"
+ ],
+ "recite/3-66-3": [
+  "Xiaoxiao",
+  -16,
+  "寒冰三尺厚，秋月十分明。"
+ ],
+ "recite/3-66-4": [
+  "Xiaoxiao",
+  -16,
+  "万卷书容闲客览，一樽酒待故人倾。"
+ ],
+ "recite/3-66-5": [
+  "Xiaoxiao",
+  -16,
+  "心侈唐玄，厌看霓裳之曲。"
+ ],
+ "recite/3-66-6": [
+  "Xiaoxiao",
+  -16,
+  "意骄陈主，饱闻玉树之赓。"
+ ],
+ "recite/3-67-0": [
+  "Xiaoxiao",
+  -16,
+  "虚对实，送对迎，后甲对先庚。"
+ ],
+ "recite/3-67-1": [
+  "Xiaoxiao",
+  -16,
+  "鼓琴对舍瑟，搏虎对骑鲸。"
+ ],
+ "recite/3-67-2": [
+  "Xiaoxiao",
+  -16,
+  "金匼匝，玉瑽琤，玉宇对金茎。"
+ ],
+ "recite/3-67-3": [
+  "Xiaoxiao",
+  -16,
+  "花间双粉蝶，柳内几黄莺。"
+ ],
+ "recite/3-67-4": [
+  "Xiaoxiao",
+  -16,
+  "贫里每甘藜藿味，醉中厌听管弦声。"
+ ],
+ "recite/3-67-5": [
+  "Xiaoxiao",
+  -16,
+  "肠断秋闺，凉吹已侵重被冷。"
+ ],
+ "recite/3-67-6": [
+  "Xiaoxiao",
+  -16,
+  "梦惊晓枕，残蟾犹照半窗明。"
+ ],
+ "recite/3-68-0": [
+  "Xiaoxiao",
+  -16,
+  "渔对猎，钓对耕，玉振对金声。"
+ ],
+ "recite/3-68-1": [
+  "Xiaoxiao",
+  -16,
+  "雉城对雁塞，柳袅对葵倾。"
+ ],
+ "recite/3-68-2": [
+  "Xiaoxiao",
+  -16,
+  "吹玉笛，弄银笙，阮杖对桓筝。"
+ ],
+ "recite/3-68-3": [
+  "Xiaoxiao",
+  -16,
+  "墨呼松处士，纸号楮先生。"
+ ],
+ "recite/3-68-4": [
+  "Xiaoxiao",
+  -16,
+  "露浥好花潘岳县，风搓细柳亚夫营。"
+ ],
+ "recite/3-68-5": [
+  "Xiaoxiao",
+  -16,
+  "抚动琴弦，遽觉座中风雨至。"
+ ],
+ "recite/3-68-6": [
+  "Xiaoxiao",
+  -16,
+  "哦成诗句，应知窗外鬼神惊。"
+ ],
+ "recite/3-69-0": [
+  "Xiaoxiao",
+  -16,
+  "红对紫，白对青，渔火对禅灯。"
+ ],
+ "recite/3-69-1": [
+  "Xiaoxiao",
+  -16,
+  "唐诗对汉史，释典对仙经。"
+ ],
+ "recite/3-69-2": [
+  "Xiaoxiao",
+  -16,
+  "龟曳尾，鹤梳翎，月榭对风亭。"
+ ],
+ "recite/3-69-3": [
+  "Xiaoxiao",
+  -16,
+  "一轮秋夜月，几点晓天星。"
+ ],
+ "recite/3-69-4": [
+  "Xiaoxiao",
+  -16,
+  "晋士只知山简醉，楚人谁识屈原醒。"
+ ],
+ "recite/3-69-5": [
+  "Xiaoxiao",
+  -16,
+  "绣倦佳人，慵把鸳鸯文作枕。"
+ ],
+ "recite/3-69-6": [
+  "Xiaoxiao",
+  -16,
+  "吮毫画者，思将孔雀写为屏。"
+ ],
+ "recite/3-70-0": [
+  "Xiaoxiao",
+  -16,
+  "行对坐，醉对醒，佩紫对纡青。"
+ ],
+ "recite/3-70-1": [
+  "Xiaoxiao",
+  -16,
+  "棋枰对笔架，雨雪对雷霆。"
+ ],
+ "recite/3-70-2": [
+  "Xiaoxiao",
+  -16,
+  "狂蛱蝶，小蜻蜓，水岸对沙汀。"
+ ],
+ "recite/3-70-3": [
+  "Xiaoxiao",
+  -16,
+  "天台孙绰赋，剑阁孟阳铭。"
+ ],
+ "recite/3-70-4": [
+  "Xiaoxiao",
+  -16,
+  "传信子卿千里雁，照书车胤一囊萤。"
+ ],
+ "recite/3-70-5": [
+  "Xiaoxiao",
+  -16,
+  "冉冉白云，夜半高遮千里月。"
+ ],
+ "recite/3-70-6": [
+  "Xiaoxiao",
+  -16,
+  "澄澄碧水，宵中寒映一天星。"
+ ],
+ "recite/3-71-0": [
+  "Xiaoxiao",
+  -16,
+  "书对史，传对经，鹦鹉对鹡鸰。"
+ ],
+ "recite/3-71-1": [
+  "Xiaoxiao",
+  -16,
+  "黄茅对白荻，绿草对青萍。"
+ ],
+ "recite/3-71-2": [
+  "Xiaoxiao",
+  -16,
+  "风绕铎，雨淋铃，水阁对山亭。"
+ ],
+ "recite/3-71-3": [
+  "Xiaoxiao",
+  -16,
+  "渚莲千朵白，岸柳两行青。"
+ ],
+ "recite/3-71-4": [
+  "Xiaoxiao",
+  -16,
+  "汉代宫中生秀柞，尧时阶畔长祥蓂。"
+ ],
+ "recite/3-71-5": [
+  "Xiaoxiao",
+  -16,
+  "一枰决胜，棋子分黑白。"
+ ],
+ "recite/3-71-6": [
+  "Xiaoxiao",
+  -16,
+  "半幅通灵，画色间丹青。"
+ ],
+ "recite/3-72-0": [
+  "Xiaoxiao",
+  -16,
+  "新对旧，降对升，白犬对苍鹰。"
+ ],
+ "recite/3-72-1": [
+  "Xiaoxiao",
+  -16,
+  "葛巾对藜杖，涧水对池冰。"
+ ],
+ "recite/3-72-2": [
+  "Xiaoxiao",
+  -16,
+  "张兔网，挂鱼罾，燕雀对鹍鹏。"
+ ],
+ "recite/3-72-3": [
+  "Xiaoxiao",
+  -16,
+  "炉中煎药火，窗下读书灯。"
+ ],
+ "recite/3-72-4": [
+  "Xiaoxiao",
+  -16,
+  "织锦逐梭成舞凤，画屏误笔作飞蝇。"
+ ],
+ "recite/3-72-5": [
+  "Xiaoxiao",
+  -16,
+  "宴客刘公，座上满斟三雅爵。"
+ ],
+ "recite/3-72-6": [
+  "Xiaoxiao",
+  -16,
+  "迎仙汉帝，宫中高插九光灯。"
+ ],
+ "recite/3-73-0": [
+  "Xiaoxiao",
+  -16,
+  "儒对士，佛对僧，面友对心朋。"
+ ],
+ "recite/3-73-1": [
+  "Xiaoxiao",
+  -16,
+  "春残对夏老，夜寝对晨兴。"
+ ],
+ "recite/3-73-2": [
+  "Xiaoxiao",
+  -16,
+  "千里马，九霄鹏，霞蔚对云蒸。"
+ ],
+ "recite/3-73-3": [
+  "Xiaoxiao",
+  -16,
+  "寒堆阴岭雪，春泮水池冰。"
+ ],
+ "recite/3-73-4": [
+  "Xiaoxiao",
+  -16,
+  "亚父愤生撞玉斗，周公誓死作金縢。"
+ ],
+ "recite/3-73-5": [
+  "Xiaoxiao",
+  -16,
+  "将军元晖，莫怪人讥为饿虎。"
+ ],
+ "recite/3-73-6": [
+  "Xiaoxiao",
+  -16,
+  "侍中卢昶，难逃世号作饥鹰。"
+ ],
+ "recite/3-74-0": [
+  "Xiaoxiao",
+  -16,
+  "规对矩，墨对绳，独步对同登。"
+ ],
+ "recite/3-74-1": [
+  "Xiaoxiao",
+  -16,
+  "吟哦对讽咏，访友对寻僧。"
+ ],
+ "recite/3-74-2": [
+  "Xiaoxiao",
+  -16,
+  "风绕屋，水襄陵，紫鹄对苍鹰。"
+ ],
+ "recite/3-74-3": [
+  "Xiaoxiao",
+  -16,
+  "鸟寒惊夜月，鱼暖上春冰。"
+ ],
+ "recite/3-74-4": [
+  "Xiaoxiao",
+  -16,
+  "扬子口中飞白凤，何郎鼻上集青蝇。"
+ ],
+ "recite/3-74-5": [
+  "Xiaoxiao",
+  -16,
+  "巨鲤跃池，翻几重之密藻。"
+ ],
+ "recite/3-74-6": [
+  "Xiaoxiao",
+  -16,
+  "颠猿饮涧，挂百尺之垂藤。"
+ ],
+ "recite/3-75-0": [
+  "Xiaoxiao",
+  -16,
+  "荣对辱，喜对忧，夜宴对春游。"
+ ],
+ "recite/3-75-1": [
+  "Xiaoxiao",
+  -16,
+  "燕关对楚水，蜀犬对吴牛。"
+ ],
+ "recite/3-75-2": [
+  "Xiaoxiao",
+  -16,
+  "茶敌睡，酒消愁，青眼对白头。"
+ ],
+ "recite/3-75-3": [
+  "Xiaoxiao",
+  -16,
+  "马迁修史记，孔子作春秋。"
+ ],
+ "recite/3-75-4": [
+  "Xiaoxiao",
+  -16,
+  "适兴子猷常泛棹，思归王粲强登楼。"
+ ],
+ "recite/3-75-5": [
+  "Xiaoxiao",
+  -16,
+  "窗下佳人，妆罢重将金插鬓。"
+ ],
+ "recite/3-75-6": [
+  "Xiaoxiao",
+  -16,
+  "筵前舞妓，曲终还要锦缠头。"
+ ],
+ "recite/3-76-0": [
+  "Xiaoxiao",
+  -16,
+  "唇对齿，角对头，策马对骑牛。"
+ ],
+ "recite/3-76-1": [
+  "Xiaoxiao",
+  -16,
+  "毫尖对笔底，绮阁对雕镂。"
+ ],
+ "recite/3-76-2": [
+  "Xiaoxiao",
+  -16,
+  "杨柳岸，荻芦洲，语燕对啼鸠。"
+ ],
+ "recite/3-76-3": [
+  "Xiaoxiao",
+  -16,
+  "客乘金络马，人泛木兰舟。"
+ ],
+ "recite/3-76-4": [
+  "Xiaoxiao",
+  -16,
+  "绿野耕夫春举耜，碧池渔父晚垂钩。"
+ ],
+ "recite/3-76-5": [
+  "Xiaoxiao",
+  -16,
+  "波浪千层，喜见蛟龙得水。"
+ ],
+ "recite/3-76-6": [
+  "Xiaoxiao",
+  -16,
+  "云霄万里，惊看鵰鹗横秋。"
+ ],
+ "recite/3-77-0": [
+  "Xiaoxiao",
+  -16,
+  "庵对寺，殿对楼，酒艇对渔舟。"
+ ],
+ "recite/3-77-1": [
+  "Xiaoxiao",
+  -16,
+  "金龙对彩凤，豮豕对童牛。"
+ ],
+ "recite/3-77-2": [
+  "Xiaoxiao",
+  -16,
+  "王郎帽，苏子裘，四季对三秋。"
+ ],
+ "recite/3-77-3": [
+  "Xiaoxiao",
+  -16,
+  "峰峦扶地秀，江汉接天流。"
+ ],
+ "recite/3-77-4": [
+  "Xiaoxiao",
+  -16,
+  "一湾绿水渔村小，万里青山佛寺幽。"
+ ],
+ "recite/3-77-5": [
+  "Xiaoxiao",
+  -16,
+  "龙马呈河，羲皇阐微而画卦。"
+ ],
+ "recite/3-77-6": [
+  "Xiaoxiao",
+  -16,
+  "神龟出洛，禹王取法以陈畴。"
+ ],
+ "recite/3-78-0": [
+  "Xiaoxiao",
+  -16,
+  "眉对目，口对心，锦瑟对瑶琴。"
+ ],
+ "recite/3-78-1": [
+  "Xiaoxiao",
+  -16,
+  "晓耕对寒钓，晚笛对秋砧。"
+ ],
+ "recite/3-78-2": [
+  "Xiaoxiao",
+  -16,
+  "松郁郁，竹森森，闵损对曾参。"
+ ],
+ "recite/3-78-3": [
+  "Xiaoxiao",
+  -16,
+  "秦王亲击缶，虞帝自挥琴。"
+ ],
+ "recite/3-78-4": [
+  "Xiaoxiao",
+  -16,
+  "三献卞和尝泣玉，四知杨震固辞金。"
+ ],
+ "recite/3-78-5": [
+  "Xiaoxiao",
+  -16,
+  "寂寂秋朝，庭叶因霜摧嫩色。"
+ ],
+ "recite/3-78-6": [
+  "Xiaoxiao",
+  -16,
+  "沉沉春夜，砌花随月转清阴。"
+ ],
+ "recite/3-79-0": [
+  "Xiaoxiao",
+  -16,
+  "前对后，古对今，野兽对山禽。"
+ ],
+ "recite/3-79-1": [
+  "Xiaoxiao",
+  -16,
+  "犍牛对牝马，水浅对山深。"
+ ],
+ "recite/3-79-2": [
+  "Xiaoxiao",
+  -16,
+  "曾点瑟，戴逵琴，璞玉对浑金。"
+ ],
+ "recite/3-79-3": [
+  "Xiaoxiao",
+  -16,
+  "艳红花弄色，浓绿柳敷阴。"
+ ],
+ "recite/3-79-4": [
+  "Xiaoxiao",
+  -16,
+  "不雨汤王方剪爪，有风楚子正披襟。"
+ ],
+ "recite/3-79-5": [
+  "Xiaoxiao",
+  -16,
+  "书生惜壮岁韶华，寸阴尺璧。"
+ ],
+ "recite/3-79-6": [
+  "Xiaoxiao",
+  -16,
+  "游子爱良宵光景，一刻千金。"
+ ],
+ "recite/3-80-0": [
+  "Xiaoxiao",
+  -16,
+  "丝对竹，剑对琴，素志对丹心。"
+ ],
+ "recite/3-80-1": [
+  "Xiaoxiao",
+  -16,
+  "千愁对一醉，虎啸对龙吟。"
+ ],
+ "recite/3-80-2": [
+  "Xiaoxiao",
+  -16,
+  "子罕玉，不疑金，往古对来今。"
+ ],
+ "recite/3-80-3": [
+  "Xiaoxiao",
+  -16,
+  "天寒邹吹律，岁旱傅为霖。"
+ ],
+ "recite/3-80-4": [
+  "Xiaoxiao",
+  -16,
+  "渠说子规为帝魄，侬知孔雀是家禽。"
+ ],
+ "recite/3-80-5": [
+  "Xiaoxiao",
+  -16,
+  "屈子沉江，处处舟中争系糉。"
+ ],
+ "recite/3-80-6": [
+  "Xiaoxiao",
+  -16,
+  "牛郎渡渚，家家台上竞穿针。"
+ ],
+ "recite/3-81-0": [
+  "Xiaoxiao",
+  -16,
+  "千对百，两对三，地北对天南。"
+ ],
+ "recite/3-81-1": [
+  "Xiaoxiao",
+  -16,
+  "佛堂对仙洞，道院对禅庵。"
+ ],
+ "recite/3-81-2": [
+  "Xiaoxiao",
+  -16,
+  "山泼黛，水浮蓝，雪岭对云潭。"
+ ],
+ "recite/3-81-3": [
+  "Xiaoxiao",
+  -16,
+  "凤飞方翙翙，虎视已眈眈。"
+ ],
+ "recite/3-81-4": [
+  "Xiaoxiao",
+  -16,
+  "窗下书生时讽咏，筵前酒客日耽酣。"
+ ],
+ "recite/3-81-5": [
+  "Xiaoxiao",
+  -16,
+  "白草满郊，秋日牧征人之马。"
+ ],
+ "recite/3-81-6": [
+  "Xiaoxiao",
+  -16,
+  "绿桑盈亩，春时供农妇之蚕。"
+ ],
+ "recite/3-82-0": [
+  "Xiaoxiao",
+  -16,
+  "将对欲，可对堪，德被对恩覃。"
+ ],
+ "recite/3-82-1": [
+  "Xiaoxiao",
+  -16,
+  "权衡对尺度，雪寺对云庵。"
+ ],
+ "recite/3-82-2": [
+  "Xiaoxiao",
+  -16,
+  "安邑枣，洞庭柑，不愧对无惭。"
+ ],
+ "recite/3-82-3": [
+  "Xiaoxiao",
+  -16,
+  "魏征能直谏，王衍善清谈。"
+ ],
+ "recite/3-82-4": [
+  "Xiaoxiao",
+  -16,
+  "紫梨摘去从山北，丹荔传来自海南。"
+ ],
+ "recite/3-82-5": [
+  "Xiaoxiao",
+  -16,
+  "攘鸡非君子所为，但当月一。"
+ ],
+ "recite/3-82-6": [
+  "Xiaoxiao",
+  -16,
+  "养狙是山公之智，止用朝三。"
+ ],
+ "recite/3-83-0": [
+  "Xiaoxiao",
+  -16,
+  "中对外，北对南，贝母对宜男。"
+ ],
+ "recite/3-83-1": [
+  "Xiaoxiao",
+  -16,
+  "移山对浚井，谏苦对言甘。"
+ ],
+ "recite/3-83-2": [
+  "Xiaoxiao",
+  -16,
+  "千取百，二为三，魏尚对周堪。"
+ ],
+ "recite/3-83-3": [
+  "Xiaoxiao",
+  -16,
+  "海门翻夕浪，山市拥晴岚。"
+ ],
+ "recite/3-83-4": [
+  "Xiaoxiao",
+  -16,
+  "新缔直投公子纻，旧交犹脱馆人骖。"
+ ],
+ "recite/3-83-5": [
+  "Xiaoxiao",
+  -16,
+  "文达淹通，已咏冰兮寒过水。"
+ ],
+ "recite/3-83-6": [
+  "Xiaoxiao",
+  -16,
+  "永和博雅，可知青者胜于蓝。"
+ ],
+ "recite/3-84-0": [
+  "Xiaoxiao",
+  -16,
+  "悲对乐，爱对嫌，玉兔对银蟾。"
+ ],
+ "recite/3-84-1": [
+  "Xiaoxiao",
+  -16,
+  "醉侯对诗史，眼底对眉尖。"
+ ],
+ "recite/3-84-2": [
+  "Xiaoxiao",
+  -16,
+  "风飁飁，雨绵绵，李苦对瓜甜。"
+ ],
+ "recite/3-84-3": [
+  "Xiaoxiao",
+  -16,
+  "画堂施锦帐，酒市舞青帘。"
+ ],
+ "recite/3-84-4": [
+  "Xiaoxiao",
+  -16,
+  "横槊赋诗传孟德，引壶酌酒尚陶潜。"
+ ],
+ "recite/3-84-5": [
+  "Xiaoxiao",
+  -16,
+  "两曜迭明，日东生而月西出。"
+ ],
+ "recite/3-84-6": [
+  "Xiaoxiao",
+  -16,
+  "五行式序，水下润而火上炎。"
+ ],
+ "recite/3-85-0": [
+  "Xiaoxiao",
+  -16,
+  "如对似，减对添，绣幕对朱帘。"
+ ],
+ "recite/3-85-1": [
+  "Xiaoxiao",
+  -16,
+  "探珠对献玉，鹭立对鱼潜。"
+ ],
+ "recite/3-85-2": [
+  "Xiaoxiao",
+  -16,
+  "玉屑饭，水晶盐，手剑对腰镰。"
+ ],
+ "recite/3-85-3": [
+  "Xiaoxiao",
+  -16,
+  "燕巢依邃阁，蛛网挂虚檐。"
+ ],
+ "recite/3-85-4": [
+  "Xiaoxiao",
+  -16,
+  "夺槊至三唐敬德，弈棋第一晋王恬。"
+ ],
+ "recite/3-85-5": [
+  "Xiaoxiao",
+  -16,
+  "南浦客归，湛湛春波千顷净。"
+ ],
+ "recite/3-85-6": [
+  "Xiaoxiao",
+  -16,
+  "西楼人悄，弯弯夜月一钩纤。"
+ ],
+ "recite/3-86-0": [
+  "Xiaoxiao",
+  -16,
+  "逢对遇，仰对瞻，市井对闾阎。"
+ ],
+ "recite/3-86-1": [
+  "Xiaoxiao",
+  -16,
+  "投簪对结绶，握发对掀髯。"
+ ],
+ "recite/3-86-2": [
+  "Xiaoxiao",
+  -16,
+  "张绣幕，卷珠帘，石碏对江淹。"
+ ],
+ "recite/3-86-3": [
+  "Xiaoxiao",
+  -16,
+  "宵征方肃肃，夜饮已厌厌。"
+ ],
+ "recite/3-86-4": [
+  "Xiaoxiao",
+  -16,
+  "心褊小人长戚戚，礼多君子屡谦谦。"
+ ],
+ "recite/3-86-5": [
+  "Xiaoxiao",
+  -16,
+  "美刺殊文，备三百五篇诗咏。"
+ ],
+ "recite/3-86-6": [
+  "Xiaoxiao",
+  -16,
+  "吉凶异画，变六十四卦爻占。"
+ ],
+ "recite/3-87-0": [
+  "Xiaoxiao",
+  -16,
+  "清对浊，苦对咸，一启对三缄。"
+ ],
+ "recite/3-87-1": [
+  "Xiaoxiao",
+  -16,
+  "烟蓑对雨笠，月榜对风帆。"
+ ],
+ "recite/3-87-2": [
+  "Xiaoxiao",
+  -16,
+  "莺现缓，燕呢喃，柳杞对松杉。"
+ ],
+ "recite/3-87-3": [
+  "Xiaoxiao",
+  -16,
+  "情深悲素扇，泪痛湿青衫。"
+ ],
+ "recite/3-87-4": [
+  "Xiaoxiao",
+  -16,
+  "汉室既能分四姓，周朝何用叛三监。"
+ ],
+ "recite/3-87-5": [
+  "Xiaoxiao",
+  -16,
+  "破的而探牛心，豪矜王济。"
+ ],
+ "recite/3-87-6": [
+  "Xiaoxiao",
+  -16,
+  "竖竿以挂犊鼻，贫笑阮咸。"
+ ],
+ "recite/3-88-0": [
+  "Xiaoxiao",
+  -16,
+  "能对否，圣对贤，卫瓘对浑瑊。"
+ ],
+ "recite/3-88-1": [
+  "Xiaoxiao",
+  -16,
+  "雀罗对鱼网，翠演对苍岩。"
+ ],
+ "recite/3-88-2": [
+  "Xiaoxiao",
+  -16,
+  "红罗帐，白布衫，笔格对书函。"
+ ],
+ "recite/3-88-3": [
+  "Xiaoxiao",
+  -16,
+  "蕊香蜂竞采，泥软燕争衔。"
+ ],
+ "recite/3-88-4": [
+  "Xiaoxiao",
+  -16,
+  "凶孽誓清闻祖逖，王家能义有巫咸。"
+ ],
+ "recite/3-88-5": [
+  "Xiaoxiao",
+  -16,
+  "溪叟新居，渔舍清幽临水岸。"
+ ],
+ "recite/3-88-6": [
+  "Xiaoxiao",
+  -16,
+  "山僧久隐，梵宫寂寞倚云岩。"
+ ],
+ "recite/3-89-0": [
+  "Xiaoxiao",
+  -16,
+  "冠对带，帽对衫，议鲠对言谗。"
+ ],
+ "recite/3-89-1": [
+  "Xiaoxiao",
+  -16,
+  "行舟对御马，俗弊对民岩。"
+ ],
+ "recite/3-89-2": [
+  "Xiaoxiao",
+  -16,
+  "鼠且硕，兔多毚，史册对书缄。"
+ ],
+ "recite/3-89-3": [
+  "Xiaoxiao",
+  -16,
+  "塞城闻奏角，江浦认归帆。"
+ ],
+ "recite/3-89-4": [
+  "Xiaoxiao",
+  -16,
+  "河水一源形弥弥，泰山万仞势岩岩。"
+ ],
+ "recite/3-89-5": [
+  "Xiaoxiao",
+  -16,
+  "郑为武公，赋缁衣而美德。"
+ ],
+ "recite/3-89-6": [
+  "Xiaoxiao",
+  -16,
+  "周因巷伯，歌贝锦以伤谗。"
+ ],
+ "narration/verseHome": [
+  "Xiaoyi",
+  -6,
+  "今天，想听哪一首呀？"
+ ],
+ "narration/verseNext": [
+  "Xiaoyi",
+  -6,
+  "听一听，你能接上下一句吗？"
+ ],
+ "narration/verseAgain": [
+  "Xiaoyi",
+  -6,
+  "听听看，再选一句吧。"
+ ],
+ "narration/praise1": [
+  "Yunxia",
+  -7,
+  "没错！"
+ ],
+ "narration/praise2": [
+  "Xiaoyi",
+  -7,
+  "真棒！"
+ ],
+ "narration/praise3": [
+  "Yunxia",
+  -7,
+  "答对喽！"
+ ],
+ "narration/hint1": [
+  "Xiaoyi",
+  -8,
+  "不急，慢慢来。"
+ ],
+ "narration/hint2": [
+  "Yunxia",
+  -7,
+  "再试一次吧！"
+ ],
+ "narration/star1": [
+  "Yunxia",
+  -6,
+  "快看，星星亮啦！"
+ ],
+ "narration/star2": [
+  "Xiaoyi",
+  -6,
+  "耶！我们做到了！"
+ ]
+}

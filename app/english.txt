@@ -1,0 +1,8 @@
+水果 🍎apple苹果 🍌banana香蕉 🍇grapes葡萄 🍉watermelon西瓜 🍓strawberry草莓 🍊orange橙子
+动物 🐱cat猫 🐶dog狗 🐰rabbit兔子 🦊fox狐狸 🐘elephant大象 🐼panda熊猫
+颜色 🔴red红色 🟡yellow黄色 🔵blue蓝色 🟢green绿色 🟣purple紫色 ⚫black黑色
+食物 🥛milk牛奶 🍞bread面包 🥚egg鸡蛋 🧀cheese奶酪 🍚rice米饭 🍰cake蛋糕
+身体 👁️eye眼睛 👂ear耳朵 👃nose鼻子 👄mouth嘴巴 ✋hand手 🦶foot脚
+交通 🚗car汽车 🚌bus公交车 🚲bike自行车 🚂train火车 ✈️plane飞机 🚢ship轮船
+自然 ☀️sun太阳 🌙moon月亮 ⭐star星星 🌧️rain雨 🌈rainbow彩虹 🌳tree树
+玩具 🧸teddy玩具熊 ⚽ball球 🪁kite风筝 🥁drum鼓 🪀yo-yo悠悠球 🎲dice骰子

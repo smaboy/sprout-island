@@ -1,0 +1,34 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <background>
+        <aapt:attr name="android:drawable">
+            <shape android:shape="rectangle">
+                <gradient android:angle="270" android:startColor="#27BBDD" android:endColor="#64EFBC"/>
+            </shape>
+        </aapt:attr>
+    </background>
+    <foreground>
+        <aapt:attr name="android:drawable">
+            <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+                <!-- Ears and sprout -->
+                <path android:fillColor="#F6A345" android:strokeColor="#FFF6D7" android:strokeWidth="2"
+                    android:pathData="M34,35a10,10 0,1 1,0 20a10,10 0,1 1,0 -20M74,35a10,10 0,1 1,0 20a10,10 0,1 1,0 -20"/>
+                <path android:fillColor="#B85A29" android:pathData="M34,40a5,5 0,1 1,0 10a5,5 0,1 1,0 -10M74,40a5,5 0,1 1,0 10a5,5 0,1 1,0 -10"/>
+                <path android:fillColor="#74C82B" android:strokeColor="#FFF6D7" android:strokeWidth="1.6" android:strokeLineJoin="round"
+                    android:pathData="M53,38C45,38 40,33 40,27Q50,26 54,33Q57,22 69,23Q69,34 56,37L56,42H53Z"/>
+                <path android:fillColor="#C6EF48" android:pathData="M55,34Q59,24 68,24Q60,27 55,34M42,28Q50,28 52,35Z"/>
+                <!-- Face -->
+                <path android:strokeColor="#FFF6D7" android:strokeWidth="2"
+                    android:pathData="M54,36C72,36 81,48 81,62C81,76 70,83 54,83C38,83 27,76 27,62C27,48 36,36 54,36Z">
+                    <aapt:attr name="android:fillColor">
+                        <gradient android:startX="54" android:startY="36" android:endX="54" android:endY="83" android:startColor="#FFCB67" android:endColor="#E67C28"/>
+                    </aapt:attr>
+                </path>
+                <path android:fillColor="#FF9476" android:pathData="M31,64a5,3.5 0,1 0,10 0a5,3.5 0,1 0,-10 0M67,64a5,3.5 0,1 0,10 0a5,3.5 0,1 0,-10 0"/>
+                <path android:fillColor="#FFF1CC" android:pathData="M54,56C62,56 69,63 69,69C69,82 39,82 39,69C39,63 46,56 54,56Z"/>
+                <path android:fillColor="#4A261A" android:pathData="M38,56a3.7,4.8 0,1 0,7.4 0a3.7,4.8 0,1 0,-7.4 0M62.6,56a3.7,4.8 0,1 0,7.4 0a3.7,4.8 0,1 0,-7.4 0M49,61C49,58 59,58 59,61C59,66 49,66 49,61M47,66Q54,69 61,66C60,78 48,78 47,66Z"/>
+                <path android:fillColor="#FF7879" android:pathData="M49.5,72Q54,68 58.5,72Q54,77 49.5,72"/>
+                <path android:fillColor="#FFFFFF" android:pathData="M39.5,54a1.4,1.4 0,1 0,2.8 0a1.4,1.4 0,1 0,-2.8 0M64,54a1.4,1.4 0,1 0,2.8 0a1.4,1.4 0,1 0,-2.8 0"/>
+            </vector>
+        </aapt:attr>
+    </foreground>
+</adaptive-icon>
