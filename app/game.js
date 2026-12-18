@@ -94,11 +94,16 @@ function modal(title,options,cancelIndex=0){
 function pause(){
   modal('休息一下吧',[['回小岛',()=>go(0)],['继续玩',()=>{if(sound&&audio.src&&!audio.ended)audio.play().catch(()=>{})}]],1)
 }
-function win(retry=()=>go(page),more){
+function win(retry=()=>go(page),more,flower){
   busy=true
   progress.rounds++;saveProgress()
   stars++
   try{localStorage.sproutStars=stars}catch{}
+  if(flower){
+    modal('<span class="blossom">'+flower+'</span>花开啦！获得一颗星星',[['看花园',more],['再种一朵',retry]])
+    if(sound)speak('bloom')
+    return
+  }
   modal('🌟 太棒啦！获得一颗星星',[['回小岛',()=>go(0)],['再玩一次',retry],...(more?[['继续',more]]:[])])
   speak('celebrate')
 }
@@ -122,8 +127,9 @@ function go(p,n=0){
       places.append(button(s,0,0,0,0,()=>open[i](),'place'))
     })
     button('家长中心',79,3,17,10,family,'settings').textContent='⚙︎ 家长'
-    button('☀️ 今日学习',15,16,33,11,today,'startDay')
-    button('📜 古诗国学',52,16,33,11,verseHome,'startDay scrollEntry')
+    button('☀️ 今日学习',4,16,29,11,today,'startDay')
+    button('🌷 听音花园',35.5,16,29,11,()=>garden(true),'startDay gardenEntry')
+    button('📜 古诗国学',67,16,29,11,verseHome,'startDay scrollEntry')
     if(progress.level===null)chooseAge()
     return
   }

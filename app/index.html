@@ -71,8 +71,35 @@ body .place{position:relative;left:auto!important;top:auto!important;width:min(9
 .place:nth-child(6):before{content:"🧩";display:grid;place-items:center;background:radial-gradient(circle,#fffbcc,#ffcb65 80%)!important;font-size:min(10cqw,16vh)}
 .startDay{color:white;background:linear-gradient(#ffad37,#f47711);box-shadow:0 .55cqw #c55814,0 .8cqw 1cqw #147c7950;text-shadow:0 .18cqw #a84411}
 .scrollEntry{background:linear-gradient(#169f91,#007769);box-shadow:0 .55cqw #075d57,0 .8cqw 1cqw #147c7950;text-shadow:0 .18cqw #096054}
-.tall .startDay{top:13%!important;height:10%!important;width:43%!important;left:5%!important;font-size:5vw}
-.tall .scrollEntry{left:52%!important}
+.gardenEntry{background:linear-gradient(#ee7395,#d4436a);box-shadow:0 .55cqw #a72851,0 .8cqw 1cqw #147c7950;text-shadow:0 .18cqw #98254f}
+.tall .startDay{top:13%!important;height:10%!important;width:30%!important;left:3%!important;font-size:4.15vw}
+.tall .gardenEntry{left:35%!important}
+.tall .scrollEntry{left:67%!important}
+.library.garden{background:radial-gradient(ellipse at 18% 105%,#85d478 0 32%,transparent 32.3%),radial-gradient(ellipse at 91% 98%,#b7e878 0 35%,transparent 35.3%),linear-gradient(#67d7ec,#ddfff1 59%,#ffedaa 60%);box-shadow:inset 0 0 0 .65cqw #2caba6;color:#185e60}
+.garden:before{background:radial-gradient(circle at 25% 22%,#fff8bc 0 6%,transparent 6.2%),radial-gradient(ellipse 13% 4% at 80% 26%,#ffffffa8 95%,transparent)}
+.beds{--cols:3}
+.garden .bed{border-radius:3cqw;border:.4cqw solid white;background:linear-gradient(#fffefa,#fff6ce);box-shadow:0 .65cqw #de9e54,0 1cqw 1cqw #245d462b;font-size:2.8cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5cqw}
+.bed span{font-size:min(7cqw,11vh);line-height:1.12}
+.bed small{white-space:pre;font-size:1.98cqw;background:#daf5df;padding:.3cqw 1.6cqw;border-radius:4cqw}
+.seedling,.drops,.gardenTip{background:none;box-shadow:none}
+.seedling{font-size:min(13cqw,19vh);transform:scale(var(--growth));transform-origin:center bottom;transition:transform .45s}
+.seedling:after{content:"";position:absolute;bottom:-3%;width:62%;height:14%;border-radius:50%;background:#93562b;z-index:-1}
+.seedling.watered:before{position:absolute;content:"💧";font-size:5cqw;animation:drip .85s both}
+@keyframes drip{from{transform:translate(30%,-190%)}to{transform:translate(30%,60%);opacity:0}}
+.drops{font-size:4cqw;color:#3f918e;letter-spacing:.55cqw}
+.petals{position:absolute;display:grid;grid-template-columns:repeat(var(--choices),minmax(0,1fr));gap:2.5cqw}
+.petals .petal{position:relative;left:auto!important;top:auto!important;width:100%!important;height:100%!important;min-height:0;min-width:0;background:#fffdf3;border:.5cqw solid white;border-radius:4cqw;box-shadow:0 .7cqw #e6a455,0 1.1cqw 1cqw #4d691d33;font-size:min(12cqw,19vh)}
+.petal:disabled{opacity:.46}
+.gardenTip{color:#265430;font-size:2.5cqw}
+.blossom{display:block;font-size:12cqw;animation:pop .45s}
+.tall .bed{font-size:5vw;gap:1vw}
+.tall .bed span{font-size:min(12vw,8vh)}
+.tall .bed small{font-size:3.45vw}
+.tall .count4{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr)}
+.tall .petals:not(.count4){top:55%!important;height:26%!important}
+.tall .petal{font-size:min(17vw,11vh)}
+.tall .gardenTip,.tall .garden button.active{font-size:4.5vw}
+@media(prefers-reduced-motion:reduce){.seedling,.seedling.watered:before,.blossom{animation:none;transition:none}}
 .tall .place:nth-child(6):before{font-size:min(17vw,10vh)}
 .home .places .place:active{transform:translateY(.4cqw);filter:brightness(1.08)}
 article{max-width:94%;max-height:96%;overflow:auto}

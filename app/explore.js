@@ -103,6 +103,102 @@ function today(){
   const due=reviewItems().filter(isDue)
   button(due.length?'🌱 复习提醒 · '+due.length+' 项':'📖 温习一下',15,80,70,15,()=>reviewLesson(today),'active')
 }
+const flowers=['🌻','🌷','🌺','🌼','🪷','🌹']
+function plotFor(i){
+  const level=progress.level
+  const plots=progress.garden??={}
+  const id=level+'-'+i
+  return plots[id]??={flowers:0,step:0,deck:[]}
+}
+function garden(intro=false){
+  const plots=explore.groups.map((_,i)=>plotFor(i))
+  const count=plots.filter(p=>p.flowers>0).length
+  lessonScreen('听音花园 · 已开花 '+count+' / 6',()=>go(0))
+  game.classList.add('garden')
+  const field=box(document.createElement('div'),4,16,92,69)
+  field.className='activityGrid beds'
+  explore.groups.forEach(([name,cards],i)=>{
+    const {flowers:total,step}=plots[i]
+    const b=button(name,0,0,0,0,()=>water(i),'bed')
+    const art=document.createElement('span')
+    art.textContent=cards[0][0]
+    const label=document.createElement('small')
+    label.textContent=(total?flowers[i]+' × '+total:'🌱')+'   💧 '+step+'/'+(3+progress.level)
+    b.prepend(art);b.append(label);field.append(b)
+  })
+  const help=button(sound?'🔊 听玩法 · 选一块花田':'看图配对 · 选一块花田',21,88,58,9,()=>{
+    if(sound)speak('garden')
+    else hint('找出相同的图片，给小苗浇水')
+  },'active')
+  if(intro&&sound)help.click()
+}
+function water(i){
+  const [name,cards]=explore.groups[i],p=plotFor(i)
+  const size=progress.level+2,total=size+1
+  // Finish the whole theme before recycling a word, even across visits.
+  if(!p.deck.length){
+    p.deck=shuffled(cards.map((_,j)=>j))
+    if(p.deck[0]===p.last)p.deck.reverse()
+    saveProgress()
+  }
+  const target=cards[p.deck[0]]
+  const options=shuffled([target,...shuffled(cards.filter(c=>c!==target)).slice(0,size-1)])
+  console.assert(options.length===size&&new Set(options).size===size&&options.includes(target))
+  const [icon,c,word]=target
+  lessonScreen(name+' · '+(p.step+1)+' / '+total,()=>garden())
+  game.classList.add('garden')
+  const plant=badge('🌱',6,16,29,29)
+  plant.className='badge seedling'
+  const drops=badge('',34,16,58,10)
+  drops.classList.add('drops')
+  function grow(){
+    drops.textContent='💧'.repeat(p.step)+'○'.repeat(total-p.step)
+    plant.style.setProperty('--growth',.6+.4*p.step/total)
+  }
+  grow()
+  const prompt=button(sound?'🔊 再听一次':icon+'  找一样的',36,29,54,14,listen,'active listenAgain')
+  function listen(){
+    if(sound)speak('pic'+c)
+    else prompt.textContent=icon+'  '+word
+  }
+  const grid=box(document.createElement('div'),5,49,90,39)
+  grid.className='petals count'+size
+  grid.style.setProperty('--choices',size)
+  badge(sound?'听一听，点图片给小苗浇水':'找一找，点相同的图片',12,90,76,7).className='badge gardenTip'
+  let missed=false
+  options.forEach(row=>{
+    const b=button(row[0],0,0,0,0,()=>{
+      const ok=row===target
+      record('听图 · '+c,ok)
+      if(!ok){
+        b.disabled=true
+        b.classList.add('shake')
+        if(missed||size===2)prompt.textContent=icon+'  '+word
+        else prompt.textContent='🔊 '+word
+        missed=true
+        if(sound)speak('try',listen)
+        return
+      }
+      b.classList.add('heard')
+      prompt.textContent=c+' · '+word
+      p.last=p.deck.shift()
+      p.step++
+      grow()
+      plant.classList.add('watered')
+      if(p.step===total){
+        p.flowers++;p.step=0
+        plant.textContent=flowers[i]
+        win(()=>water(i),()=>garden(),flowers[i])
+      }else{
+        saveProgress()
+        afterSpeech(p.step===1?'water':'right',()=>water(i))
+      }
+    },'petal')
+    b.setAttribute('aria-label',row[2])
+    grid.append(b)
+  })
+  listen()
+}
 function pictureWords(){
   menu('看图识字 · 60 字',explore.groups.map(([title,list],i)=>[list[0][0],title,()=>wordShelf(i)]),()=>charShelf())
 }

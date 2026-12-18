@@ -2,23 +2,33 @@
 
 面向 3～6 岁孩子的离线启蒙应用。选一个年龄段，从「今日学习」开始，或在小岛上自由探索。学习记录和星星保存在当前设备，平台之间不自动同步。
 
-**[下载 V1.5](https://github.com/smaboy/sprout-island/releases/tag/v1.5.0)** · **[观看或下载带配音演示 · 32 秒](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
+**[下载 V1.6](https://github.com/smaboy/sprout-island/releases/tag/v1.6.0)** · **[观看或下载带配音演示 · 27 秒](https://github.com/smaboy/sprout-island/releases/download/v1.6.0/Sprout-v1.6.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
 
-[![点击下载演示，从小岛首页进入看图识字与古诗跟读](docs/screenshots/island.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-demo.mp4)
+[![点击下载听音花园演示](docs/screenshots/island.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.6.0/Sprout-v1.6.0-demo.mp4)
+
+## V1.6 听音花园
+
+点首页中间的粉色按钮，选一块花田。听到“星星”，就点星星给小苗浇水。每轮完成 3～5 题，收获一朵花和一颗星。选错后会提示，可以重试。静音时可以找相同的图。
+
+| 六个主题，60 组图词 | 答对后小苗长高 |
+| --- | --- |
+| ![小动物与大自然各收获一朵花](docs/screenshots/garden.jpg) | ![大自然第三题](docs/screenshots/watering.jpg) |
+
+[版本路线图与分龄玩法](docs/ROADMAP.md) · [上一版 V1.5](https://github.com/smaboy/sprout-island/releases/tag/v1.5.0)
 
 ## 选择平台
 
 登录有仓库访问权限的 GitHub 账号后，按设备选择一个文件即可。
 
-| 平台 | V1.5 成品 | 运行方式 |
+| 平台 | V1.6 成品 | 运行方式 |
 | --- | --- | --- |
-| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
-| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
-| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.5.0/Sprout-v1.5.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
+| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.6.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
+| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.6.0/Sprout-v1.6.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
+| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.6.0/Sprout-v1.6.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
 
 ## 界面与演示
 
-以下截图来自 V1.5 的 H5 平板布局。点击上方封面获取 MP4，视频从选择年龄开始，带孩子认识「山」，再听《咏鹅》逐句朗读。
+上方图片来自 V1.6 iPad mini 模拟器。点击封面下载由操作截图与应用内配音合成的玩法短片。下面是 V1.5 H5 版的课程示例。
 
 | 今日学习 · 三个小任务 | 看图识字 · 大自然 |
 | --- | --- |
@@ -50,7 +60,7 @@ node --version
 ```bash
 node build.mjs
 open dist/index.html
-(cd dist && zip -q Sprout-v1.5.0-H5.zip index.html)
+(cd dist && zip -q Sprout-v1.6.0-H5.zip index.html)
 ```
 
 Windows 或 Linux 上运行第一条命令后，直接用 Chrome 或 Edge 打开 `dist/index.html`。图片、课程和配音已内嵌，只需分享这个 HTML 文件。源码目录里的 `app/index.html` 是模板。首次打开时需要加载较大的内嵌资源。
@@ -89,7 +99,7 @@ adb shell monkey -p com.sproutisland.play 1
 
 ### iOS 模拟器
 
-V1.5 的模拟器包已更新至构建号 17，修复启动白屏和桌面图标缺失。请使用主分支源码构建，原始 `v1.5.0` 标签不含这两项修复。
+V1.6 模拟器构建号为 18，包含小熊图标。iPad mini 模拟器首次启动曾短暂显示白屏，之后正常进入年龄选择页。
 
 需要 Apple 芯片 Mac、完整 Xcode 和已安装的 iOS 16 或更高版本模拟器运行时。用 Xcode 打开 Simulator，启动一台 iPhone 或 iPad，保持只有这台模拟器处于 Booted 状态。
 
@@ -99,10 +109,14 @@ codesign --verify --strict dist/Sprout.app
 xcrun simctl list devices booted
 xcrun simctl install booted dist/Sprout.app
 xcrun simctl launch booted com.sproutisland.play
-(cd dist && zip -qr Sprout-v1.5.0-iOS-Simulator-arm64.zip Sprout.app)
+(cd dist && zip -qr Sprout-v1.6.0-iOS-Simulator-arm64.zip Sprout.app)
 ```
 
 脚本将课程、图片和配音分开打包，减小启动页体积，并从 `ios/AppIcon.svg` 生成 iPhone 和 iPad 的小熊图标。已下载模拟器压缩包的用户可直接拖入解压后的 `Sprout.app`。实体 iPhone 和 iPad 需要另行构建、配置开发者签名和描述文件，本次未提供真机 IPA。
+
+## V1.6 验证范围
+
+iPad mini 模拟器（iOS 27.2）横屏、3～4 岁模式下验证了启动和入口、答错重试、答对浇水、中途重启续玩、开花及重启保留收藏。系统录音未获授权，未确认实际出声。Android 和 H5 已构建，未在本轮做交互验收。既有数据升级、其他年龄、竖屏和静音模式仍待实测。
 
 ## 目录和配音
 

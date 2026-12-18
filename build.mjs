@@ -63,7 +63,7 @@ assert.equal(Object.keys(pictures).length*3,stories.length)
 assert.equal(stories[40][2],'曹冲称象')
 const explore=JSON.parse(input('explore.json'))
 const picKeys=[]
-const lessonKeys=['magic','review','scene','praise1','praise2','praise3','hint1','hint2','star1','star2']
+const lessonKeys=['garden','bloom','water','magic','review','scene','praise1','praise2','praise3','hint1','hint2','star1','star2']
 for(const [i,group] of explore.groups.entries()){
   const sentences=explore.sentences[i].split(' ')
   assert.equal(sentences.length,10)
