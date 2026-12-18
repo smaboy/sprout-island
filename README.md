@@ -37,10 +37,10 @@
 
 ## 从源码构建和运行
 
-先下载并解压 [V1.5 源码](https://github.com/smaboy/sprout-island/archive/refs/tags/v1.5.0.zip)，或用已获私有仓库访问权限的 Git 账号克隆。以下命令以 macOS 为例，在包含 `build.mjs` 的项目根目录执行。三个平台共用 Node.js 22 和本地课程资源，无需安装 npm 依赖。
+先下载并解压 [主分支源码](https://github.com/smaboy/sprout-island/archive/refs/heads/main.zip)，或用已获私有仓库访问权限的 Git 账号克隆。以下命令以 macOS 为例，在包含 `build.mjs` 的项目根目录执行。三个平台共用 Node.js 22 和本地课程资源，无需安装 npm 依赖。
 
 ```bash
-git clone --branch v1.5.0 --depth 1 https://github.com/smaboy/sprout-island.git
+git clone --branch main --depth 1 https://github.com/smaboy/sprout-island.git
 cd sprout-island
 node --version
 ```
@@ -89,14 +89,12 @@ adb shell monkey -p com.sproutisland.play 1
 
 ### iOS 模拟器
 
+V1.5 的模拟器包已更新至构建号 17，修复启动白屏和桌面图标缺失。请使用主分支源码构建，原始 `v1.5.0` 标签不含这两项修复。
+
 需要 Apple 芯片 Mac、完整 Xcode 和已安装的 iOS 16 或更高版本模拟器运行时。用 Xcode 打开 Simulator，启动一台 iPhone 或 iPad，保持只有这台模拟器处于 Booted 状态。
 
 ```bash
 bash ios/simulator.sh
-# V1.5 标签中的 Info.plist 沿用了旧版本号。发布前同步版本并重新签名。
-plutil -replace CFBundleShortVersionString -string 1.5.0 dist/Sprout.app/Info.plist
-plutil -replace CFBundleVersion -string 16 dist/Sprout.app/Info.plist
-codesign --force --sign - dist/Sprout.app
 codesign --verify --strict dist/Sprout.app
 xcrun simctl list devices booted
 xcrun simctl install booted dist/Sprout.app
@@ -104,7 +102,7 @@ xcrun simctl launch booted com.sproutisland.play
 (cd dist && zip -qr Sprout-v1.5.0-iOS-Simulator-arm64.zip Sprout.app)
 ```
 
-脚本会先构建 H5，再把页面装入 Swift 的 WKWebView 容器。已下载模拟器压缩包的用户可直接拖入解压后的 `Sprout.app`。实体 iPhone 和 iPad 需要另行构建、配置开发者签名和描述文件，本次未提供真机 IPA。
+脚本将课程、图片和配音分开打包，减小启动页体积，并从 `ios/AppIcon.svg` 生成 iPhone 和 iPad 的小熊图标。已下载模拟器压缩包的用户可直接拖入解压后的 `Sprout.app`。实体 iPhone 和 iPad 需要另行构建、配置开发者签名和描述文件，本次未提供真机 IPA。
 
 ## 目录和配音
 

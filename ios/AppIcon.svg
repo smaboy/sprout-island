@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="16 15 76 76">
+  <defs>
+    <linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#27BBDD"/><stop offset="1" stop-color="#64EFBC"/></linearGradient>
+    <linearGradient id="face" x2="0%" y2="100%"><stop stop-color="#FFCB67"/><stop offset="1" stop-color="#E67C28"/></linearGradient>
+  </defs>
+  <rect x="16" y="15" width="76" height="76" fill="url(#sky)"/>
+  <path fill="#F6A345" d="M34,35a10,10 0,1 1,0 20a10,10 0,1 1,0 -20M74,35a10,10 0,1 1,0 20a10,10 0,1 1,0 -20" stroke="#FFF6D7" stroke-width="2" />
+  <path fill="#B85A29" d="M34,40a5,5 0,1 1,0 10a5,5 0,1 1,0 -10M74,40a5,5 0,1 1,0 10a5,5 0,1 1,0 -10" />
+  <path fill="#74C82B" d="M53,38C45,38 40,33 40,27Q50,26 54,33Q57,22 69,23Q69,34 56,37L56,42H53Z" stroke="#FFF6D7" stroke-width="1.6" stroke-linejoin="round" />
+  <path fill="#C6EF48" d="M55,34Q59,24 68,24Q60,27 55,34M42,28Q50,28 52,35Z" />
+  <path fill="url(#face)" d="M54,36C72,36 81,48 81,62C81,76 70,83 54,83C38,83 27,76 27,62C27,48 36,36 54,36Z" stroke="#FFF6D7" stroke-width="2" />
+  <path fill="#FF9476" d="M31,64a5,3.5 0,1 0,10 0a5,3.5 0,1 0,-10 0M67,64a5,3.5 0,1 0,10 0a5,3.5 0,1 0,-10 0" />
+  <path fill="#FFF1CC" d="M54,56C62,56 69,63 69,69C69,82 39,82 39,69C39,63 46,56 54,56Z" />
+  <path fill="#4A261A" d="M38,56a3.7,4.8 0,1 0,7.4 0a3.7,4.8 0,1 0,-7.4 0M62.6,56a3.7,4.8 0,1 0,7.4 0a3.7,4.8 0,1 0,-7.4 0M49,61C49,58 59,58 59,61C59,66 49,66 49,61M47,66Q54,69 61,66C60,78 48,78 47,66Z" />
+  <path fill="#FF7879" d="M49.5,72Q54,68 58.5,72Q54,77 49.5,72" />
+  <path fill="#FFFFFF" d="M39.5,54a1.4,1.4 0,1 0,2.8 0a1.4,1.4 0,1 0,-2.8 0M64,54a1.4,1.4 0,1 0,2.8 0a1.4,1.4 0,1 0,-2.8 0" />
+</svg>

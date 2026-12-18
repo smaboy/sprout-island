@@ -22,7 +22,7 @@ class IslandScene: UIResponder, UIWindowSceneDelegate {
         window?.rootViewController = controller
         window?.makeKeyAndVisible()
         let file = Bundle.main.url(forResource: "index", withExtension: "html")!
-        web.loadFileURL(file, allowingReadAccessTo: file)
+        web.loadFileURL(file, allowingReadAccessTo: file.deletingLastPathComponent())
     }
 }
 UIApplicationMain(CommandLine.argc, CommandLine.unsafeArgv, nil, NSStringFromClass(App.self))
