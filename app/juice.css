@@ -1,0 +1,86 @@
+.juiceEntry{background:linear-gradient(#9c86ff,#7451cc);box-shadow:0 .55cqw #573aba;text-shadow:0 .18cqw #62379a}
+.juice{background:radial-gradient(ellipse 42% 26% at 95% 44%,#8acc80 55%,transparent 56%),radial-gradient(ellipse 49% 24% at 14% 44%,#bcdf75 66%,transparent 67%),linear-gradient(#72dcd9,#fffbe0 49%);color:#67372c}
+.jDesk{height:100%;font-size:2.5cqw;text-align:center}
+.jDesk:before,.jDesk:after{content:"";position:absolute;inset:0 0 auto;height:10%;background:repeating-linear-gradient(90deg,#ff7062 0 7.143%,#fff1cb 7.143% 14.286%);border-bottom:.65cqw solid #dd5445;box-shadow:0 .6cqw #90473626}
+.jDesk:after{top:40%;height:60%;background:repeating-linear-gradient(#ffd896 0 9cqw,#f2b56e 9cqw 9.35cqw);border-top:1cqw solid #fff0c8;box-shadow:0 calc(-1 * .55cqw) #bf7840}
+.jDesk button,.jSign{position:relative;width:auto;height:auto;font-size:inherit;padding:1cqw 2.2cqw;background:#fff9e9;border-radius:2.4cqw;box-shadow:0 .55cqw #d29252,0 1cqw 1cqw #a653332b}
+.jDesk .jBack,.jSign,.jDesk .jFriend,.jDesk .jBubble,.jWork,.jFooter{position:absolute;z-index:1}
+.jDesk .jBack{top:2%;left:2%;min-height:40px}
+.jSign{left:50%;top:1%;transform:translateX(-50%) rotate(-2deg);background:#158d81;color:white;border:.42cqw solid #ffefba;letter-spacing:.12em;text-shadow:0 .25cqw #075951}
+.jDesk .jFriend,.jDesk .jServe,.jDesk .jPiece,.jBag button{background:none;padding:0;box-shadow:none}
+.jDesk .jFriend{left:10%;width:30%;bottom:58%;height:32%}
+.jDesk svg{position:static;width:100%;height:100%;border:none;background:none;overflow:visible}
+.jDesk svg circle{animation:none}
+.jDesk .jBubble{left:42%;top:14%;width:47%;height:21%;border-radius:4cqw;padding:.8cqw;align-content:center;gap:.25cqw}
+.jBubble:before{content:"";position:absolute;right:99%;bottom:25%;border:1.7cqw solid transparent;border-right:3cqw solid #fff9e9}
+.jDesk small{font-size:1.7cqw;color:#157a73}
+.jBubble strong{font-size:2.85cqw}
+.jWork,.jFooter,.jBag,.jOptions div,.jBoard{display:flex;align-items:center;justify-content:center;gap:2cqw}
+.jWork,.jFooter{top:43%;height:39%;width:100%;padding:0 3%}
+.jFooter{top:82%;height:17%;gap:4cqw;z-index:1}
+.jWork{z-index:2;pointer-events:none}
+.jWork button{pointer-events:auto}
+.jDesk .jMode{width:40%;height:92%;font-size:3.3cqw;border:.5cqw solid #fffef6;background:linear-gradient(#fff7b4,#fff9e8);margin:0 1%;transform:rotate(-2deg)}
+.jMode+.jMode{background:linear-gradient(#a6f4db,#f6fff7);transform:rotate(2deg)}
+.jMode span{font-size:6.5cqw}
+.j-open .jWork{height:48%;top:46%}
+.jDesk .jFruit{width:14%;height:84%;padding:.7cqw}
+.jFruit span{font-size:6.6cqw;filter:drop-shadow(0 .4cqw .15cqw #86422236)}
+.jBag{background:#fff3d5;border-radius:5cqw;padding:.5cqw 2cqw;min-height:7cqw;min-width:43%;box-shadow:inset 0 .4cqw #dc9658}
+.jBag button{font-size:4cqw}
+.jDesk .jGo{background:linear-gradient(#16b9a2,#00897f);color:white;box-shadow:0 .55cqw #046363;padding:1.1cqw 3cqw;min-height:40px}
+.jSink{width:65%;border-radius:2cqw 2cqw 9cqw 9cqw;background:linear-gradient(#c6f6ff 36%,#77d7f3 37%,#3bb2db);border:.8cqw solid #fffbeb;box-shadow:0 1cqw #389bb0}
+.jSink button{margin:calc(-1 * 2cqw) auto 1cqw}
+.jSink div{position:relative;font-size:7cqw;padding:2cqw 0}
+.washing .jSink div:before{content:"";position:absolute;inset:0 32% 34%;background:repeating-linear-gradient(90deg,transparent 0 2cqw,#fff9 2cqw 2.8cqw);animation:jBob .24s infinite}
+.washing .jSink div:after{content:"🫧 🫧 🫧";position:absolute;inset:0;animation:jPop .75s infinite}
+.jBoard{width:51%;height:88%;background:#ffeabe;border:.65cqw solid #fff8dc;box-shadow:0 1cqw #c78744;border-radius:5cqw;flex-wrap:wrap;gap:0}
+.j-cut .jBoard{width:88%}
+.jDesk .jPiece{font-size:8cqw;width:12cqw;height:10cqw;line-height:1;position:relative;display:grid;place-items:center}
+.j-cut .jPiece{font-size:13cqw;width:20cqw;height:17cqw}
+.jPiece i{position:absolute;font-style:normal;clip-path:inset(0 50% 0 0);transform:translate(-9%,5%) rotate(-13deg)}
+.jPiece i+i{clip-path:inset(0 0 0 50%);transform:translate(10%,-5%) rotate(13deg)}
+.jMachine{width:27%;height:100%;display:grid;grid-template-rows:65% 35%;justify-items:center;background:linear-gradient(transparent 54%,#fc725d 54%);border-radius:3cqw;box-shadow:0 .65cqw #b64130}
+.jMachine div{background:#e4fffcce;border:.55cqw solid white;border-top:1.2cqw solid #3e8790;border-radius:1cqw 1cqw 4cqw 4cqw;width:88%;display:grid;place-content:center;font-size:4cqw;overflow:hidden;position:relative}
+.jMachine button{align-self:center;padding:.5cqw 2cqw}
+.spinning .jMachine div{animation:jBob .11s infinite}
+.spinning .jMachine div:after{content:"";position:absolute;inset:0;background:var(--drink);animation:jFill 1.3s both}
+.jCup{display:grid;place-items:center;position:relative;width:14cqw;height:16cqw;margin:3cqw 6cqw 0;background:linear-gradient(110deg,#ffffff96,transparent 50%),linear-gradient(white 12%,var(--drink) 12%);border:.65cqw solid white;border-top-color:var(--rim);border-radius:1cqw 1cqw 4cqw 4cqw;box-shadow:0 1cqw var(--rim),0 1.7cqw 1cqw #713b3333;color:white;font-size:5cqw}
+.jCup.cup1{border-radius:2cqw 2cqw 7cqw 7cqw}
+.jCup.cup2{border-radius:5cqw;width:16cqw}
+.jCup i{position:absolute;right:calc(-1 * 3cqw);top:calc(-1 * 5cqw);font-style:normal}
+.jCup b{text-shadow:0 .45cqw var(--rim)}
+.jOptions div{margin:1.5cqw}
+.jOptions button{font-size:4.3cqw;width:9cqw;height:8cqw;padding:0}
+.jOptions .chosen{outline:.6cqw solid #158d81}
+.jReward{font-size:4.5cqw;animation:jPop .6s}
+.jServe{transition:transform .55s;z-index:3}
+.jDesk .moving{transition:none;z-index:5;scale:1;filter:drop-shadow(0 .6cqw .7cqw #9b613277)}
+.sipping .jCup{animation:jSip .5s .55s forwards}
+.jEye{animation:jBlink 4.2s infinite}
+.jHead{animation:jBob 2.8s infinite}
+.talking .jSmile{animation:jTalk .36s infinite;transform-origin:110px 142px}
+.j-sour .jHead{animation:jShake .23s 6;transform-origin:center}
+@keyframes jBlink{0%,91%,97%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+@keyframes jTalk{50%{transform:scaleY(.35)}}
+@keyframes jShake{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+@keyframes jBob{50%{transform:translateY(-3%)}}
+@keyframes jPop{from{transform:scale(.6);opacity:.1}65%{transform:scale(1.08)}}
+@keyframes jFill{from{transform:translateY(100%) rotate(10deg)}}
+@keyframes jSip{to{background:white}}
+.tall .jDesk .jFriend{width:42%;left:1%;bottom:59%}
+.tall .jDesk .jBubble{width:53%;left:45%;top:16%;height:18%}
+.tall .jBubble strong{font-size:3.8vw}
+.tall .jDesk small{font-size:2.9vw}
+.tall .jDesk .jWork{flex-wrap:wrap}
+.tall .jDesk .jFruit{width:28%;height:44%;padding:.5vw}
+.tall .jFruit span{font-size:min(10vw,8vh)}
+.tall .jDesk .jMode{width:85%;height:44%;display:grid;grid-template-columns:46% 54%;grid-template-rows:60% 40%}
+.tall .jMode span{grid-row:span 2}
+.tall .jDesk .jBoard{height:66%}
+.tall .jDesk .jMachine{width:37%;height:72%}
+.tall .jMachine div{font-size:5.2vw}
+.tall .jDesk .jSink{width:90%}
+.tall .jDesk .jPiece{height:15vw;width:19vw}
+.tall .jBag button{font-size:6vw}
+@media(prefers-reduced-motion:reduce){.jDesk *{animation:none!important;transition:none!important}}

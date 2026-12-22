@@ -1,7 +1,13 @@
 #!/bin/bash
 set -eu
 out=dist/Sprout.app
-node build.mjs "$out"
+mkdir -p "$out"
+tmp=$(mktemp -d)
+sips -s format jpeg -s formatOptions 86 design/tablet-02-island.png --out "$tmp/island.jpg"
+node build.mjs "$out" "$tmp/island.jpg"
+sed 's/<rect /<rect rx="17" /' ios/AppIcon.svg >"$tmp/Bear.svg"
+sips -s format png -z 384 384 "$tmp/Bear.svg" --out "$out/Bear.png"
+xcrun ibtool --compile "$out/LaunchScreen.storyboardc" --target-device iphone --target-device ipad --minimum-deployment-target 16.0 ios/LaunchScreen.storyboard
 cp ios/Info.plist "$out/"
 sips -s format png -z 120 120 ios/AppIcon.svg --out "$out/Icon60@2x.png"
 sips -s format png -z 180 180 ios/AppIcon.svg --out "$out/Icon60@3x.png"

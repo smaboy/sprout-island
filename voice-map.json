@@ -11483,5 +11483,145 @@
   "Yunxia",
   -9,
   "咕嘟咕嘟，小苗喝到水啦！"
+ ],
+ "narration/juice-open": [
+  "Xiaoyi",
+  -8,
+  "欢迎来果汁屋！想自己调一杯，还是帮朋友做果汁呢？"
+ ],
+ "narration/juice-pick": [
+  "Xiaoyi",
+  -8,
+  "挑一挑，喜欢的水果放进篮子里。"
+ ],
+ "narration/juice-order": [
+  "Xiaoyi",
+  -8,
+  "照着小卡片，帮我挑水果吧！"
+ ],
+ "narration/juice-ready": [
+  "Xiaoyi",
+  -8,
+  "水果到齐啦！去洗一洗吧。"
+ ],
+ "narration/juice-missing": [
+  "Xiaoyi",
+  -8,
+  "再看看小卡片，还差一点儿。"
+ ],
+ "narration/juice-other": [
+  "Xiaoyi",
+  -8,
+  "这个先放回去吧。看看还要什么？"
+ ],
+ "narration/juice-full": [
+  "Xiaoyi",
+  -8,
+  "篮子装满啦！点篮子里的水果，可以拿回来哦。"
+ ],
+ "narration/juice-wash": [
+  "Xiaoyi",
+  -8,
+  "点一点水龙头，给水果洗个澡。"
+ ],
+ "narration/juice-cut": [
+  "Yunxia",
+  -8,
+  "用手指划过水果，切一切。"
+ ],
+ "narration/juice-load": [
+  "Yunxia",
+  -8,
+  "把水果拖进果汁机，也可以点一点。"
+ ],
+ "narration/juice-blend": [
+  "Yunxia",
+  -8,
+  "按下大按钮，让水果转起来！"
+ ],
+ "narration/juice-dress": [
+  "Xiaoyi",
+  -8,
+  "选个杯子，给果汁加个漂亮的装饰吧。"
+ ],
+ "narration/juice-serve": [
+  "Xiaoyi",
+  -8,
+  "把果汁送到我嘴边吧！"
+ ],
+ "narration/juice-sour": [
+  "Xiaoyi",
+  -8,
+  "哎呀呀，酸得我的耳朵都抖起来啦！"
+ ],
+ "narration/juice-mix": [
+  "Yunxia",
+  -8,
+  "哇，好多种水果！我还想猜猜里面有什么。"
+ ],
+ "narration/juice-sweet": [
+  "Xiaoyi",
+  -8,
+  "嗯，甜丝丝的！谢谢你，小厨师！"
+ ],
+ "narration/juice-favorite": [
+  "Yunxia",
+  -8,
+  "太棒啦！这就是我最喜欢的味道！"
+ ],
+ "narration/juice-again": [
+  "Xiaoyi",
+  -8,
+  "我们换个口味试试吧！"
+ ],
+ "narration/juice-f0": [
+  "Xiaoxiao",
+  -8,
+  "红色的苹果。"
+ ],
+ "narration/juice-f1": [
+  "Xiaoxiao",
+  -8,
+  "橙色的橙子。"
+ ],
+ "narration/juice-f2": [
+  "Xiaoxiao",
+  -8,
+  "紫色的葡萄。"
+ ],
+ "narration/juice-f3": [
+  "Xiaoxiao",
+  -8,
+  "黄色的香蕉。"
+ ],
+ "narration/juice-f4": [
+  "Xiaoxiao",
+  -8,
+  "红色的草莓。"
+ ],
+ "narration/juice-f5": [
+  "Xiaoxiao",
+  -8,
+  "黄色的柠檬。"
+ ],
+ "narration/juice-lemon": [
+  "Jenny",
+  -14,
+  "Lemon."
+ ],
+ "narration/juice-guest0": [
+  "Yunxia",
+  -8,
+  "我是乐乐熊，好想喝果汁呀！"
+ ],
+ "narration/juice-guest1": [
+  "Xiaoyi",
+  -8,
+  "我是米米兔，好想喝果汁呀！"
+ ],
+ "narration/juice-guest2": [
+  "Xiaoxiao",
+  -8,
+  "我是团团，好想喝果汁呀！"
  ]
 }

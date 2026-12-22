@@ -9,7 +9,7 @@ function stopSound(){
   window.speechSynthesis?.cancel()
   window.IslandVoice?.stop()
 }
-document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSound()})
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stopSound();stopKitchenSound()}})
 const game=document.querySelector('main')
 // Measure the usable area without rebuilding the active lesson on rotation.
 new ResizeObserver(([{contentRect:{width:w,height:h}}])=>{
@@ -94,11 +94,15 @@ function modal(title,options,cancelIndex=0){
 function pause(){
   modal('休息一下吧',[['回小岛',()=>go(0)],['继续玩',()=>{if(sound&&audio.src&&!audio.ended)audio.play().catch(()=>{})}]],1)
 }
-function win(retry=()=>go(page),more,flower){
-  busy=true
+function awardStar(){
+  window.webkit?.messageHandlers?.islandHome?.postMessage('changed')
   progress.rounds++;saveProgress()
   stars++
   try{localStorage.sproutStars=stars}catch{}
+}
+function win(retry=()=>go(page),more,flower){
+  busy=true
+  awardStar()
   if(flower){
     modal('<span class="blossom">'+flower+'</span>花开啦！获得一颗星星',[['看花园',more],['再种一朵',retry]])
     if(sound)speak('bloom')
@@ -127,9 +131,10 @@ function go(p,n=0){
       places.append(button(s,0,0,0,0,()=>open[i](),'place'))
     })
     button('家长中心',79,3,17,10,family,'settings').textContent='⚙︎ 家长'
-    button('☀️ 今日学习',4,16,29,11,today,'startDay')
-    button('🌷 听音花园',35.5,16,29,11,()=>garden(true),'startDay gardenEntry')
-    button('📜 古诗国学',67,16,29,11,verseHome,'startDay scrollEntry')
+    button('☀️ 今日学习',3,16,22,11,today,'startDay')
+    button('🍹 果汁屋',27,16,22,11,juiceShop,'startDay juiceEntry')
+    button('🌷 听音花园',51,16,22,11,()=>garden(true),'startDay gardenEntry')
+    button('📜 古诗国学',75,16,22,11,verseHome,'startDay scrollEntry')
     if(progress.level===null)chooseAge()
     return
   }
@@ -333,5 +338,11 @@ function manners(){
     })
   })
   play(15)
+}
+const homeCache=window.webkit?.messageHandlers?.islandHome
+if(homeCache){
+  new MutationObserver(()=>{
+    homeCache.postMessage(game.classList.contains('home')&&!document.querySelector('#veil')?'home':'away')
+  }).observe(game,{attributes:true,attributeFilter:['class'],childList:true})
 }
 go(0)
