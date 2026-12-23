@@ -135,7 +135,7 @@ function go(p,n=0){
     shortcuts.className='shortcuts'
     game.append(shortcuts)
     for(const [name,openFeature,cls] of [
-      ['☀️ 今日学习',today,''],['🚂 游乐场',playPark,'parkEntry'],['🌱 农场',farm,'farmEntry'],
+      ['☀️ 今日学习',today,''],['🏝️ 探索岛',islandMap,'mapEntry'],['🚂 游乐场',playPark,'parkEntry'],['🌱 农场',farm,'farmEntry'],
       ['🍹 果汁屋',juiceShop,'juiceEntry'],['🌷 听音花园',()=>garden(true),'gardenEntry'],['📜 古诗国学',verseHome,'scrollEntry']
     ])shortcuts.append(button(name,0,0,0,0,openFeature,'startDay '+cls))
     if(progress.level===null)chooseAge()

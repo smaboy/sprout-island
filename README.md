@@ -2,7 +2,21 @@
 
 面向 3～6 岁孩子的离线启蒙应用。选一个年龄段，从「今日学习」开始，或在小岛上自由探索。学习记录和星星保存在当前设备，平台之间不自动同步。
 
-**[下载 V1.9](https://github.com/smaboy/sprout-island/releases/tag/v1.9.0)** · **[观看或下载游乐场演示](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
+**[下载 V2.0](https://github.com/smaboy/sprout-island/releases/tag/v2.0.0)** · **[下载探索岛演示](https://github.com/smaboy/sprout-island/releases/download/v2.0.0/Sprout-v2.0.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
+
+## V2.0 小岛探索与我的家
+
+首页点「探索岛」。跟随橙色光圈，在农场选种子、浇两次水、摘水果。地图里的果汁屋提供外带，点一种水果就能用一份库存换一杯对应的果汁。回家先点背包里的果汁或玩具，再点桌上的位置。点已摆好的物品可以收回，点「换色」可以给房间换颜色。
+
+水果在两种玩法间共用。首页直接进果汁屋仍可体验切水果、榨汁和请伙伴试喝。背包、桌面和配色保存在当前设备。
+
+| 探索地图 | 外带柜台 | 我的家 |
+| --- | --- | --- |
+| ![地图](docs/screenshots/island-map.jpg) | ![外带](docs/screenshots/island-bar.jpg) | ![摆设](docs/screenshots/island-room.jpg) |
+
+V2.0 演示由 iPad mini 模拟器操作截图和现有应用配音剪辑而成。
+
+## V1.9 玩法演示
 
 [![点击下载游乐场演示](docs/screenshots/park.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-demo.mp4)
 
@@ -46,11 +60,11 @@
 
 按设备选择一个文件即可。
 
-| 平台 | V1.9 成品 | 运行方式 |
+| 平台 | V2.0 成品 | 运行方式 |
 | --- | --- | --- |
-| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
-| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
-| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
+| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v2.0.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
+| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v2.0.0/Sprout-v2.0.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
+| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v2.0.0/Sprout-v2.0.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
 
 ## 界面与演示
 
@@ -86,7 +100,7 @@ node --version
 ```bash
 node build.mjs
 open dist/index.html
-(cd dist && zip -q Sprout-v1.9.0-H5.zip index.html)
+(cd dist && zip -q Sprout-v2.0.0-H5.zip index.html)
 ```
 
 Windows 或 Linux 上运行第一条命令后，直接用 Chrome 或 Edge 打开 `dist/index.html`。图片、课程和配音已内嵌，只需分享这个 HTML 文件。源码目录里的 `app/index.html` 是模板。首次打开时需要加载较大的内嵌资源。
@@ -127,7 +141,7 @@ adb shell monkey -p com.sproutisland.play 1
 
 使用 Apple 芯片 Mac、完整 Xcode 和 iOS 16 或更高版本的模拟器。运行下面的安装命令前，保持只有一个模拟器处于 Booted 状态。
 
-V1.9 模拟器构建号为 23。系统和应用共用一张小熊启动图。首次打开、版本更新或尺寸改变时，应用等网页绘制后显示首页。后续启动可使用本机缓存的首页和入口位置提前接收一次点击，待课程加载后进入对应页面。缓存仅保存在本机，获得星星时失效，回到首页后可重新生成。
+V2.0 模拟器构建号为 25。系统和应用共用一张小熊启动图。首次打开、版本更新或尺寸改变时，应用等网页绘制后显示首页。后续启动可使用本机缓存的首页和入口位置提前接收一次点击，待课程加载后进入对应页面。缓存仅保存在本机，获得星星时失效，回到首页后可重新生成。
 
 ```bash
 bash ios/simulator.sh
@@ -135,12 +149,16 @@ codesign --verify --strict dist/Sprout.app
 xcrun simctl list devices booted
 xcrun simctl install booted dist/Sprout.app
 xcrun simctl launch booted com.sproutisland.play
-(cd dist && zip -qr Sprout-v1.9.0-iOS-Simulator-arm64.zip Sprout.app)
+(cd dist && zip -qr Sprout-v2.0.0-iOS-Simulator-arm64.zip Sprout.app)
 ```
 
 脚本将课程、图片和配音分开打包，减小启动页体积，并从 `ios/AppIcon.svg` 生成 iPhone 和 iPad 的小熊图标。已下载模拟器压缩包的用户可直接拖入解压后的 `Sprout.app`。实体 iPhone 和 iPad 需要另行构建、配置开发者签名和描述文件，本次未提供真机 IPA。
 
 [![iPad 小熊启动画面](docs/screenshots/ios-launch.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/iPad-start.mp4)
+
+## V2.0 验证范围
+
+iPad mini 和 iPhone 17 模拟器，iOS 27.2 竖屏，构建 25。验证了地图三站、摘橙子、制作外带橙汁、摆放和换色，结束进程重开后库存与布置一致。运行 `node tests/island.mjs` 可检查库存、交换和收回规则。本轮未在 Android、浏览器、横屏或真机操作。
 
 ## V1.9 验证范围
 

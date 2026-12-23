@@ -18,7 +18,7 @@ function farmState(data){
     (data.crop===null)!==(data.fruit===0))return {stock:[0,0,0],friend:0,care:0,crop:null,water:0,fruit:0,picked:0,total:0}
   return data
 }
-function farm(message){
+function farm(message,exploring=false){
   stopSound()
   const f=progress.farm=farmState(progress.farm)
   const names=['乐乐熊','米米兔','团团']
@@ -55,7 +55,7 @@ function farm(message){
       soil+tree+(stage==='pick'?fruit+'<div class="pickNote">👆 摘一摘</div>':water)
     const items=f.stock.map((v,n)=>v?'<span>'+icon(farmCrops[n])+' × '+v+'</span>':'').join('')
     plot.innerHTML=land+'<div class="cloud"></div><div class="sun">☀️</div><div class="barn">🏡</div>'+
-      button('back','返回小岛','‹ 小岛','fBack')+'<div class="farmTitle">快乐农场</div><div class="fCount">💗 '+f.total+'</div>'+
+      button('back','返回',exploring?'‹ 地图':'‹ 小岛','fBack')+'<div class="farmTitle">快乐农场</div><div class="fCount">💗 '+f.total+'</div>'+
       button('sound','重听提示','🔊 '+titles[key],'farmTip')+
       '<div class="petZone">'+button('pet',names[f.friend],juiceFriend(f.friend,f.care===3?'sweet':'')+
         ['<em>🍽️</em>','<em>🧼</em><i class="smudge"></i>','<i class="foam">🫧</i><em>🚿</em>','<em>💕</em>'][f.care],'pet')+
@@ -81,7 +81,7 @@ function farm(message){
   }
   function act(b){
     const cmd=b.dataset.farm
-    if(cmd==='back'){stopKitchenSound();go(0);return}
+    if(cmd==='back'){stopKitchenSound();exploring?islandMap():go(0);return}
     if(locked||!b.isConnected)return
     const bag=basketFruit(f.stock)
     const n=Number(cmd.slice(-1))
@@ -89,7 +89,8 @@ function farm(message){
     if(cmd==='carry'){
       if(!bag.length)return show('empty')
       sprinkle([440,550,660])
-      juiceShop(bag)
+      if(exploring)islandMap('bar')
+      else juiceShop(bag)
       return
     }
     if(cmd.startsWith('seed')){

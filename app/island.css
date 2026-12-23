@@ -1,0 +1,59 @@
+.mapEntry{background:linear-gradient(#69ebd1,#079997);box-shadow:0 .48cqw #076b77;color:white}
+.trip{--wall:#ffe5aa;--floor:#efa467;display:grid;grid-template-rows:14% 11% 54% 21%;background:linear-gradient(#64cfee,#83e9dc);font-size:2.6cqw;color:#683b23}
+.trip header,.trip footer{display:flex;align-items:center;justify-content:space-between;padding:0 3%}
+.trip button{position:relative;font-size:2.35cqw;min-height:min(44px,12vh);padding:.8cqw 1.8cqw;white-space:nowrap}
+.trip header strong,.trip header>b{color:#fff;text-shadow:0 .24cqw #216f74}
+.trip header strong{font-size:3.25cqw}
+.trip .guide{background:#fffef1;border-radius:4cqw;justify-self:center;align-self:center;padding:.55cqw 3cqw;box-shadow:0 .4cqw #28858940;z-index:1}
+.trip section{position:relative;isolation:isolate}
+.trip svg{width:100%;height:100%;position:absolute;inset:0;border:0;background:none;border-radius:0}
+.trip .stop{position:absolute;transform:translate(-50%,-50%);border-radius:2cqw;min-width:19%;top:67%;gap:.2cqw;border:.32cqw solid white}
+.stop:before{content:'🏡';position:absolute;bottom:90%;font-size:10cqw;line-height:1.14;filter:drop-shadow(0 .5cqw .24cqw #725d3355)}
+.stop small{font-size:2cqw}
+.stop.s0{left:19%}
+.stop.s0:before{content:'🌻🚜';font-size:7cqw}
+.stop.s1{left:50%;top:40%}
+.stop.s1:before{content:'🏪🍹';font-size:7.5cqw}
+.stop.s2{left:81%}
+.trip .here{background:#fff4ab;outline:.6cqw solid #ff9146}
+.here:before,.fresh span,.chosen span{animation:tripHop 1.6s ease-in-out infinite}
+.trip .grove,.trip .sail{position:absolute;top:14%;left:76%;font-size:4.6cqw}
+.trip .sail{left:5%;top:0;animation:driftTrip 6s ease-in-out infinite alternate}
+.trip footer{justify-content:center;gap:3%}
+.trip .routeGo{background:linear-gradient(#ff9944,#ed6441);box-shadow:0 .52cqw #bd452f;color:white;padding:1.2cqw 4cqw;font-size:2.9cqw}
+.trip.bar{background:linear-gradient(#fc9476 25%,#fff4cb 25% 70%,#7cd8c2 70%)}
+.awning{height:20%;background:repeating-linear-gradient(90deg,#ff6c5d 0 10%,#fffdeb 10% 20%);border-radius:0 0 3cqw 3cqw;box-shadow:0 .6cqw #bf392438}
+.counter,.rack{position:absolute;bottom:9%;width:90%;left:5%;display:flex;justify-content:space-evenly;border-bottom:2.3cqw solid #b76438;box-shadow:0 1cqw #934630}
+.counter button{width:29%;border-radius:2cqw}
+.counter span{font-size:8cqw}
+.trip .empty{opacity:.53}
+.trip.wall1{--wall:#c6eaff;--floor:#b893d9}
+.trip.wall2{--wall:#ffd0da;--floor:#de8b86}
+.trip.room{background:repeating-linear-gradient(90deg,#ffffff25 0 4%,transparent 4% 8%),linear-gradient(var(--wall) 68%,white 68% 70%,var(--floor) 70%)}
+.room header strong{color:#8b4f39;text-shadow:0 .26cqw white}
+.trip .window{position:absolute;left:33%;width:34%;height:55%;background:linear-gradient(#65cff4,#fff7c3);font-size:5cqw;border:1cqw solid white;border-radius:5cqw;text-align:center;box-shadow:0 .6cqw #79533144}
+.trip .rug{position:absolute;bottom:1%;left:12%;width:76%;height:21%;background:#66cfc8;border:.75cqw double white;border-radius:50%;z-index:-1}
+.trip .rack{bottom:23%;border-radius:2cqw}
+.trip .spot{width:25%;height:12cqw;font-size:7cqw;color:#b57945;background:#fff9e9b0;border:.42cqw dashed white;border-radius:2cqw}
+.trip.room footer{gap:1%;padding:0 2%}
+.trip .thing{width:15%;padding:.3cqw;font-size:2cqw;border-radius:2cqw;height:88%}
+.thing span{font-size:4.5cqw}
+.trip .chosen{outline:.56cqw solid #0c948b;background:#fffda3}
+.bottle{display:inline-grid;place-items:center;font-style:normal;font-size:.63em;vertical-align:middle;width:1.32em;height:1.65em;background:linear-gradient(90deg,#ffffff63,transparent),var(--syrup);border:.08em solid white;border-radius:.2em .2em .45em .45em;box-shadow:0 -.14em #236775,0 .1em #65251233}
+.guide .bottle{animation:tripHop .65s ease-out}
+.tall .trip{grid-template-rows:11% 11% 59% 19%;font-size:3.5cqw}
+.tall .trip button{font-size:3.1cqw;padding:1.1cqw}
+.tall .trip header strong,.tall .trip .routeGo{font-size:4cqw}
+.tall .trip .stop{min-width:27%}
+.tall .stop:before{font-size:12cqw}
+.tall .s0:before,.tall .s1:before{font-size:9cqw}
+.tall .stop small{font-size:2.9cqw}
+.tall .trip .thing{font-size:2.7cqw;max-height:19cqw}
+.tall .thing span{font-size:6.4cqw}
+.tall .trip .spot{height:20cqw;font-size:12cqw}
+.tall .counter span{font-size:12cqw}
+.tall .counter button{height:28cqw}
+.tall .trip .routeGo{padding:2cqw 5cqw}
+@keyframes tripHop{50%{transform:translateY(-.8cqw) rotate(4deg)}}
+@keyframes driftTrip{to{transform:translate(120%,12%) rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.trip *,.trip :before{animation:none}}

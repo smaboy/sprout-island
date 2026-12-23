@@ -118,7 +118,7 @@ const narration=Object.fromEntries(keys.concat(shopKeys,farmKeys,parkKeys).map(k
 const images=['tablet-02-island','tablet-03-mountain','orchard','05-english','06-story'].map((n,i)=>
   i===0 && process.argv[3] ? data(process.argv[3],'image/jpeg') : data('design/'+n+'.png','image/png'))
 const voices=Array.from({length:25},(_,i)=>data('app/audio/'+i+'.m4a','audio/mp4'))
-const script=input('park.js')+'\n'+input('farm.js')+'\n'+input('juice.js')+'\n'+input('explore.js')+'\n'+input('library.js')+'\n'+input('game.js')
+const script=input('island.js')+'\n'+input('park.js')+'\n'+input('farm.js')+'\n'+input('juice.js')+'\n'+input('explore.js')+'\n'+input('library.js')+'\n'+input('game.js')
  .replace("'audio/'+id+'.m4a'",'voices[id]')
  .replace("'url(\"../design/'+scenes[Math.min(p,4)]+'.png\")'", "'url('+images[Math.min(p,4)]+')'")
 assert(!script.includes('../design/')&&!script.includes('audio/'))
@@ -148,7 +148,7 @@ for(const [name,content] of Object.entries({characters,grimm})){
   else resources[name]=content
 }
 const constants=Object.entries(resources).map(([k,v])=>'const '+k+'='+JSON.stringify(v).replaceAll('<','\\u003c')).join(';\n')
-const template=input('index.html').replace('</style>',()=>input('juice.css')+input('farm.css')+input('park.css')+'</style>').replace(/([\d.]+)cqw/g,'calc($1 * var(--unit))')
+const template=input('index.html').replace('</style>',()=>input('juice.css')+input('farm.css')+input('park.css')+input('island.css')+'</style>').replace(/([\d.]+)cqw/g,'calc($1 * var(--unit))')
 assert(!template.includes('cqw'))
 const page=android?template.replace('</head>','<link rel="preload" as="image" href="'+images[0]+'"></head>'):template
 if(android)assert(Buffer.byteLength(page)+Buffer.byteLength(constants)+Buffer.byteLength(script)<1024*1024,'Android startup page exceeds 1 MiB')
