@@ -131,11 +131,13 @@ function go(p,n=0){
       places.append(button(s,0,0,0,0,()=>open[i](),'place'))
     })
     button('家长中心',79,3,17,10,family,'settings').textContent='⚙︎ 家长'
-    button('☀️ 今日学习',2,16,18,11,today,'startDay')
-    button('🌱 农场',21.5,16,18,11,farm,'startDay farmEntry')
-    button('🍹 果汁屋',41,16,18,11,juiceShop,'startDay juiceEntry')
-    button('🌷 听音花园',60.5,16,18,11,()=>garden(true),'startDay gardenEntry')
-    button('📜 古诗国学',80,16,18,11,verseHome,'startDay scrollEntry')
+    const shortcuts=document.createElement('div')
+    shortcuts.className='shortcuts'
+    game.append(shortcuts)
+    for(const [name,openFeature,cls] of [
+      ['☀️ 今日学习',today,''],['🚂 游乐场',playPark,'parkEntry'],['🌱 农场',farm,'farmEntry'],
+      ['🍹 果汁屋',juiceShop,'juiceEntry'],['🌷 听音花园',()=>garden(true),'gardenEntry'],['📜 古诗国学',verseHome,'scrollEntry']
+    ])shortcuts.append(button(name,0,0,0,0,openFeature,'startDay '+cls))
     if(progress.level===null)chooseAge()
     return
   }

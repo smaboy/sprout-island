@@ -1,0 +1,93 @@
+.parkEntry{background:linear-gradient(#ff9062,#ea4b33);box-shadow:0 .55cqw #bc3424;text-shadow:0 .16cqw #aa3925}
+.parkScene{position:absolute;inset:0;background:linear-gradient(#67d4fa 0%,#dffbf6 49%,#96d879 49%,#c0e785 61%,#ffe5aa 61%,#ffcd86);color:#553429;text-align:center;font-size:2.65cqw;isolation:isolate}
+.parkScene *{box-sizing:border-box}
+.pSky,.pHills{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.pSky{background:radial-gradient(ellipse 9% 4% at 17% 24%,#fff 95%,transparent 100%),radial-gradient(ellipse 5% 7% at 15% 21%,white 95%,transparent 100%),radial-gradient(ellipse 9% 4% at 89% 17%,#fff 95%,transparent 100%),radial-gradient(ellipse 4% 6% at 86% 14%,white 95%,transparent 100%)}
+.pHills{height:60%;background:radial-gradient(ellipse 41% 49% at 0% 100%,#73ca67 98%,transparent 99%),radial-gradient(ellipse 50% 43% at 95% 100%,#74ca69 98%,transparent 99%),radial-gradient(ellipse 65% 60% at 42% 106%,#b1dd72 98%,transparent 99%)}
+.pHills:after{content:"";position:absolute;top:100%;left:0;width:100%;height:1.2cqw;background:#fff1b6;box-shadow:0 .48cqw #d6934e}
+.parkScene button,.pTitle,.pTicket,.pAmount{position:relative;width:auto;height:auto;border-radius:2.5cqw;background:#fff7db;font-size:inherit;padding:1cqw 2.3cqw;box-shadow:0 .56cqw #d6934e,0 .85cqw 1cqw #8c4a2e32;min-height:40px;white-space:nowrap}
+.parkScene .pBack,.pTitle,.parkScene .pHint,.pTicket,.pAmount{position:absolute;z-index:1}
+.parkScene .pBack{top:3%;left:2%}
+.pTitle{left:50%;top:2.3%;transform:translateX(-50%) rotate(-1deg);font-size:3.1cqw;border:.4cqw solid white;background:#108d8d;color:white;text-shadow:0 .2cqw #08615a;letter-spacing:.1em}
+.parkScene .pHint{left:50%;top:16%;transform:translateX(-50%);display:flex;justify-content:center;align-items:center;gap:1cqw;background:white;color:#156460;box-shadow:0 .5cqw #55b7bc;border-radius:5cqw}
+.pTicket,.pAmount{top:3%;right:2%;background:#fff1ad;display:grid;align-items:center}
+.pAmount{top:30%;right:7%;font-size:2.1cqw;min-height:0}
+.parkScene svg{position:static;width:100%;height:auto;border:0;background:none;border-radius:0;overflow:visible;pointer-events:none;display:block}
+.parkScene svg circle{animation:none}
+.parkMenu,.pControls,.pToys,.pScore,.pBand{position:absolute;display:flex;justify-content:center;align-items:center;gap:2.5cqw;width:100%}
+.parkMenu{top:33%;height:52%}
+.parkMenu .pCard{height:89%;width:28%;border:.6cqw solid white;background:linear-gradient(#b2edf8,#fff6cb);grid-template-rows:72% 28%;font-size:3cqw;transform:rotate(-3deg)}
+.parkMenu .pCard:nth-child(2){background:linear-gradient(#ffbc8c,#fff2cc);transform:translateY(-6%)}
+.parkMenu .pCard:last-child{background:linear-gradient(#e0c0ff,#fff3d1);transform:rotate(3deg)}
+.pCard>span{position:relative;font-size:8cqw;display:flex;align-items:center;justify-content:center;width:100%;height:90%}
+.pCard b{font-size:4cqw;position:absolute;top:1%;right:3%}
+.pCard:first-child b{display:none}
+.pCard:nth-child(2) b{top:1%;right:20%;transform:rotate(12deg)}
+.pControls{bottom:3%;height:13%}
+.pControls strong{font-size:3.6cqw;color:#824320}
+.parkScene .pGo{background:linear-gradient(#1ebaaa,#078679);color:white;box-shadow:0 .55cqw #075c57}
+.parkScene .waiting{background:#fff4d7;color:#86532e;box-shadow:0 .55cqw #dc9c4a}
+.pRail{position:absolute;top:49%;width:100%;height:3%;background:repeating-linear-gradient(90deg,#985336 0 2%,#cf8b52 2% 4%);border-top:.45cqw solid #6e4743;border-bottom:.4cqw solid #70413e}
+.bridge .pRail:after{content:"";position:absolute;left:25%;width:50%;top:-1vh;height:12vh;max-height:calc(12 * var(--h));background:repeating-linear-gradient(-10deg,#65cee0 0 1.9cqw,#82e2e5 1.9cqw 2.4cqw);border-radius:0 0 2cqw 2cqw}
+.pGap{position:absolute;left:25%;width:50%;height:8%;top:49%;display:flex;align-items:stretch}
+.pGap>i{flex:1;border:.31cqw dashed #236589;border-radius:.85cqw;background:#d9f8ffa8}
+.pDestination{position:absolute;right:2%;bottom:51%;font-size:5.6cqw}
+.pTrain{position:absolute;bottom:51%;left:3%;width:19%;display:flex;align-items:flex-end;gap:1%;pointer-events:none}
+.parkScene .engine{padding:0;min-height:0;background:none;box-shadow:none;width:100%;pointer-events:auto}
+.engine:before,.engine:after{content:"";background:#ffffffc9;border-radius:50%;position:absolute;left:60%;width:13%;aspect-ratio:1;top:4%;animation:pSmoke 1.8s infinite}
+.engine:after{animation-delay:.9s}
+.cargo .pTrain{width:64%;left:13%}
+.cargo .engine{width:29%}
+.pWagon{width:70%;height:9cqw;display:flex;align-items:center;justify-content:center;gap:1%;background:#ffcb5b;border:.6cqw solid #b76034;border-radius:1.4cqw;box-shadow:inset 0 .7cqw #ffec9d;position:relative;margin-bottom:2.45cqw}
+.pWagon:before,.pWagon:after{content:"";position:absolute;bottom:-3cqw;width:3cqw;aspect-ratio:1;border:.9cqw solid #384761;border-radius:50%;background:#ffd35d;left:9%}
+.pWagon:after{left:78%}
+.pWagon i{font-size:4.5cqw;font-style:normal;width:17%;aspect-ratio:1;display:grid;place-items:center;background:#ffecab;border-radius:50%;border:.3cqw dashed #e49839}
+.moving .pTrain,.done .pTrain{left:78%}
+.moving .pTrain{animation:pRide 2.5s ease-in-out both}
+.cargo .pTrain{--origin:13%;--arrival:34%}
+.cargo.moving .pTrain,.cargo.done .pTrain{left:34%}
+.moving .pWheel{transform-box:fill-box;transform-origin:center;animation:pRoll .48s linear infinite}
+.moving .pToys,.moving .pControls,.done .pToys,.done .pBand{pointer-events:none;opacity:.4}
+.pToys{top:63%;height:18%;gap:3cqw}
+.parkScene .toy{padding:1cqw 1.5cqw;border-radius:2cqw;min-width:12cqw;font-size:6cqw}
+.parkScene .toy:active{scale:1}
+.parkScene .color0{--paint:#fb715d;--edge:#bd3f32}
+.parkScene .color1{--paint:#31b6df;--edge:#176590}
+.parkScene .color2{--paint:#9c78e9;--edge:#6946a4}
+.pBlock{display:flex;background:var(--paint);border:.3cqw solid var(--edge);box-shadow:inset 0 .55cqw #ffffff55,0 .45cqw var(--edge);border-radius:1cqw}
+.pBlock i{display:grid;place-items:center;width:7cqw;height:5.7cqw;border-right:.25cqw solid #fff6}
+.pBlock i:after{content:"";width:1.8cqw;aspect-ratio:1;border-radius:50%;background:#ffffff9e;box-shadow:0 .26cqw #5e392733}
+.pGap .pBlock{flex:var(--cells)}
+.pGap .pBlock i{width:auto;flex:1;height:auto}
+.pScore{top:31%;height:11%;gap:1.5cqw}
+.pScore span{display:grid;place-items:center;background:var(--paint);color:white;width:5.8cqw;aspect-ratio:1;border-radius:50%;box-shadow:0 .45cqw var(--edge);border:.35cqw solid white}
+.pScore .hit{background:#11885b}
+.pScore .current{outline:.42cqw solid #ffcf30}
+.pBand{top:49%;height:30%;gap:5cqw}
+.parkScene .pad{padding:0;background:none;box-shadow:none}
+.pDrum{position:relative;display:block;width:19cqw;height:13cqw;border-radius:40% 40% 44% 44%;background:repeating-linear-gradient(60deg,var(--paint) 0 2.7cqw,#fff8 2.7cqw 3.25cqw);border:.5cqw solid var(--edge);box-shadow:0 .9cqw var(--edge),0 1.7cqw 1.4cqw #9463335e}
+.pDrum i{position:absolute;inset:-8% -2% 39%;border-radius:50%;display:grid;place-items:center;background:#fff3cb;border:.65cqw solid var(--paint);color:var(--edge);font-style:normal;font-size:4cqw}
+.pCard .pDrum{width:10cqw;height:9cqw}
+.pad.lit .pDrum i,.pad.cue .pDrum i{background:#ffe459;box-shadow:0 0 0 .6cqw white,0 0 2cqw 1cqw #ffe657}
+.pad.cue:before,.pad.lit:before{content:"👇";position:absolute;bottom:111%;font-size:4.2cqw;animation:jBob .6s infinite}
+.done .pControls{bottom:8%}
+.done:not(.rhythm) .pControls{bottom:17%}
+@keyframes pSmoke{from{opacity:.9}to{transform:translate(-180%,-220%) scale(2.3);opacity:0}}
+@keyframes pRide{from{left:var(--origin,3%)}to{left:var(--arrival,78%)}}
+@keyframes pRoll{to{transform:rotate(360deg)}}
+.tall .parkScene{font-size:4.2vw}
+.tall .pTitle{font-size:4.6vw}
+.tall .parkMenu{top:28%;height:66%;flex-direction:column}
+.tall .pCard{height:29%;width:78%;grid-template:100% / 52% 48%;font-size:5vw;transform:none}
+.tall .pCard>span{max-width:28vw}
+.tall .pCard svg{max-height:100%}
+.tall .parkScene .toy{font-size:10vw;min-height:12vw}
+.tall .pBand{gap:4vw}
+.tall .pDrum{width:26vw;height:20vw}
+.tall .pCard .pDrum{width:13vw;height:10vw}
+.tall .pScore span{width:10vw}
+.tall .pWagon{height:11vw}
+.tall .pWagon i{font-size:5vw}
+.tall .pAmount{font-size:4vw}
+.tall .parkScene .engine{min-height:0}
+@media(prefers-reduced-motion:reduce){.parkScene *,.parkScene *:before,.parkScene *:after{animation:none!important}}

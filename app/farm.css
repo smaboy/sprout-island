@@ -1,6 +1,4 @@
 .farmEntry{background:linear-gradient(#76c94e,#349946);box-shadow:0 .55cqw #257043;text-shadow:0 .16cqw #23692e}
-.home .startDay{font-size:2.56cqw}
-.tall .home .startDay{font-size:3.18vw;white-space:pre-line}
 .farm{background:linear-gradient(#7edafb,#e6fff0 45%);color:#673c2b}
 .pasture{position:absolute;inset:0;font-size:2.45cqw;isolation:isolate}
 .pasture svg{position:static;border:0;border-radius:0;background:none;width:100%;height:100%;overflow:visible;pointer-events:none}

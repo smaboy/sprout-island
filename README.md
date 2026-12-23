@@ -2,9 +2,17 @@
 
 面向 3～6 岁孩子的离线启蒙应用。选一个年龄段，从「今日学习」开始，或在小岛上自由探索。学习记录和星星保存在当前设备，平台之间不自动同步。
 
-**[下载 V1.8](https://github.com/smaboy/sprout-island/releases/tag/v1.8.0)** · **[观看或下载快乐农场配音演示](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
+**[下载 V1.9](https://github.com/smaboy/sprout-island/releases/tag/v1.9.0)** · **[观看或下载游乐场演示](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
 
-[![点击下载农场演示](docs/screenshots/farm.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-demo.mp4)
+[![点击下载游乐场演示](docs/screenshots/park.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-demo.mp4)
+
+## V1.9 奇趣游乐场
+
+点首页的「游乐场」。用长短不同的积木搭桥，让小火车穿过河谷。看车票上的水果和数量装货。最后加入节拍乐队，跟着跳动的鼓面拍一段旋律。新增 16 段离线合成配音，三种玩法随年龄设置调整难度。
+
+| 积木搭桥 | 火车装货 | 节拍乐队 |
+| --- | --- | --- |
+| ![搭桥通车](docs/screenshots/park-bridge.jpg) | ![照票装货](docs/screenshots/park-cargo.jpg) | ![跟拍](docs/screenshots/park-beat.jpg) |
 
 ## V1.8 动物伙伴与快乐农场
 
@@ -32,21 +40,21 @@
 | --- | --- |
 | ![小动物与大自然各收获一朵花](docs/screenshots/garden.jpg) | ![大自然第三题](docs/screenshots/watering.jpg) |
 
-[版本路线图与分龄玩法](docs/ROADMAP.md) · [上一版 V1.7](https://github.com/smaboy/sprout-island/releases/tag/v1.7.0)
+[版本路线图与分龄玩法](docs/ROADMAP.md) · [上一版 V1.8](https://github.com/smaboy/sprout-island/releases/tag/v1.8.0)
 
 ## 选择平台
 
 按设备选择一个文件即可。
 
-| 平台 | V1.8 成品 | 运行方式 |
+| 平台 | V1.9 成品 | 运行方式 |
 | --- | --- | --- |
-| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
-| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
-| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
+| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
+| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
+| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.9.0/Sprout-v1.9.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
 
 ## 界面与演示
 
-农场、果汁屋和花园截图分别来自 V1.8、V1.7、V1.6 的 iPad mini 模拟器。点击封面下载由操作截图与应用内配音合成的玩法短片。下面是 V1.5 H5 版的课程示例。
+游乐场、农场、果汁屋和花园截图分别来自 V1.9、V1.8、V1.7、V1.6 的 iPad mini 模拟器。点击封面下载由游乐场录屏、操作截图与应用内配音剪辑的短片。下面是 V1.5 H5 版的课程示例。
 
 | 今日学习 · 三个小任务 | 看图识字 · 大自然 |
 | --- | --- |
@@ -78,7 +86,7 @@ node --version
 ```bash
 node build.mjs
 open dist/index.html
-(cd dist && zip -q Sprout-v1.8.0-H5.zip index.html)
+(cd dist && zip -q Sprout-v1.9.0-H5.zip index.html)
 ```
 
 Windows 或 Linux 上运行第一条命令后，直接用 Chrome 或 Edge 打开 `dist/index.html`。图片、课程和配音已内嵌，只需分享这个 HTML 文件。源码目录里的 `app/index.html` 是模板。首次打开时需要加载较大的内嵌资源。
@@ -119,7 +127,7 @@ adb shell monkey -p com.sproutisland.play 1
 
 使用 Apple 芯片 Mac、完整 Xcode 和 iOS 16 或更高版本的模拟器。运行下面的安装命令前，保持只有一个模拟器处于 Booted 状态。
 
-V1.8 模拟器构建号为 22。系统和应用共用一张小熊启动图。首次打开、版本更新或尺寸改变时，应用等网页绘制后显示首页。后续启动可使用本机缓存的首页和入口位置提前接收一次点击，待课程加载后进入对应页面。缓存仅保存在本机，获得星星时失效，回到首页后可重新生成。
+V1.9 模拟器构建号为 23。系统和应用共用一张小熊启动图。首次打开、版本更新或尺寸改变时，应用等网页绘制后显示首页。后续启动可使用本机缓存的首页和入口位置提前接收一次点击，待课程加载后进入对应页面。缓存仅保存在本机，获得星星时失效，回到首页后可重新生成。
 
 ```bash
 bash ios/simulator.sh
@@ -127,12 +135,16 @@ codesign --verify --strict dist/Sprout.app
 xcrun simctl list devices booted
 xcrun simctl install booted dist/Sprout.app
 xcrun simctl launch booted com.sproutisland.play
-(cd dist && zip -qr Sprout-v1.8.0-iOS-Simulator-arm64.zip Sprout.app)
+(cd dist && zip -qr Sprout-v1.9.0-iOS-Simulator-arm64.zip Sprout.app)
 ```
 
 脚本将课程、图片和配音分开打包，减小启动页体积，并从 `ios/AppIcon.svg` 生成 iPhone 和 iPad 的小熊图标。已下载模拟器压缩包的用户可直接拖入解压后的 `Sprout.app`。实体 iPhone 和 iPad 需要另行构建、配置开发者签名和描述文件，本次未提供真机 IPA。
 
 [![iPad 小熊启动画面](docs/screenshots/ios-launch.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/iPad-start.mp4)
+
+## V1.9 验证范围
+
+iPad mini 模拟器竖屏窗口，构建 23，3～4 岁。已验证撤回积木、拒绝超长积木、补齐后火车过桥，选错水果不计数、按票装满发车，以及静音示范和跟拍。声音开关已恢复。运行游戏规则测试可执行 `node tests/park.mjs` 和 `node tests/farm.mjs`。本轮未在 Android、H5 或真机上操作，也未逐个试听新配音。
 
 ## V1.8 验证范围
 

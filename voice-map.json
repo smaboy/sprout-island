@@ -11683,5 +11683,85 @@
   "Xiaoyi",
   -8,
   "水果先留在篮子里，随时可以再来哦。"
+ ],
+ "narration/park-open": [
+  "Xiaoyi",
+  -7,
+  "呜，呜！游乐场到啦！今天想玩什么呀？"
+ ],
+ "narration/park-bridge": [
+  "Yunxia",
+  -9,
+  "小火车想过河。挑一块积木，搭座桥吧！"
+ ],
+ "narration/park-long": [
+  "Xiaoyi",
+  -9,
+  "这块长了点。换块短的试试吧。"
+ ],
+ "narration/park-short": [
+  "Xiaoyi",
+  -9,
+  "这里还有空位，再加一块吧。"
+ ],
+ "narration/park-ready": [
+  "Yunxia",
+  -8,
+  "桥搭好啦！点一下小火车，出发！"
+ ],
+ "narration/park-across": [
+  "Xiaoyi",
+  -8,
+  "顺利过桥啦！谢谢你，小小工程师！"
+ ],
+ "narration/park-cargo": [
+  "Xiaoyi",
+  -9,
+  "看一看车票，帮我把水果装上车吧。"
+ ],
+ "narration/park-wrong": [
+  "Yunxia",
+  -9,
+  "再看看车票，找一找一样的水果。"
+ ],
+ "narration/park-full": [
+  "Xiaoyi",
+  -9,
+  "刚刚好，装满啦！点火车出发吧！"
+ ],
+ "narration/park-more": [
+  "Xiaoyi",
+  -9,
+  "车上还有空位，再装一点吧。"
+ ],
+ "narration/park-sent": [
+  "Yunxia",
+  -7,
+  "嘟嘟！水果送到啦！"
+ ],
+ "narration/park-rhythm": [
+  "Xiaoyi",
+  -8,
+  "看好小鼓，跟着我，拍一拍！"
+ ],
+ "narration/park-turn": [
+  "Yunxia",
+  -9,
+  "轮到你啦！跟着亮起来的小鼓，敲一敲。"
+ ],
+ "narration/park-again": [
+  "Xiaoyi",
+  -9,
+  "不着急，试试亮起来的那一面。"
+ ],
+ "narration/park-music": [
+  "Xiaoxiao",
+  -7,
+  "我们合奏成功啦！真好听！"
+ ],
+ "narration/park-undo": [
+  "Xiaoyi",
+  -8,
+  "拿回来啦！换个办法试试看。"
  ]
 }
