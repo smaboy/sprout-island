@@ -11623,5 +11623,65 @@
   "Xiaoxiao",
   -8,
   "我是团团，好想喝果汁呀！"
+ ],
+ "narration/farm-seed": [
+  "Xiaoyi",
+  -8,
+  "欢迎来农场！选一包种子，种下喜欢的水果吧。"
+ ],
+ "narration/farm-water": [
+  "Xiaoyi",
+  -8,
+  "小苗渴啦，点一点水壶吧！"
+ ],
+ "narration/farm-pick": [
+  "Yunxia",
+  -9,
+  "水果熟啦！一个一个摘下来，数一数吧。"
+ ],
+ "narration/farm-feed": [
+  "Xiaoyi",
+  -9,
+  "肚子咕噜咕噜，分我一个水果吧！"
+ ],
+ "narration/farm-soap": [
+  "Yunxia",
+  -8,
+  "吃饱啦！脸上有果汁，帮我搓点泡泡吧。"
+ ],
+ "narration/farm-rinse": [
+  "Xiaoyi",
+  -9,
+  "哇！好多泡泡！用小花洒冲一冲吧。"
+ ],
+ "narration/farm-happy": [
+  "Xiaoxiao",
+  -8,
+  "香喷喷，真舒服！谢谢你照顾我。"
+ ],
+ "narration/farm-carry": [
+  "Xiaoyi",
+  -8,
+  "带上篮子里的水果，去做果汁吧！"
+ ],
+ "narration/farm-empty": [
+  "Yunxia",
+  -9,
+  "篮子还是空的，先摘点水果吧。"
+ ],
+ "narration/farm-bloom": [
+  "Xiaoxiao",
+  -8,
+  "看，花儿开啦！再浇一点水。"
+ ],
+ "narration/farm-first": [
+  "Xiaoyi",
+  -8,
+  "先点一包种子吧！"
+ ],
+ "narration/farm-save": [
+  "Xiaoyi",
+  -8,
+  "水果先留在篮子里，随时可以再来哦。"
  ]
 }

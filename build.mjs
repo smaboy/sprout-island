@@ -112,11 +112,12 @@ assert.equal(new Set(classics.map(v=>v.title)).size,classics.length)
 const keys=[...verseKeys,...lessonKeys,...picKeys,...sceneKeys,...Object.keys(explore.prompts),'plus','minus','pick','again','right','listen','math','en',...[...wordKeys,...alphabet.map(c=>c[1])].map(w=>'en-'+w),...Array.from({length:101},(_,i)=>String(i)),...letters,...stories.flatMap((s,i)=>s.slice(3).map((p,j)=>'s'+i+'-'+j))]
 const shopKeys=Object.keys(JSON.parse(read('voice-map.json','utf8'))).filter(k=>k.startsWith('narration/juice-')).map(k=>k.slice(10))
 assert(shopKeys.length===28&&shopKeys.every(k=>/^juice-[a-z0-9]+$/.test(k)))
-const narration=Object.fromEntries(keys.concat(shopKeys).map(k=>[k,data('app/narration/'+k+'.m4a','audio/mp4')]))
+const farmKeys='seed water bloom pick feed soap rinse happy carry empty first save'.split(' ').map(k=>'farm-'+k)
+const narration=Object.fromEntries(keys.concat(shopKeys,farmKeys).map(k=>[k,data('app/narration/'+k+'.m4a','audio/mp4')]))
 const images=['tablet-02-island','tablet-03-mountain','orchard','05-english','06-story'].map((n,i)=>
   i===0 && process.argv[3] ? data(process.argv[3],'image/jpeg') : data('design/'+n+'.png','image/png'))
 const voices=Array.from({length:25},(_,i)=>data('app/audio/'+i+'.m4a','audio/mp4'))
-const script=input('juice.js')+'\n'+input('explore.js')+'\n'+input('library.js')+'\n'+input('game.js')
+const script=input('farm.js')+'\n'+input('juice.js')+'\n'+input('explore.js')+'\n'+input('library.js')+'\n'+input('game.js')
  .replace("'audio/'+id+'.m4a'",'voices[id]')
  .replace("'url(\"../design/'+scenes[Math.min(p,4)]+'.png\")'", "'url('+images[Math.min(p,4)]+')'")
 assert(!script.includes('../design/')&&!script.includes('audio/'))
@@ -146,7 +147,7 @@ for(const [name,content] of Object.entries({characters,grimm})){
   else resources[name]=content
 }
 const constants=Object.entries(resources).map(([k,v])=>'const '+k+'='+JSON.stringify(v).replaceAll('<','\\u003c')).join(';\n')
-const template=input('index.html').replace('</style>',()=>input('juice.css')+'</style>').replace(/([\d.]+)cqw/g,'calc($1 * var(--unit))')
+const template=input('index.html').replace('</style>',()=>input('juice.css')+input('farm.css')+'</style>').replace(/([\d.]+)cqw/g,'calc($1 * var(--unit))')
 assert(!template.includes('cqw'))
 const page=android?template.replace('</head>','<link rel="preload" as="image" href="'+images[0]+'"></head>'):template
 if(android)assert(Buffer.byteLength(page)+Buffer.byteLength(constants)+Buffer.byteLength(script)<1024*1024,'Android startup page exceeds 1 MiB')

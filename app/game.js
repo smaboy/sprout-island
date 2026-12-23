@@ -131,10 +131,11 @@ function go(p,n=0){
       places.append(button(s,0,0,0,0,()=>open[i](),'place'))
     })
     button('家长中心',79,3,17,10,family,'settings').textContent='⚙︎ 家长'
-    button('☀️ 今日学习',3,16,22,11,today,'startDay')
-    button('🍹 果汁屋',27,16,22,11,juiceShop,'startDay juiceEntry')
-    button('🌷 听音花园',51,16,22,11,()=>garden(true),'startDay gardenEntry')
-    button('📜 古诗国学',75,16,22,11,verseHome,'startDay scrollEntry')
+    button('☀️ 今日学习',2,16,18,11,today,'startDay')
+    button('🌱 农场',21.5,16,18,11,farm,'startDay farmEntry')
+    button('🍹 果汁屋',41,16,18,11,juiceShop,'startDay juiceEntry')
+    button('🌷 听音花园',60.5,16,18,11,()=>garden(true),'startDay gardenEntry')
+    button('📜 古诗国学',80,16,18,11,verseHome,'startDay scrollEntry')
     if(progress.level===null)chooseAge()
     return
   }

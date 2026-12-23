@@ -52,12 +52,15 @@ function juiceFriend(id,mood){
     (mood==='sour'?'<path d="M94 148q4 -10 8 0t8 0t8 0t8 0" fill="none"/>':'<path class="jSmile" d="M95 142Q110 146 125 142Q110 170 95 142" fill="#f56b79"/>')+
     '</g><g stroke="'+ink+'" stroke-width="4" fill="'+fur+'"><ellipse cx="52" cy="183" rx="24" ry="14"/><ellipse cx="168" cy="183" rx="24" ry="14"/></g></svg>'
 }
-function juiceShop(){
+function juiceShop(harvest=[]){
+  // Keep farm fruit at the front. It stays in storage until the drink is served.
+  let carried=harvest.length
+  const fromFarm=carried>0
   game.className='juice'
   const desk=document.createElement('div')
   game.replaceChildren(desk)
   const guests=['乐乐熊','米米兔','团团'],cups=['#16aaa1','#f4658a','#7e70ca'],tops=['🌿','🌸','☂️']
-  let guest=0,order=[],bag=[],cut=[],loaded=[],cup=0,top=0,step,locked=false
+  let guest=0,order=[],bag=harvest.slice(),cut=[],loaded=[],cup=0,top=0,step,locked=false
   const icon=i=>fruitMenu[i][0]
   const count=(arr,i)=>arr.filter(n=>n===i).length
   const say=tag=>{if(sound&&!document.hidden)speak('juice-'+tag)}
@@ -96,7 +99,7 @@ function juiceShop(){
     }
     if(bag.length)desk.style.setProperty('--drink',juiceColor(bag))
     desk.className='jDesk j-'+step
-    desk.innerHTML=btn('back','‹ 小岛','jBack')+'<div class="jSign">奇趣果汁屋</div>'+btn('guest',juiceFriend(guest,mood),'jFriend')+
+    desk.innerHTML=btn('back',fromFarm?'‹ 农场':'‹ 小岛','jBack')+'<div class="jSign">奇趣果汁屋</div>'+btn('guest',juiceFriend(guest,mood),'jFriend')+
       btn('listen','<small>'+guests[guest]+'　🔊</small><strong>'+titles[step]+'</strong>'+(ticket?'<span>'+ticket+'</span>':''),'jBubble')+
       '<div class="jWork">'+work+'</div><div class="jFooter">'+footer+'</div>'
     desk.querySelector('.jBack').id='lessonBack'
@@ -111,7 +114,7 @@ function juiceShop(){
     say(tag)
   }
   function act(cmd){
-    if(cmd==='back'){stopKitchenSound();go(0);return}
+    if(cmd==='back'){stopKitchenSound();if(fromFarm)farm(carried?'save':null);else go(0);return}
     if(locked||!desk.isConnected)return
     const n=Number(cmd.slice(-1))
     if(cmd==='listen')return say(step)
@@ -134,6 +137,7 @@ function juiceShop(){
       draw(step,null)
       if(sound)speak('juice-f'+n,()=>{if(!document.hidden)speak(n===5?'juice-lemon':'en-'+fruitMenu[n][2],()=>{if(order.length&&done())say('ready')})})
     }else if(cmd.startsWith('remove')){
+      if(n<carried)carried--
       bag.splice(n,1);stopSound();draw(step,null)
     }else if(cmd==='wash'){
       if(done())draw('wash')
@@ -160,7 +164,13 @@ function juiceShop(){
       const face=desk.querySelector('.jFriend').getBoundingClientRect(),glass=desk.querySelector('.jServe'),r=glass.getBoundingClientRect()
       glass.style.transform='translate('+(face.x+face.width/2-r.x-r.width/2)+'px,'+(face.y+face.height*.73-r.y)+'px) rotate(-24deg) scale(.67)'
       desk.classList.add('sipping')
-      wait(1150,()=>{awardStar();draw(flavor(bag,guest))})
+      wait(1150,()=>{
+        if(carried){
+          consumeFruit(progress.farm.stock,bag.slice(0,carried))
+          carried=0
+        }
+        awardStar();draw(flavor(bag,guest))
+      })
     }
   }
   desk.onclick=e=>{const b=e.target.closest('button');if(b)act(b.dataset.cmd)}
@@ -189,5 +199,5 @@ function juiceShop(){
        (e.clientX>=target.left-15&&e.clientX<=target.right+15&&e.clientY>=target.top-15&&e.clientY<=target.bottom+15))act(b.dataset.cmd)
   }
   desk.addEventListener('click',e=>{if(e.detail&&e.target.closest('.jPiece,.jServe'))e.stopImmediatePropagation()},true)
-  draw('open')
+  draw(fromFarm?'pick':'open',fromFarm?null:'open');if(fromFarm&&sound)speak('farm-carry')
 }

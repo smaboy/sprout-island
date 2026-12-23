@@ -1,0 +1,76 @@
+.farmEntry{background:linear-gradient(#76c94e,#349946);box-shadow:0 .55cqw #257043;text-shadow:0 .16cqw #23692e}
+.home .startDay{font-size:2.56cqw}
+.tall .home .startDay{font-size:3.18vw;white-space:pre-line}
+.farm{background:linear-gradient(#7edafb,#e6fff0 45%);color:#673c2b}
+.pasture{position:absolute;inset:0;font-size:2.45cqw;isolation:isolate}
+.pasture svg{position:static;border:0;border-radius:0;background:none;width:100%;height:100%;overflow:visible;pointer-events:none}
+.pasture svg circle{animation:none}
+.pasture .fLand{position:absolute;inset:0;z-index:-1}
+.pasture button,.pasture footer,.farmTitle,.fCount{position:absolute;width:auto;height:auto;padding:1.1cqw 2.2cqw;background:#fff9e6;border-radius:3.5cqw;box-shadow:0 .5cqw #ce8d46,0 1cqw 1cqw #66493235;font-size:inherit;min-height:40px}
+.pasture .fBack,.fCount,.farmTitle{top:3%;z-index:2;display:grid;place-items:center}
+.pasture .fBack{left:2%}
+.fCount{right:2%}
+.farmTitle{left:50%;transform:translateX(-50%) rotate(-2deg);border:.4cqw solid #ffeda2;background:#aa542b;color:#fff6c6;text-shadow:0 .24cqw #75331e;font-size:3.1cqw;letter-spacing:.12em}
+.sun,.cloud,.barn{position:absolute;z-index:-1}
+.sun{right:16%;top:5%;font-size:8cqw;animation:jBob 4s infinite}
+.barn{right:1%;bottom:61%;font-size:9cqw}
+.cloud{left:11%;top:17%;width:16%;height:6%;border-radius:8cqw;background:#ffffffbc;animation:fWind 12s ease-in-out infinite alternate}
+.cloud:after{content:"";position:absolute;background:white;bottom:0;left:20%;width:52%;aspect-ratio:1.35;border-radius:50% 50% 0 0}
+.pasture .farmTip{left:50%;top:17%;transform:translateX(-50%);font-size:2.55cqw;color:#116c63;white-space:nowrap;box-shadow:0 .4cqw #aed49b}
+.petZone,.fPlot{position:absolute;bottom:21%;height:48%}
+.petZone{width:38%;left:2%}
+.fPlot{width:56%;right:3%}
+.pasture .pet,.pasture .ripe{background:none;box-shadow:none;padding:0}
+.pasture .pet{width:78%;left:10%;bottom:18%;height:88%;filter:drop-shadow(0 .55cqw #36612640)}
+.pet em{position:absolute;right:0;top:8%;font-size:5cqw;font-style:normal;animation:jBob 1s infinite}
+.pasture .careTool,.pasture .waterCan,.pasture .deliver{color:white;background:linear-gradient(#1cbba2,#00877c);box-shadow:0 .52cqw #00605a,0 .95cqw 1cqw #185c4236;white-space:nowrap}
+.pasture .careTool,.pasture .waterCan,.pickNote{left:50%;bottom:0;transform:translateX(-50%);position:absolute}
+.pasture .careTool{background:linear-gradient(#ff994b,#ed5f30);box-shadow:0 .52cqw #b84022}
+.pickNote{background:#fdf1c9;border-radius:4cqw;padding:.6cqw 2cqw}
+.furrow{position:absolute;bottom:9%;left:0;width:100%;height:34%;background:radial-gradient(ellipse at 31% 25%,#b66c32 0 4%,transparent 4.4%),radial-gradient(ellipse at 85% 62%,#b66c32 0 5%,transparent 5.4%),#dc9652;border:.75cqw solid #ffca71;border-radius:50%;box-shadow:0 .85cqw #ac6030,0 1.5cqw #45873752}
+.packets{position:absolute;inset:13% 0 19%;display:flex;align-items:center;justify-content:center;gap:2cqw}
+.packets .seedPack{position:relative;width:28%;height:96%;border-radius:1.8cqw;padding:1cqw .2cqw;background:linear-gradient(#f97657 12%,#fff7d5 12% 90%,#f97657 90%);border:.35cqw solid white;transform:rotate(-7deg)}
+.packets .seedPack:nth-child(2){transform:translateY(-10%);background:linear-gradient(#ffb83d 12%,#fff7d5 12% 90%,#ffb83d 90%)}
+.packets .seedPack:last-child{transform:rotate(7deg);background:linear-gradient(#ef6894 12%,#fff7d5 12% 90%,#ef6894 90%)}
+.seedPack span{font-size:6cqw;filter:drop-shadow(0 .4cqw .2cqw #69392830)}
+.plant{position:absolute;inset:3% 14% 26%;transform-origin:50% 100%;animation:fGrow .52s ease-out}
+.stem{position:absolute;inset:38% 46% 0;background:#986136;border-radius:50% 50% 15% 15%;border-right:1cqw solid #793f23}
+.leaves{position:absolute;inset:12% 10% 19%;background:#59b548;border-radius:50%;box-shadow:0 .8cqw #23814a}
+.leaves:before,.leaves:after{content:"";position:absolute;inset:-15% 13% 19%;border-radius:50%;background:#85d952}
+.leaves:after{inset:8% 53% 23% 9%;background:#a9e451}
+.phase0 .stem{inset:55% 48% 0;background:#428b35;border:0}
+.phase0 .leaves{inset:37% 50% 37% 26%;border-radius:0 90% 0 90%}
+.phase0 .leaves:before{inset:-30% -100% 25% 100%;border-radius:90% 0 90% 0}
+.phase0 .leaves:after{display:none}
+.plant span{position:absolute;inset:19% 0 auto;font-size:5.2cqw;text-align:center}
+.pasture .ripe{width:16%;height:29%;font-size:6.4cqw;filter:drop-shadow(0 .5cqw .25cqw #49250a54);animation:jBob 2s infinite}
+.r0{top:18%;left:29%}.r1{top:14%;right:29%}.r2{top:42%;left:22%}.r3{top:41%;right:22%}
+.pasture .fly{z-index:4;animation:fFly .38s ease-in both}
+.pasture footer{left:4%;width:92%;bottom:3%;height:13%;display:flex;align-items:center;justify-content:space-between;padding:.5cqw 1cqw .5cqw 2cqw}
+.pasture .deliver{position:relative;background:linear-gradient(#9f80ef,#7052be);box-shadow:0 .45cqw #50369c}
+.stock{display:flex;align-items:center;gap:2cqw;font-size:2.9cqw}
+.smudge,.foam,.snack{position:absolute;left:24%;top:48%;font-style:normal;font-size:8cqw}
+.smudge{left:32%;top:66%;background:#ae613e;width:9%;height:7%;border-radius:50%;box-shadow:1.2cqw 1.15cqw #c57a47}
+.foam{font-size:11cqw;animation:jBob 1s infinite}
+.snack{left:37%;top:54%;animation:fEat .72s both}
+.raining:after,.scrub:after{content:"💦 💦 💦";position:absolute;top:0;left:0;width:100%;font-size:5cqw;animation:fRain .36s linear 2;text-align:center;pointer-events:none}
+.scrub:after{content:"🫧🫧";animation:fRain .36s reverse 2}
+.wave,.munch .jHead{animation:jShake .3s 2;transform-origin:center}
+@keyframes fEat{from{transform:translateY(70%) scale(1.2)}to{transform:scale(.1)}}
+@keyframes fFly{to{transform:translate(var(--flyX),var(--flyY)) scale(.42)}}
+@keyframes fGrow{from{transform:scale(.25)}80%{transform:scale(1.05)}}
+@keyframes fRain{to{transform:translateY(190%);opacity:.3}}
+@keyframes fWind{to{transform:translateX(50%)}}
+.tall .pasture{font-size:3.9vw}
+.tall .farmTitle{font-size:4.6vw}
+.tall .pasture .farmTip{top:12%;font-size:4.3vw}
+.tall .petZone{width:66%;left:17%;height:28%;bottom:52%}
+.tall .pasture .pet{height:81%;bottom:23%}
+.tall .fPlot{width:94%;height:33%;bottom:16%}
+.tall .pasture footer{height:10%;width:96%;left:2%;padding-right:1.9vw}
+.tall .stock{font-size:3.4vw;gap:1vw}
+.tall .pasture .deliver{font-size:3.6vw}
+.tall .pasture .ripe,.tall .seedPack span{font-size:10vw}
+.tall .pasture .pet em{font-size:8vw}
+.tall .foam{left:35%}
+@media(prefers-reduced-motion:reduce){.pasture *,.pasture *:after{animation:none!important}}

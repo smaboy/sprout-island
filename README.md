@@ -2,9 +2,17 @@
 
 面向 3～6 岁孩子的离线启蒙应用。选一个年龄段，从「今日学习」开始，或在小岛上自由探索。学习记录和星星保存在当前设备，平台之间不自动同步。
 
-**[下载 V1.7](https://github.com/smaboy/sprout-island/releases/tag/v1.7.0)** · **[观看或下载果汁屋配音演示](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/Sprout-v1.7.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
+**[下载 V1.8](https://github.com/smaboy/sprout-island/releases/tag/v1.8.0)** · **[观看或下载快乐农场配音演示](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-demo.mp4)** · [从源码构建](#从源码构建和运行)
 
-[![点击下载果汁屋演示](docs/screenshots/juice-shop.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/Sprout-v1.7.0-demo.mp4)
+[![点击下载农场演示](docs/screenshots/farm.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-demo.mp4)
+
+## V1.8 动物伙伴与快乐农场
+
+点首页的「农场」，从三种种子中选一种。浇水后看小苗开花结果，一边摘一边数。喂饱伙伴，给它搓泡泡、冲干净，还能带收获去果汁屋。新加入 12 段离线合成配音，静音时可以跟随图标操作。
+
+| 摘水果 | 帮小伙伴洗澡 |
+| --- | --- |
+| ![苹果成熟](docs/screenshots/farm-fruit.jpg) | ![冲掉泡泡](docs/screenshots/farm-bath.jpg) |
 
 ## V1.7 奇趣果汁屋
 
@@ -24,21 +32,21 @@
 | --- | --- |
 | ![小动物与大自然各收获一朵花](docs/screenshots/garden.jpg) | ![大自然第三题](docs/screenshots/watering.jpg) |
 
-[版本路线图与分龄玩法](docs/ROADMAP.md) · [上一版 V1.6](https://github.com/smaboy/sprout-island/releases/tag/v1.6.0)
+[版本路线图与分龄玩法](docs/ROADMAP.md) · [上一版 V1.7](https://github.com/smaboy/sprout-island/releases/tag/v1.7.0)
 
 ## 选择平台
 
 按设备选择一个文件即可。
 
-| 平台 | V1.7 成品 | 运行方式 |
+| 平台 | V1.8 成品 | 运行方式 |
 | --- | --- | --- |
-| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
-| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/Sprout-v1.7.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
-| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/Sprout-v1.7.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
+| Android | [下载 APK](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout.apk) | Android 8.0 及以上手机或平板，打开调试签名安装包。 |
+| H5 | [下载单文件 ZIP](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-H5.zip) | 解压后双击 index.html，电脑浏览器可离线使用。 |
+| iOS 模拟器 | [下载 arm64 APP 压缩包](https://github.com/smaboy/sprout-island/releases/download/v1.8.0/Sprout-v1.8.0-iOS-Simulator-arm64.zip) | 在 Apple 芯片 Mac 上解压，将 Sprout.app 拖入已启动的 iOS 16+ 模拟器。 |
 
 ## 界面与演示
 
-果汁屋和花园截图分别来自 V1.7、V1.6 的 iPad mini 模拟器。点击封面下载由操作截图与应用内配音合成的玩法短片。下面是 V1.5 H5 版的课程示例。
+农场、果汁屋和花园截图分别来自 V1.8、V1.7、V1.6 的 iPad mini 模拟器。点击封面下载由操作截图与应用内配音合成的玩法短片。下面是 V1.5 H5 版的课程示例。
 
 | 今日学习 · 三个小任务 | 看图识字 · 大自然 |
 | --- | --- |
@@ -70,7 +78,7 @@ node --version
 ```bash
 node build.mjs
 open dist/index.html
-(cd dist && zip -q Sprout-v1.7.0-H5.zip index.html)
+(cd dist && zip -q Sprout-v1.8.0-H5.zip index.html)
 ```
 
 Windows 或 Linux 上运行第一条命令后，直接用 Chrome 或 Edge 打开 `dist/index.html`。图片、课程和配音已内嵌，只需分享这个 HTML 文件。源码目录里的 `app/index.html` 是模板。首次打开时需要加载较大的内嵌资源。
@@ -111,7 +119,7 @@ adb shell monkey -p com.sproutisland.play 1
 
 使用 Apple 芯片 Mac、完整 Xcode 和 iOS 16 或更高版本的模拟器。运行下面的安装命令前，保持只有一个模拟器处于 Booted 状态。
 
-V1.7 模拟器构建号为 21。系统和应用共用一张小熊启动图。首次打开、版本更新或尺寸改变时，应用等网页绘制后显示首页。后续启动可使用本机缓存的首页和入口位置提前接收一次点击，待课程加载后进入对应页面。缓存仅保存在本机，获得星星时失效，回到首页后可重新生成。
+V1.8 模拟器构建号为 22。系统和应用共用一张小熊启动图。首次打开、版本更新或尺寸改变时，应用等网页绘制后显示首页。后续启动可使用本机缓存的首页和入口位置提前接收一次点击，待课程加载后进入对应页面。缓存仅保存在本机，获得星星时失效，回到首页后可重新生成。
 
 ```bash
 bash ios/simulator.sh
@@ -119,12 +127,16 @@ codesign --verify --strict dist/Sprout.app
 xcrun simctl list devices booted
 xcrun simctl install booted dist/Sprout.app
 xcrun simctl launch booted com.sproutisland.play
-(cd dist && zip -qr Sprout-v1.7.0-iOS-Simulator-arm64.zip Sprout.app)
+(cd dist && zip -qr Sprout-v1.8.0-iOS-Simulator-arm64.zip Sprout.app)
 ```
 
 脚本将课程、图片和配音分开打包，减小启动页体积，并从 `ios/AppIcon.svg` 生成 iPhone 和 iPad 的小熊图标。已下载模拟器压缩包的用户可直接拖入解压后的 `Sprout.app`。实体 iPhone 和 iPad 需要另行构建、配置开发者签名和描述文件，本次未提供真机 IPA。
 
 [![iPad 小熊启动画面](docs/screenshots/ios-launch.jpg)](https://github.com/smaboy/sprout-island/releases/download/v1.7.0/iPad-start.mp4)
+
+## V1.8 验证范围
+
+iPad mini 模拟器（iOS 27.2，横屏）从构建 21 覆盖更新到 22，保留已有五颗星。验证了空农场独立选橙子清洗、苹果种植和两颗采收、喂一颗后搓洗冲净、带一颗到果汁屋中途返回不扣减、完成试喝后库存归零。Android 和 H5 仅做构建和文件校验。其他年龄档、竖屏、外放音质和儿童独立操作仍待观察。运行 `node tests/farm.mjs` 可检查库存和旧存档初始化。
 
 ## V1.7 验证范围
 
